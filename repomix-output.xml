@@ -58,6 +58,8 @@ src/
     PricingMatrix.jsx
     ProblemSpeedLeak.jsx
     SolutionPillars.jsx
+  i18n/
+    veltorContent.js
   App.css
   App.jsx
   index.css
@@ -113,114 +115,913 @@ This section contains the contents of the repository's files.
 <svg xmlns="http://www.w3.org/2000/svg" width="77" height="47" fill="none" aria-labelledby="vite-logo-title" viewBox="0 0 77 47"><title id="vite-logo-title">Vite</title><style>.parenthesis{fill:#000}@media (prefers-color-scheme:dark){.parenthesis{fill:#fff}}</style><path fill="#9135ff" d="M40.151 45.71c-.663.844-2.02.374-2.02-.699V34.708a2.26 2.26 0 0 0-2.262-2.262H24.493c-.92 0-1.457-1.04-.92-1.788l7.479-10.471c1.07-1.498 0-3.578-1.842-3.578H15.443c-.92 0-1.456-1.04-.92-1.788l9.696-13.576c.213-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.472c-1.07 1.497 0 3.578 1.842 3.578h11.376c.944 0 1.474 1.087.89 1.83L40.153 45.712z"/><mask id="a" width="48" height="47" x="14" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#000" d="M40.047 45.71c-.663.843-2.02.374-2.02-.699V34.708a2.26 2.26 0 0 0-2.262-2.262H24.389c-.92 0-1.457-1.04-.92-1.788l7.479-10.472c1.07-1.497 0-3.578-1.842-3.578H15.34c-.92 0-1.456-1.04-.92-1.788l9.696-13.575c.213-.297.556-.474.92-.474H53.93c.92 0 1.456 1.04.92 1.788L47.37 13.03c-1.07 1.498 0 3.578 1.842 3.578h11.376c.944 0 1.474 1.088.89 1.831L40.049 45.712z"/></mask><g mask="url(#a)"><g filter="url(#b)"><ellipse cx="5.508" cy="14.704" fill="#eee6ff" rx="5.508" ry="14.704" transform="rotate(269.814 20.96 11.29)scale(-1 1)"/></g><g filter="url(#c)"><ellipse cx="10.399" cy="29.851" fill="#eee6ff" rx="10.399" ry="29.851" transform="rotate(89.814 -16.902 -8.275)scale(1 -1)"/></g><g filter="url(#d)"><ellipse cx="5.508" cy="30.487" fill="#8900ff" rx="5.508" ry="30.487" transform="rotate(89.814 -19.197 -7.127)scale(1 -1)"/></g><g filter="url(#e)"><ellipse cx="5.508" cy="30.599" fill="#8900ff" rx="5.508" ry="30.599" transform="rotate(89.814 -25.928 4.177)scale(1 -1)"/></g><g filter="url(#f)"><ellipse cx="5.508" cy="30.599" fill="#8900ff" rx="5.508" ry="30.599" transform="rotate(89.814 -25.738 5.52)scale(1 -1)"/></g><g filter="url(#g)"><ellipse cx="14.072" cy="22.078" fill="#eee6ff" rx="14.072" ry="22.078" transform="rotate(93.35 31.245 55.578)scale(-1 1)"/></g><g filter="url(#h)"><ellipse cx="3.47" cy="21.501" fill="#8900ff" rx="3.47" ry="21.501" transform="rotate(89.009 35.419 55.202)scale(-1 1)"/></g><g filter="url(#i)"><ellipse cx="3.47" cy="21.501" fill="#8900ff" rx="3.47" ry="21.501" transform="rotate(89.009 35.419 55.202)scale(-1 1)"/></g><g filter="url(#j)"><ellipse cx="14.592" cy="9.743" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(39.51 14.592 9.743)"/></g><g filter="url(#k)"><ellipse cx="61.728" cy="-5.321" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 61.728 -5.32)"/></g><g filter="url(#l)"><ellipse cx="55.618" cy="7.104" fill="#00c2ff" rx="5.971" ry="9.665" transform="rotate(37.892 55.618 7.104)"/></g><g filter="url(#m)"><ellipse cx="12.326" cy="39.103" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 12.326 39.103)"/></g><g filter="url(#n)"><ellipse cx="12.326" cy="39.103" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 12.326 39.103)"/></g><g filter="url(#o)"><ellipse cx="49.857" cy="30.678" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 49.857 30.678)"/></g><g filter="url(#p)"><ellipse cx="52.623" cy="33.171" fill="#00c2ff" rx="5.971" ry="15.297" transform="rotate(37.892 52.623 33.17)"/></g></g><path d="M6.919 0c-9.198 13.166-9.252 33.575 0 46.789h6.215c-9.25-13.214-9.196-33.623 0-46.789zm62.424 0h-6.215c9.198 13.166 9.252 33.575 0 46.789h6.215c9.25-13.214 9.196-33.623 0-46.789" class="parenthesis"/><defs><filter id="b" width="60.045" height="41.654" x="-5.564" y="16.92" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="c" width="90.34" height="51.437" x="-40.407" y="-6.762" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="d" width="79.355" height="29.4" x="-35.435" y="2.801" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="e" width="79.579" height="29.4" x="-30.84" y="20.8" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="f" width="79.579" height="29.4" x="-29.307" y="21.949" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="g" width="74.749" height="58.852" x="29.961" y="-17.13" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="h" width="61.377" height="25.362" x="37.754" y="3.055" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="i" width="61.377" height="25.362" x="37.754" y="3.055" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="j" width="56.045" height="63.649" x="-13.43" y="-22.082" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="k" width="54.814" height="64.646" x="34.321" y="-37.644" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="l" width="33.541" height="35.313" x="38.847" y="-10.552" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="m" width="54.814" height="64.646" x="-15.081" y="6.78" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="n" width="54.814" height="64.646" x="-15.081" y="6.78" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="o" width="54.814" height="64.646" x="22.45" y="-1.645" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="p" width="39.409" height="43.623" x="32.919" y="11.36" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter></defs></svg>
 </file>
 
-<file path="src/components/NicheMatrix.jsx">
-import React from 'react';
+<file path="src/i18n/veltorContent.js">
+export const JURISDICTIONS = [
+  { id: 'dach', lang: 'de', locale: 'de-AT', label: 'DE · DACH', shortName: 'DACH' },
+  { id: 'uk', lang: 'en', locale: 'en-GB', label: 'EN · UK', shortName: 'UK (England & Wales)' },
+  { id: 'ie', lang: 'en', locale: 'en-IE', label: 'EN · IE', shortName: 'Ireland' },
+];
 
-export default function NicheMatrix() {
-  const niches = [
-    {
-      title: 'Handwerk & Energetik',
-      subtitle: 'PV, Wärmepumpen, Dach- & Sanierungsbau',
-      ticket: 'Deals ab 10.000 € – 50.000 €+',
-      pain: 'Unqualifizierte Kleinreparatur-Anfragen verstopfen das Büro, während Interessenten für 25k€-Sanierungen nach 2 Tagen Wartezeit abspringen.',
-      solution: 'Gezielte Vorqualifizierung filtert Sanierungsvolumen, Budget und Eigentumsstatus vorab. Alert via SMS direkt an den Projektleiter.',
-      icon: (
-        <svg className="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
-        </svg>
-      ),
+export const CONTENT = {
+  dach: {
+    metaTitle: 'VELTOR | High-speed web infrastructure & AI automation',
+    metaDescription:
+      'VELTOR liefert High-speed web infrastructure & AI automation für Betriebe mit hohem Kundenwert: Höchstgeschwindigkeit in Umsetzung, Lead-Reaktion und Automatisierung.',
+    header: {
+      skipToContent: 'Direkt zum Inhalt springen',
+      cta: 'Pipeline-Audit anfordern',
+      topAria: 'VELTOR — Nach oben scrollen',
     },
-    {
-      title: 'Privat- & Fachärzte',
-      subtitle: 'KFO, Plastische Chirurgie, Augenlaser & Implantate',
-      ticket: 'Behandlungen ab 3.000 € – 8.000 €',
-      pain: 'Empfangspersonal erstickt in Kassen-Telefonaten; Selbstzahler-Patienten finden keine adäquate digitale Buchung und springen ab.',
-      solution: 'Diskrete, digitale Indikations-Vorprüfung online. Bestätigte Termine synchronisiert via Make.com mit SMS-Vorab-Infomaterial.',
-      icon: (
-        <svg className="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
-        </svg>
-      ),
+    hero: {
+      badge: 'VELTOR — High-speed web infrastructure & AI automation | Ladezeit < 1,5s | PageSpeed 95+',
+      h1Prefix: 'Kontrolliertes Tempo. Klare Richtung.',
+      h1Highlight: 'High-Speed Web-Infrastruktur & KI-Automatisierung',
+      h1Suffix: 'ohne ungenutzte Leads.',
+      subheadline:
+        'VELTOR steht für Höchstgeschwindigkeit in Umsetzung und Lead-Reaktion, gepaart mit zielgerichteter Automatisierung. Für Handwerksmeister, Fachärzte, Immobilienunternehmen und B2B-Berater, die wertvolle Anfragen sofort erfassen, vorqualifizieren und in Abschlüsse lenken.',
+      primaryCta: 'VELTOR System-Check buchen',
+      secondaryCta: 'Umsatz-Verlust kalkulieren',
+      metrics: [
+        { value: '< 1,5 Sek.', label: 'Garantierte Ladezeit', accent: 'text-white' },
+        { value: '3 Sek.', label: 'Lead-Reaktion & Routing', accent: 'text-emerald-400' },
+        { value: '0 %', label: 'Baukasten- & Plugin-Ballast', accent: 'text-white' },
+        { value: '100 %', label: 'DSGVO-Konformität', accent: 'text-blue-400' },
+      ],
     },
-    {
-      title: 'Immobilienwirtschaft',
-      subtitle: 'Bauträger, Makler & Projektentwickler',
-      ticket: 'Objektvolumen 5- bis 7-stellig',
-      pain: 'Exposé-Jäger binden wertvolle Vertriebskapazitäten. Echte Kapitalanleger und solvente Verkäufer werden nicht sofort priorisiert.',
-      solution: 'Automatisierte Bonitäts- und Absichtsqualifizierung. Sofortige Exposé-Freigabe und Lead-Eskalation per SMS an den Makler.',
-      icon: (
-        <svg className="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
-        </svg>
-      ),
+    niches: {
+      eyebrow: 'Fokussierte Marktsegmente',
+      heading: 'Wir bauen nicht für jeden. Wir bauen für Branchen mit hohem Kundenwert.',
+      lead: 'Wenn ein einziger Kunde bei Ihnen 3.000 € bis 30.000 € wert ist, können Sie es sich betriebswirtschaftlich nicht leisten, auch nur 10 % Ihrer Leads durch Reibung oder Verzögerung zu verlieren.',
+      painLabel: 'Das Problem heute:',
+      solutionLabel: 'Die VELTOR Lösung:',
+      items: [
+        {
+          title: 'Handwerk & Energetik',
+          subtitle: 'PV, Wärmepumpen, Dach- & Sanierungsbau',
+          ticket: 'Deals ab 10.000 € – 50.000 €+',
+          pain: 'Unqualifizierte Kleinreparatur-Anfragen verstopfen das Büro, während Interessenten für 25k€-Sanierungen nach 2 Tagen Wartezeit abspringen.',
+          solution: 'Gezielte Vorqualifizierung filtert Sanierungsvolumen, Budget und Eigentumsstatus vorab. Sofortiger Alert via SMS direkt an die Projektleitung.',
+        },
+        {
+          title: 'Privat- & Fachärzte',
+          subtitle: 'KFO, Plastische Chirurgie, Augenlaser & Implantate',
+          ticket: 'Behandlungen ab 3.000 € – 8.000 €',
+          pain: 'Empfangspersonal erstickt in Kassen-Telefonaten; Selbstzahler-Patienten finden keine adäquate digitale Buchung und springen ab.',
+          solution: 'Diskrete, digitale Indikations-Vorprüfung online. Bestätigte Termine automatisiert synchronisiert mit SMS-Vorab-Infomaterial.',
+        },
+        {
+          title: 'Immobilienwirtschaft',
+          subtitle: 'Bauträger, Makler & Projektentwickler',
+          ticket: 'Objektvolumen 5- bis 7-stellig',
+          pain: 'Exposé-Jäger binden wertvolle Vertriebskapazitäten. Echte Kapitalanleger und solvente Verkäufer werden nicht sofort priorisiert.',
+          solution: 'Automatisierte Bonitäts- und Absichtsqualifizierung. Sofortige Exposé-Freigabe und Lead-Eskalation per SMS an den Vertrieb.',
+        },
+        {
+          title: 'B2B & Industriezulieferer',
+          subtitle: 'Spezialberater, Agenturen & Lösungsanbieter',
+          ticket: 'Retainer / Projekte ab 5.000 € – 30.000 €+',
+          pain: 'Kontaktformulare landen in Sammelpostfächern. Entscheider warten 48 Stunden und haben bereits beim Wettbewerber angefragt.',
+          solution: 'Strukturierte Bedarfsabfrage mit sofortigem Routing in Ihren Kalender. Automatisierte Lead-Aufbereitung für die Geschäftsführung.',
+        },
+      ],
     },
-    {
-      title: 'B2B & Industriezulieferer',
-      subtitle: 'Spezialberater, Agenturen & Lösungsanbieter',
-      ticket: 'Retainer / Projekte ab 5.000 € – 30.000 €+',
-      pain: 'Kontaktformulare landen in Sammelpostfächern. C-Level-Entscheider warten 48 Stunden und haben bereits beim Wettbewerber angefragt.',
-      solution: 'Strukturierte Bedarfsabfrage mit sofortigem Routing in Ihren Kalender. Make.com bereitet Lead-Dossier für die Geschäftsführung vor.',
-      icon: (
-        <svg className="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-        </svg>
-      ),
+    leak: {
+      eyebrow: 'Der monatliche Umsatz-Leak',
+      heading: 'Jeden Monat verliert Ihr Betrieb 1 bis 2 lukrative Aufträge an schnellere Mitbewerber.',
+      bodyBeforeStrong: 'Niemand ruft an und beschwert sich, dass Ihre Seite zu langsam lädt oder die Anfrage zu spät bearbeitet wurde.',
+      bodyStrong: 'Die Interessenten kaufen einfach stillschweigend woanders.',
+      fact1Title: 'Fakt 1: 5 Minuten entscheiden über den Deal',
+      fact1Body:
+        'Wer eine High-Ticket-Anfrage innerhalb von 5 Minuten vorqualifiziert kontaktiert, hat eine 21-mal höhere Abschlussquote als nach 30 Minuten. Bei Standard-Websites vergehen oft 4 bis 24 Stunden.',
+      fact2Title: 'Fakt 2: No-Shows & unqualifizierte Termine',
+      fact2Body:
+        'Ohne automatisierte Vorab-Nachrichten und SMS-Erinnerungen platzen im Schnitt 20 % bis 30 % aller gebuchten Termine. Das ist bares Geld, das jeden Monat verpufft.',
+      calcTitle: 'Rechnen Sie den Ausfall vor:',
+      calcBadge: 'Live-Kalkulation',
+      step1Label: '1. Ihre Branche wählen:',
+      step2Label: '2. Ihr Deckungsbeitrag / Auftragswert:',
+      sliderAria: 'Durchschnittlicher Auftragswert',
+      adjustHint: 'Regler anpassen',
+      step3Label: '3. Verpasste Anfragen / No-Shows im Monat:',
+      dealSingular: 'Auftrag',
+      dealPlural: 'Aufträge',
+      dealShortSingular: 'Deal',
+      dealShortPlural: 'Deals',
+      perMonthSuffix: '/ Mo.',
+      annualLossLabel: 'Ihr jährlicher Gewinnausfall:',
+      monthlyLossLabel: 'Jeden Monat:',
+      counterNote:
+        'Die VELTOR Gegenrechnung: Mit unserem 7.000 € Komplettsystem reicht es, im ganzen Jahr einen einzigen Auftrag zu retten, den Sie sonst verloren hätten. Danach arbeitet die Infrastruktur als direkter Ertragshebel für Ihren Betrieb.',
+      niches: [
+        { id: 'handwerk', label: 'Handwerk & Sanierung', defaultTicket: 12000, min: 4000, max: 40000, step: 1000, lostDealsMonth: 1 },
+        { id: 'arzt', label: 'Privatarzt / Selbstzahler', defaultTicket: 4000, min: 1500, max: 12000, step: 500, lostDealsMonth: 2 },
+        { id: 'immo', label: 'Immobilien & Bauträger', defaultTicket: 18000, min: 5000, max: 50000, step: 1000, lostDealsMonth: 1 },
+        { id: 'b2b', label: 'B2B & Dienstleister', defaultTicket: 7500, min: 2500, max: 30000, step: 500, lostDealsMonth: 1 },
+      ],
     },
-  ];
+    pillars: {
+      eyebrow: 'Die VELTOR Architektur',
+      heading: 'Drei Säulen aus Tempo, Richtung und Automatisierung.',
+      lead: 'High-speed web infrastructure & AI automation: Wir verbinden kompromisslose Ladezeiten mit automatisierter Vorqualifizierung und sofortiger Reaktion.',
+      items: [
+        {
+          step: '01',
+          name: 'Ultra-Fast Frontend',
+          tech: 'Next.js / React / Tailwind CSS',
+          benefit: 'Garantierte Ladezeit unter 1,5s. Keine Plugins. Kein Baukasten-Ballast.',
+          desc: 'Wir bauen schlanke, hochperformante Web-Infrastruktur mit präziser Nutzerführung. Ihre Seite lädt mobil in unter einer Sekunde – für maximale Conversion ohne Reibungsverluste.',
+        },
+        {
+          step: '02',
+          name: 'Direct-Response Funnels',
+          tech: 'Qualifizierungs-Architektur',
+          benefit: 'Zielgerichtete Vorqualifizierung statt passiver Kontaktformulare.',
+          desc: 'Interessenten durchlaufen einen strukturierten Qualifizierungsprozess. Bedarf, Budget und Zeitrahmen werden sauber erfasst, damit kein wertvoller Kundenkontakt ungenutzt bleibt.',
+        },
+        {
+          step: '03',
+          name: 'AI & Workflow Backend',
+          tech: 'Automatisierung & API-Routing',
+          benefit: 'Lead-Reaktion in Sekunden via E-Mail, SMS & CRM.',
+          desc: 'Sobald ein qualifizierter Lead eintrifft, wird er automatisch triagiert, aufbereitet und in Echtzeit an das zuständige Team oder die Geschäftsführung eskaliert.',
+        },
+      ],
+    },
+    pricing: {
+      eyebrow: 'Investition & ROI',
+      heading: 'Infrastruktur, die sich ab dem ersten Abschluss amortisiert.',
+      lead: 'Klare Festpreise für den einmaligen Aufbau Ihres Web- und Automatisierungssystems. Laufende Wartung bieten wir auf Wunsch in einem separaten Paket an.',
+      vatNote: 'einmalig zzgl. USt.',
+      tiers: [
+        {
+          badge: 'Einstieg',
+          name: 'VELTOR Core',
+          desc: 'Das schnelle Fundament für Betriebe, die maximale Geschwindigkeit und klare Positionierung suchen.',
+          price: '5.000 €',
+          cta: 'Core-Setup wählen',
+          value: 'VELTOR Core (5k)',
+          featured: false,
+          features: [
+            { ok: true, strong: false, text: 'High-Speed Brand Website (moderne Frontend-Architektur)' },
+            { ok: true, strong: false, text: 'Garantierte Ladezeit < 1,5s (PageSpeed 95+)' },
+            { ok: true, strong: false, text: '1x Direct-Response Landingpage' },
+            { ok: true, strong: false, text: 'Automatisierte Lead-Weiterleitung per E-Mail' },
+            { ok: false, strong: false, text: 'Keine KI-Lead-Qualifizierung' },
+            { ok: false, strong: false, text: 'Keine SMS-Eil-Alerts & No-Show-Sequenz' },
+          ],
+        },
+        {
+          badge: 'Komplettsystem',
+          pill: 'Bestseller & Empfehlung',
+          name: 'VELTOR Vector Engine',
+          desc: 'High-speed web infrastructure & AI automation für schnelle Lead-Reaktion und entlastete Abläufe.',
+          price: '7.000 €',
+          cta: 'Bestseller anfordern',
+          value: 'VELTOR Vector Engine (7k)',
+          featured: true,
+          roiBox:
+            'ROI-Hebel: Ein einziger geretteter Sanierungsauftrag, 2 Privatbehandlungen oder 1 B2B-Mandat amortisieren das System sofort.',
+          features: [
+            { ok: true, strong: true, text: 'Alles aus dem 5.000 € Core-Paket enthalten' },
+            { ok: true, strong: true, text: '3-Stufen Lead-Qualifier mit strukturierter Vorprüfung' },
+            { ok: true, strong: true, text: 'Automatisches Echtzeit-Routing: E-Mail-Dossier & Sofort-SMS' },
+            { ok: true, strong: true, text: 'Termin- & Follow-up-Automation: Weniger No-Shows' },
+            { ok: true, strong: true, text: 'KI-gestützte Lead-Triage für klare Priorisierung' },
+            { ok: true, strong: true, text: 'Übergabe- & Startbegleitung: Sauberer Livegang' },
+          ],
+        },
+        {
+          badge: 'Enterprise',
+          name: 'VELTOR Command',
+          desc: 'Für Mehrbetrieb-Strukturen, Standorte oder Praxen mit individuellen Schnittstellen und KI-Workflows.',
+          price: '10.000 €',
+          cta: 'Command prüfen',
+          value: 'VELTOR Command (10k)',
+          featured: false,
+          features: [
+            { ok: true, strong: true, text: 'Alles aus dem 7.000 € Hero-Paket enthalten' },
+            { ok: true, strong: false, text: 'Multi-Funnel: Hauptseite + 2 zielgruppenspezifische Landingpages' },
+            { ok: true, strong: false, text: 'Individuelle API- & CRM- / Praxis-Anbindung' },
+            { ok: true, strong: false, text: 'Erweiterte KI-Qualifizierung & Benachrichtigungskanäle' },
+            { ok: true, strong: false, text: 'Conversion- & Funnel-Feinabstimmung zum Launch' },
+          ],
+        },
+      ],
+    },
+    funnel: {
+      eyebrow: '3-Minuten Potenzial-Check',
+      heading: 'Lassen Sie uns Ihre VELTOR Infrastruktur berechnen.',
+      selectedPlanPrefix: 'Ausgewähltes Paket:',
+      changePlan: 'ändern',
+      step1Tab: '1. Branche',
+      step2Tab: '2. Deal-Größe',
+      step3Tab: '3. Kontakt',
+      step1Title: 'In welchem Bereich ist Ihr Betrieb tätig?',
+      industries: [
+        'Handwerk / Sanierung / Energetik',
+        'Privat- oder Facharzt / Chirurgie',
+        'Immobilien / Bauträger / Makler',
+        'B2B-Dienstleistung / Beratung / Industrie',
+      ],
+      step2Title: 'Wie hoch ist der durchschnittliche Deckungsbeitrag / Wert pro Neukunde?',
+      ticketSizes: ['Unter 3.000 €', '3.000 € – 8.000 €', '8.000 € – 25.000 €', 'Über 25.000 €'],
+      backBtn: 'Zurück',
+      toStep3Btn: 'Weiter zu Schritt 3',
+      step3Title: 'Wohin dürfen wir den Prüfbericht senden?',
+      nameLabel: 'Ihr vollständiger Name *',
+      namePlaceholder: 'z. B. Dr. Michael Weber',
+      companyLabel: 'Firma / Praxis *',
+      companyPlaceholder: 'Firma / Kanzlei / Praxis',
+      phoneLabel: 'Geschäftliche Telefonnummer (für SMS-Alert) *',
+      phonePlaceholder: '+43 660 0000000',
+      emailLabel: 'Geschäftliche E-Mail-Adresse *',
+      emailPlaceholder: 'name@unternehmen.at',
+      privacyConsent:
+        'Ich stimme zu, dass meine Daten von VELTOR zur Kontaktaufnahme und Bearbeitung meiner Anfrage gemäß der Datenschutzerklärung (Art. 6 Abs. 1 lit. b / lit. a DSGVO) verarbeitet werden. Diese Einwilligung kann ich jederzeit widerrufen.',
+      newsletterConsent:
+        'Optional (Double-Opt-in): Ich möchte gelegentliche Updates & Praxis-Impulse von VELTOR per E-Mail erhalten (jederzeit abbestellbar).',
+      privacyError: 'Bitte stimmen Sie den Datenschutzbestimmungen zu.',
+      networkError: 'Verbindungsfehler beim Absenden. Bitte prüfen Sie Ihre Verbindung oder kontaktieren Sie VELTOR direkt.',
+      submittingBtn: 'Übermittle Anfrage...',
+      submitBtn: 'Kostenfreie Analyse anfordern',
+      successTitle: 'Anfrage bei VELTOR eingegangen.',
+      successBody:
+        'Ihre Angaben wurden erfasst und an VELTOR übermittelt. Wir prüfen Ihr Setup und melden uns zeitnah per Telefon oder E-Mail bei Ihnen.',
+    },
+    cookie: {
+      ariaLabel: 'Cookie-Einstellungen (DACH)',
+      title: 'VELTOR Privatsphäre & Datensparsamkeit',
+      body: 'Wir laden nicht-essenzielle Analyse- oder Marketing-Skripte erst nach Ihrer ausdrücklichen Einwilligung (§ 25 TDDDG / § 165 Abs. 3 TKG 2021 / DSGVO). Technisch notwendige Funktionen für die Anfragesicherheit bleiben aktiv.',
+      rejectAll: 'Alle ablehnen',
+      acceptAll: 'Alle akzeptieren',
+    },
+    footer: {
+      brandDesc:
+        'High-speed web infrastructure & AI automation für Betriebe mit hohem Kundenwert im DACH-Raum.',
+      complianceBadge: 'DSGVO · TDDDG / TKG · WCAG 2.2 AA',
+      colTitle: 'Rechtliches (DACH)',
+      imprintLink: 'Impressum & Offenlegung',
+      privacyLink: 'Datenschutzerklärung',
+      accessibilityLink: 'Barrierefreiheit (WCAG 2.2 AA)',
+      revokeCookiesLink: 'Cookie-Einstellungen widerrufen',
+      locationTitle: 'Standort Wien',
+      addressLine1: 'VELTOR',
+      addressLine2: 'Neulerchenfelderstraße 68 Top 1',
+      addressLine3: '1160 Wien, Österreich',
+      copyright: 'VELTOR. Alle Rechte vorbehalten.',
+      tagline: 'High-speed web infrastructure & AI automation.',
+      closeAria: 'Schließen',
+      closeBtn: 'Schließen',
+      modals: {
+        impressum: {
+          title: 'Impressum & Anbieterkennzeichnung (DACH)',
+          blocks: [
+            {
+              heading: 'Anbieter & Betreiber (Österreich: § 5 ECG, § 14 UGB, § 63 GewO)',
+              text: 'VELTOR\nInhaber: Ante Katic\nNeulerchenfelderstraße 68 Top 1, 1160 Wien, Österreich\nKontakt: kontakt@veltor.at\nGewerbebehörde / Kammer: Magistratisches Bezirksamt des 16. Bezirkes · Wirtschaftskammer Wien (WKO, Fachgruppe UBIT)\nUSt-IdNr. (UID): In Beantragung / Kleinunternehmerregelung gem. § 6 Abs. 1 Z 27 UStG (sofern zutreffend)',
+            },
+            {
+              heading: 'Ergänzende Hinweise für DE (§ 5 DDG) & CH (Art. 3 Abs. 1 lit. s UWG)',
+              text: 'Für grenzüberschreitende Angebote in den DACH-Raum gelten im jeweiligen Sitzland zusätzlich die dortigen Pflichtangaben (z. B. vertretungsberechtigte Personen, Registergericht/-nummer oder UID CHE-xxx.xxx.xxx). Eine Offenlegung nach § 25 MedienG greift bei redaktionellen/periodischen Angeboten.',
+            },
+            {
+              heading: 'Preis- & Bewertungsangaben',
+              text: 'Angegebene Projektpreise richten sich an Unternehmer (B2B) und verstehen sich zzgl. gesetzlicher Umsatzsteuer. Bei Endkunden-Angeboten (B2C) werden Endpreise inkl. gesetzlicher MwSt. ausgewiesen. Veröffentlichte Bewertungen werden auf Echtheit geprüft; es werden keine manipulierten Aggregate-Ratings ausgespielt.',
+            },
+          ],
+        },
+        datenschutz: {
+          title: 'Datenschutzerklärung (DSGVO Art. 6, 7, 13, 17, 28 & CH-DSG)',
+          blocks: [
+            {
+              heading: '1. Verantwortlicher & Kontakt',
+              text: 'Verantwortlicher im Sinne der DSGVO: Ante Katic (VELTOR), Neulerchenfelderstraße 68 Top 1, 1160 Wien, Österreich · E-Mail: kontakt@veltor.at.',
+            },
+            {
+              heading: '2. Zwecke, Rechtsgrundlagen & Speicherdauer',
+              text: 'Wir verarbeiten Formulardaten (Name, Unternehmen, E-Mail, Telefonnummer, Branche, Projektangaben) zur Bearbeitung Ihrer Anfrage und Anbahnung/Erfüllung eines Vertrags (Art. 6 Abs. 1 lit. b DSGVO) sowie auf Basis Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, jederzeit widerruflich gem. Art. 7 Abs. 3 DSGVO). Anfragedaten werden nach Abschluss des Vorgangs bzw. Ablauf gesetzlicher Aufbewahrungspflichten gelöscht.',
+            },
+            {
+              heading: '3. Auftragsverarbeiter (Art. 28 DSGVO), Drittlandtransfers & EU AI Act',
+              text: 'Technische Dienstleister (Hosting, E-Mail-/SMS-Routing, Datenbank) handeln auf Grundlage von Auftragsverarbeitungsverträgen (AVV). Bei etwaigen Übermittlungen in Drittländer werden geeignete Garantien (z. B. EU-US Data Privacy Framework oder Standardvertragsklauseln / SCCs) eingesetzt. Soweit KI-gestützte Funktionen zur Lead-Triage eingesetzt werden, dienen diese unterstützend zur Strukturierung; es erfolgt keine vollautomatisierte Entscheidung mit rechtlicher Wirkung ohne menschliche Prüfung.',
+            },
+            {
+              heading: '4. Ihre Rechte (Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch, Datenübertragbarkeit)',
+              text: 'Sie haben jederzeit das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Datenübertragbarkeit (Art. 20) sowie Widerspruch (Art. 21 DSGVO) und das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde (in Österreich: Österreichische Datenschutzbehörde).',
+            },
+          ],
+        },
+        accessibility: {
+          title: 'Erklärung zur Barrierefreiheit (WCAG 2.2 Level AA / EN 301 549)',
+          blocks: [
+            {
+              heading: 'Konformitätsstatus',
+              text: 'Diese Website orientiert sich an WCAG 2.2 Level AA und EN 301 549 (u. a. semantische Struktur, Tastaturfokus, Kontraste >= 4,5:1, Dialog-Semantik und ESC-Steuerung).',
+            },
+            {
+              heading: 'Feedback & Kontakt',
+              text: 'Falls Ihnen Barrieren auffallen oder Sie Informationen in barrierefreier Form benötigen, wenden Sie sich bitte an kontakt@veltor.at.',
+            },
+          ],
+        },
+      },
+    },
+  },
 
-  return (
-    <section className="py-24 bg-[#111827] text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-blue-400">
-            Fokussierte Marktsegmente
-          </h2>
-          <p className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight">
-            Wir bauen nicht für jeden. Wir bauen für Branchen mit hohem Kundenwert.
-          </p>
-          <p className="mt-4 text-slate-400">
-            Wenn ein einziger Kunde bei Ihnen 3.000 € bis 30.000 € wert ist, können Sie es sich betriebswirtschaftlich nicht leisten, auch nur 10 % Ihrer Leads durch technische Trägheit zu verlieren.
-          </p>
-        </div>
+  uk: {
+    metaTitle: 'VELTOR | High-speed web infrastructure & AI automation',
+    metaDescription:
+      'VELTOR delivers high-speed web infrastructure & AI automation for high-ticket businesses across England & Wales and international markets.',
+    header: {
+      skipToContent: 'Skip to main content',
+      cta: 'Request Pipeline Audit',
+      topAria: 'VELTOR — Scroll to top',
+    },
+    hero: {
+      badge: 'VELTOR — High-speed web infrastructure & AI automation | Load Time < 1.5s | PageSpeed 95+',
+      h1Prefix: 'Controlled Velocity. Clear Direction.',
+      h1Highlight: 'High-Speed Web Infrastructure & AI Automation',
+      h1Suffix: 'with zero wasted leads.',
+      subheadline:
+        'VELTOR combines rapid execution and instant lead response with targeted automation. Built for skilled trades, private clinics, property firms, and B2B consultancies capturing high-value enquiries in seconds.',
+      primaryCta: 'Book VELTOR System Check',
+      secondaryCta: 'Calculate Revenue Leakage',
+      metrics: [
+        { value: '< 1.5 sec', label: 'Guaranteed Load Time', accent: 'text-white' },
+        { value: '3 sec', label: 'Lead Routing & Alert', accent: 'text-emerald-400' },
+        { value: '0 %', label: 'Bloated Page-Builder Code', accent: 'text-white' },
+        { value: '100 %', label: 'UK GDPR & PECR Ready', accent: 'text-blue-400' },
+      ],
+    },
+    niches: {
+      eyebrow: 'Focused Commercial Sectors',
+      heading: 'We do not build for everyone. We build for high-ticket operators.',
+      lead: 'When a single client or patient is worth £3,000 to £30,000+, losing even 10% of enquiries to slow response times or friction is an avoidable profit drain.',
+      painLabel: 'Today’s Bottleneck:',
+      solutionLabel: 'The VELTOR System:',
+      items: [
+        {
+          title: 'Trades & Energy Retrofit',
+          subtitle: 'Solar, Heat Pumps, Roofing & Refurbishment',
+          ticket: 'Projects £10,000 – £50,000+',
+          pain: 'Low-value repair requests clog the inbox while high-value retrofit buyers move on after waiting 24–48 hours for a quote.',
+          solution: 'Structured pre-qualification filters project scope, budget, and property status upfront, triggering an instant SMS/email alert to estimating or operations.',
+        },
+        {
+          title: 'Private & Specialist Clinics',
+          subtitle: 'Cosmetic, Dental, Laser & Elective Care',
+          ticket: 'Treatments £3,000 – £8,000+',
+          pain: 'Front-desk teams are tied up on routine calls while private self-pay patients drop off before booking a consultation.',
+          solution: 'Discreet online pre-screening paired with automated confirmation and reminder messaging to cut no-shows.',
+        },
+        {
+          title: 'Property & Development',
+          subtitle: 'Developers, Agents & Commercial Portfolios',
+          ticket: 'High-Value Transactions',
+          pain: 'Casual brochure hunters consume sales time while serious investors or sellers wait too long for a response.',
+          solution: 'Automated intent and qualification routing prioritises serious buyers and sellers immediately.',
+        },
+        {
+          title: 'B2B & Industrial Advisory',
+          subtitle: 'Consultancies, Agencies & Solution Providers',
+          ticket: 'Retainers / Projects £5,000 – £30,000+',
+          pain: 'Web enquiries sit in shared mailboxes while decision-makers contact faster competitors.',
+          solution: 'Guided discovery intake routes qualified prospects straight into your calendar with a structured lead brief.',
+        },
+      ],
+    },
+    leak: {
+      eyebrow: 'Monthly Revenue Leakage',
+      heading: 'Every month, slow follow-up hands high-value deals to faster competitors.',
+      bodyBeforeStrong: 'Prospects rarely complain that your site felt slow or your reply was late.',
+      bodyStrong: 'They simply buy from the first credible operator who responds.',
+      fact1Title: 'Fact 1: Speed to Lead Wins High-Ticket Deals',
+      fact1Body:
+        'Qualifying and responding to an enquiry within 5 minutes dramatically outperforms waiting 30 minutes or several hours.',
+      fact2Title: 'Fact 2: No-Shows & Unqualified Calls',
+      fact2Body:
+        'Without automated confirmations and timely reminders, 20% to 30% of booked calls or appointments can slip—costing real margin every month.',
+      calcTitle: 'Estimate Your Annual Leakage:',
+      calcBadge: 'Live Model',
+      step1Label: '1. Select your sector:',
+      step2Label: '2. Average gross profit / deal value:',
+      sliderAria: 'Average deal value',
+      adjustHint: 'Adjust slider',
+      step3Label: '3. Missed high-value enquiries / no-shows per month:',
+      dealSingular: 'deal',
+      dealPlural: 'deals',
+      dealShortSingular: 'deal',
+      dealShortPlural: 'deals',
+      perMonthSuffix: '/ mo.',
+      annualLossLabel: 'Estimated annual margin lost:',
+      monthlyLossLabel: 'Per month:',
+      counterNote:
+        'The VELTOR Maths: With our £7,000 / €7,000 core system, recovering even one missed high-value client across the year covers the build—turning subsequent wins into net upside.',
+      niches: [
+        { id: 'handwerk', label: 'Trades & Retrofit', defaultTicket: 12000, min: 4000, max: 40000, step: 1000, lostDealsMonth: 1 },
+        { id: 'arzt', label: 'Private Clinic / Self-Pay', defaultTicket: 4000, min: 1500, max: 12000, step: 500, lostDealsMonth: 2 },
+        { id: 'immo', label: 'Property & Development', defaultTicket: 18000, min: 5000, max: 50000, step: 1000, lostDealsMonth: 1 },
+        { id: 'b2b', label: 'B2B & Advisory', defaultTicket: 7500, min: 2500, max: 30000, step: 500, lostDealsMonth: 1 },
+      ],
+    },
+    pillars: {
+      eyebrow: 'The VELTOR Architecture',
+      heading: 'Three pillars built around speed, direction, and automation.',
+      lead: 'High-speed web infrastructure & AI automation: sub-second frontend performance paired with structured qualification and rapid routing.',
+      items: [
+        {
+          step: '01',
+          name: 'Ultra-Fast Frontend',
+          tech: 'Next.js / React / Tailwind CSS',
+          benefit: 'Sub-1.5s target load time. Zero plugin bloat.',
+          desc: 'Lean, engineered web architecture built for fast mobile rendering, clear positioning, and high conversion efficiency.',
+        },
+        {
+          step: '02',
+          name: 'Direct-Response Funnels',
+          tech: 'Qualification Architecture',
+          benefit: 'Structured pre-qualification instead of passive contact forms.',
+          desc: 'Prospects answer focused qualification steps covering scope, budget, and timing so high-intent leads are prioritised cleanly.',
+        },
+        {
+          step: '03',
+          name: 'AI & Workflow Backend',
+          tech: 'Automation & API Routing',
+          benefit: 'Rapid lead dispatch via email, SMS & CRM.',
+          desc: 'Qualified enquiries are organised and routed in seconds to the right team member or leadership contact.',
+        },
+      ],
+    },
+    pricing: {
+      eyebrow: 'Investment & ROI',
+      heading: 'Infrastructure engineered to pay back from your first closed deal.',
+      lead: 'Transparent fixed-fee build packages. Ongoing maintenance and support are offered separately under dedicated terms if required.',
+      vatNote: 'one-off build (excl. applicable tax)',
+      tiers: [
+        {
+          badge: 'Foundation',
+          name: 'VELTOR Core',
+          desc: 'Fast web infrastructure and direct lead capture for businesses establishing speed and authority.',
+          price: '£5,000',
+          cta: 'Select Core Setup',
+          value: 'VELTOR Core (£5k)',
+          featured: false,
+          features: [
+            { ok: true, strong: false, text: 'High-speed brand website (modern frontend stack)' },
+            { ok: true, strong: false, text: 'Target load time < 1.5s (PageSpeed 95+)' },
+            { ok: true, strong: false, text: '1x direct-response landing page' },
+            { ok: true, strong: false, text: 'Automated email lead routing' },
+            { ok: false, strong: false, text: 'No AI lead qualification workflow' },
+            { ok: false, strong: false, text: 'No instant SMS alerts or reminder sequence' },
+          ],
+        },
+        {
+          badge: 'Complete System',
+          pill: 'Most Popular',
+          name: 'VELTOR Vector Engine',
+          desc: 'High-speed web infrastructure & AI automation for rapid lead response and streamlined intake.',
+          price: '£7,000',
+          cta: 'Request Vector Engine',
+          value: 'VELTOR Vector Engine (£7k)',
+          featured: true,
+          roiBox:
+            'ROI Lever: Recovering just one high-value project, two private treatments, or one B2B mandate can cover the build.',
+          features: [
+            { ok: true, strong: true, text: 'Everything in the £5,000 Core build' },
+            { ok: true, strong: true, text: '3-step lead qualifier with structured pre-screening' },
+            { ok: true, strong: true, text: 'Real-time routing: structured email brief & instant SMS' },
+            { ok: true, strong: true, text: 'Booking confirmation & reminder automation' },
+            { ok: true, strong: true, text: 'AI-assisted lead triage for clearer prioritisation' },
+            { ok: true, strong: true, text: 'Handover & launch calibration' },
+          ],
+        },
+        {
+          badge: 'Enterprise',
+          name: 'VELTOR Command',
+          desc: 'For multi-site operators, clinics, or B2B organisations needing custom integrations and tailored workflows.',
+          price: '£10,000',
+          cta: 'Evaluate Command',
+          value: 'VELTOR Command (£10k)',
+          featured: false,
+          features: [
+            { ok: true, strong: true, text: 'Everything in the £7,000 Vector Engine build' },
+            { ok: true, strong: false, text: 'Multi-funnel: main site + 2 targeted landing pages' },
+            { ok: true, strong: false, text: 'Custom CRM, booking, or API integrations' },
+            { ok: true, strong: false, text: 'Expanded AI triage & notification routing' },
+            { ok: true, strong: false, text: 'Post-launch funnel tuning' },
+          ],
+        },
+      ],
+    },
+    funnel: {
+      eyebrow: '3-Minute Readiness Check',
+      heading: 'Map your VELTOR web & automation setup.',
+      selectedPlanPrefix: 'Selected tier:',
+      changePlan: 'change',
+      step1Tab: '1. Sector',
+      step2Tab: '2. Deal Size',
+      step3Tab: '3. Contact',
+      step1Title: 'Which sector best describes your organisation?',
+      industries: [
+        'Trades / Retrofit / Energy',
+        'Private Clinic / Specialist / Surgery',
+        'Property / Development / Agency',
+        'B2B Services / Consultancy / Industry',
+      ],
+      step2Title: 'What is your typical gross profit or value per new client?',
+      ticketSizes: ['Under £3,000', '£3,000 – £8,000', '£8,000 – £25,000', 'Over £25,000'],
+      backBtn: 'Back',
+      toStep3Btn: 'Continue to Step 3',
+      step3Title: 'Where should we send your system review?',
+      nameLabel: 'Your full name *',
+      namePlaceholder: 'e.g. James Patel',
+      companyLabel: 'Company / Clinic *',
+      companyPlaceholder: 'Company or practice name',
+      phoneLabel: 'Business phone (for urgent lead alerts) *',
+      phonePlaceholder: '+44 20 7946 0123',
+      emailLabel: 'Work email address *',
+      emailPlaceholder: 'name@company.co.uk',
+      privacyConsent:
+        'I agree that VELTOR may process my submitted details in accordance with the Privacy Notice (UK GDPR) to respond to my enquiry. You may withdraw consent at any time.',
+      newsletterConsent:
+        'Optional: Send me occasional practical notes and updates from VELTOR (unsubscribe anytime).',
+      privacyError: 'Please confirm that you accept the privacy notice.',
+      networkError: 'Network error while submitting. Please check your connection or contact VELTOR directly.',
+      submittingBtn: 'Submitting enquiry...',
+      submitBtn: 'Request Free System Review',
+      successTitle: 'Enquiry received by VELTOR.',
+      successBody:
+        'Your details have been routed to VELTOR. We will review your setup and follow up by phone or email shortly.',
+    },
+    cookie: {
+      ariaLabel: 'Cookie preferences (UK · PECR & UK GDPR)',
+      title: 'VELTOR Cookies & Privacy (UK)',
+      body: 'Under PECR and UK GDPR, we do not load non-essential analytics or marketing scripts without your prior consent. Essential technical mechanisms required for form security remain active.',
+      rejectAll: 'Reject All',
+      acceptAll: 'Accept All',
+    },
+    footer: {
+      brandDesc:
+        'High-speed web infrastructure & AI automation for high-value businesses in England & Wales and international markets.',
+      complianceBadge: 'UK GDPR · PECR · WCAG 2.2 AA',
+      colTitle: 'Legal Notice (UK)',
+      imprintLink: 'Legal Notice & Company Info',
+      privacyLink: 'Privacy & Cookies Policy',
+      accessibilityLink: 'Accessibility Statement (WCAG 2.2 AA)',
+      revokeCookiesLink: 'Manage / Withdraw Cookie Consent',
+      locationTitle: 'Operations & Contact',
+      addressLine1: 'VELTOR (Cross-border operations from Vienna)',
+      addressLine2: 'Neulerchenfelderstraße 68 Top 1',
+      addressLine3: '1160 Vienna, Austria · contact@veltor.at',
+      copyright: 'VELTOR. All rights reserved.',
+      tagline: 'High-speed web infrastructure & AI automation.',
+      closeAria: 'Close',
+      closeBtn: 'Close',
+      modals: {
+        impressum: {
+          title: 'Legal Notice & Company Information (United Kingdom — England & Wales)',
+          blocks: [
+            {
+              heading: 'Operator & Cross-Border Provision',
+              text: 'VELTOR (operated by Ante Katic, Neulerchenfelderstraße 68 Top 1, 1160 Vienna, Austria; contact: contact@veltor.at) provides digital infrastructure and automation services to clients in England & Wales.',
+            },
+            {
+              heading: 'Companies Act 2006 & Contract Terms',
+              text: 'Where services are delivered via a UK-registered entity, registered company name, Companies House number, and registered office address are specified in the order schedule. B2B engagements are governed by the agreed contract terms and governing law/jurisdiction clause; consumer rights under the Consumer Rights Act 2015 and Consumer Contracts Regulations apply where applicable to consumers.',
+            },
+          ],
+        },
+        datenschutz: {
+          title: 'Privacy & Cookies Notice (UK GDPR, Data Protection Act 2018 & PECR)',
+          blocks: [
+            {
+              heading: '1. Controller & ICO',
+              text: 'Personal data submitted through this website is handled in accordance with the UK GDPR and the Data Protection Act 2018. If you have unresolved concerns regarding personal data, you have the right to complain to the Information Commissioner’s Office (ICO).',
+            },
+            {
+              heading: '2. Cookies & Marketing (PECR)',
+              text: 'Non-essential cookies or analytics scripts require prior opt-in consent under PECR (Regulation 6). Marketing emails are sent only with prior consent (or where permitted under soft opt-in rules for existing customers with clear opt-out).',
+            },
+            {
+              heading: '3. Data Rights & AI Transparency',
+              text: 'You have rights of access, rectification, erasure, restriction, objection, and data portability under UK GDPR. Any AI-assisted lead triage supports workflow organisation without replacing human decision-making.',
+            },
+          ],
+        },
+        accessibility: {
+          title: 'Accessibility Statement (WCAG 2.2 Level AA / EN 301 549)',
+          blocks: [
+            {
+              heading: 'Conformance Target',
+              text: 'This site is designed toward WCAG 2.2 Level AA and EN 301 549, including keyboard focus visibility, contrast ratios of at least 4.5:1, semantic landmarks, and accessible modal controls.',
+            },
+            {
+              heading: 'Contact for Adjustments',
+              text: 'To report an accessibility issue or request information in an alternative format, contact contact@veltor.at.',
+            },
+          ],
+        },
+      },
+    },
+  },
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-          {niches.map((niche, index) => (
-            <div
-              key={index}
-              className="p-8 rounded-xl bg-[#1E293B] border border-slate-800 hover:border-slate-700 transition-all flex flex-col justify-between"
-            >
-              <div>
-                <div className="flex items-center justify-between mb-4">
-                  <div className="p-3 bg-slate-900 rounded-lg border border-slate-800">
-                    {niche.icon}
-                  </div>
-                  <span className="text-xs font-bold px-3 py-1 bg-blue-950 text-blue-300 border border-blue-800 rounded-full">
-                    {niche.ticket}
-                  </span>
-                </div>
-                <h3 className="text-xl font-bold text-white">{niche.title}</h3>
-                <p className="text-xs text-slate-400 mb-6 font-medium">{niche.subtitle}</p>
-                
-                <div className="space-y-4 text-sm">
-                  <div className="p-4 rounded-lg bg-red-950/20 border border-red-900/30 text-slate-300">
-                    <span className="text-red-400 font-semibold block mb-1">Das Problem heute:</span>
-                    {niche.pain}
-                  </div>
-                  <div className="p-4 rounded-lg bg-emerald-950/20 border border-emerald-900/30 text-slate-300">
-                    <span className="text-emerald-400 font-semibold block mb-1">Die Convect-Lösung:</span>
-                    {niche.solution}
-                  </div>
-                </div>
-              </div>
-            </div>
-          ))}
-        </div>
-
-      </div>
-    </section>
-  );
-}
+  ie: {
+    metaTitle: 'VELTOR | High-speed web infrastructure & AI automation',
+    metaDescription:
+      'VELTOR delivers high-speed web infrastructure & AI automation for high-value businesses in Ireland and international markets.',
+    header: {
+      skipToContent: 'Skip to main content',
+      cta: 'Request Pipeline Audit',
+      topAria: 'VELTOR — Scroll to top',
+    },
+    hero: {
+      badge: 'VELTOR — High-speed web infrastructure & AI automation | Load Time < 1.5s | PageSpeed 95+',
+      h1Prefix: 'Controlled Velocity. Clear Direction.',
+      h1Highlight: 'High-Speed Web Infrastructure & AI Automation',
+      h1Suffix: 'with zero wasted leads.',
+      subheadline:
+        'VELTOR delivers rapid execution and instant lead response paired with targeted automation. Built for trades, clinics, property operators, and B2B consultancies turning high-intent enquiries into revenue.',
+      primaryCta: 'Book VELTOR System Check',
+      secondaryCta: 'Calculate Revenue Leakage',
+      metrics: [
+        { value: '< 1.5 sec', label: 'Guaranteed Load Time', accent: 'text-white' },
+        { value: '3 sec', label: 'Lead Routing & Alert', accent: 'text-emerald-400' },
+        { value: '0 %', label: 'Bloated Page-Builder Code', accent: 'text-white' },
+        { value: '100 %', label: 'EU GDPR & ePrivacy Ready', accent: 'text-blue-400' },
+      ],
+    },
+    niches: {
+      eyebrow: 'Focused Commercial Sectors',
+      heading: 'We do not build for everyone. We build for high-ticket operators.',
+      lead: 'When a single customer or patient is worth €3,000 to €30,000+, losing even 10% of enquiries to slow follow-up or friction directly erodes margin.',
+      painLabel: 'Today’s Bottleneck:',
+      solutionLabel: 'The VELTOR System:',
+      items: [
+        {
+          title: 'Trades & Energy Retrofit',
+          subtitle: 'Solar, Heat Pumps, Roofing & Refurbishment',
+          ticket: 'Projects €10,000 – €50,000+',
+          pain: 'Minor repair enquiries crowd out high-value retrofit leads that go cold after waiting 24–48 hours for a callback.',
+          solution: 'Targeted pre-qualification captures project scope, budget, and property readiness upfront with instant SMS/email routing.',
+        },
+        {
+          title: 'Private & Specialist Clinics',
+          subtitle: 'Cosmetic, Dental, Laser & Specialist Care',
+          ticket: 'Treatments €3,000 – €8,000+',
+          pain: 'Reception teams handle high call volumes while private self-pay patients leave without booking.',
+          solution: 'Structured online pre-screening paired with automated confirmations and reminders to reduce no-shows.',
+        },
+        {
+          title: 'Property & Development',
+          subtitle: 'Developers, Agents & Commercial Portfolios',
+          ticket: 'High-Value Transactions',
+          pain: 'Low-intent brochure requests absorb sales hours while qualified buyers and sellers wait too long.',
+          solution: 'Automated qualification filters intent upfront and escalates priority leads immediately.',
+        },
+        {
+          title: 'B2B & Industrial Advisory',
+          subtitle: 'Consultancies, Agencies & Solution Providers',
+          ticket: 'Retainers / Projects €5,000 – €30,000+',
+          pain: 'Inbound leads sit in shared inboxes while decision-makers move on to faster providers.',
+          solution: 'Guided qualification routes high-fit leads directly to your calendar with structured context.',
+        },
+      ],
+    },
+    leak: {
+      eyebrow: 'Monthly Revenue Leakage',
+      heading: 'Every month, slow follow-up hands high-value deals to faster competitors.',
+      bodyBeforeStrong: 'Prospects rarely complain that your site was slow or your response was delayed.',
+      bodyStrong: 'They simply buy from the first credible provider that responds.',
+      fact1Title: 'Fact 1: Speed to Lead Wins High-Ticket Deals',
+      fact1Body:
+        'Qualifying and responding to an enquiry within 5 minutes is far more effective than waiting 30 minutes or several hours.',
+      fact2Title: 'Fact 2: No-Shows & Unqualified Calls',
+      fact2Body:
+        'Without automated confirmations and timely reminders, 20% to 30% of booked appointments or calls can slip—costing real revenue every month.',
+      calcTitle: 'Estimate Your Annual Leakage:',
+      calcBadge: 'Live Model',
+      step1Label: '1. Select your sector:',
+      step2Label: '2. Average gross profit / deal value:',
+      sliderAria: 'Average deal value',
+      adjustHint: 'Adjust slider',
+      step3Label: '3. Missed high-value enquiries / no-shows per month:',
+      dealSingular: 'deal',
+      dealPlural: 'deals',
+      dealShortSingular: 'deal',
+      dealShortPlural: 'deals',
+      perMonthSuffix: '/ mo.',
+      annualLossLabel: 'Estimated annual margin lost:',
+      monthlyLossLabel: 'Per month:',
+      counterNote:
+        'The VELTOR Maths: With our €7,000 core system, recovering just one missed high-value client across the year covers the build—turning subsequent wins into net upside.',
+      niches: [
+        { id: 'handwerk', label: 'Trades & Retrofit', defaultTicket: 12000, min: 4000, max: 40000, step: 1000, lostDealsMonth: 1 },
+        { id: 'arzt', label: 'Private Clinic / Self-Pay', defaultTicket: 4000, min: 1500, max: 12000, step: 500, lostDealsMonth: 2 },
+        { id: 'immo', label: 'Property & Development', defaultTicket: 18000, min: 5000, max: 50000, step: 1000, lostDealsMonth: 1 },
+        { id: 'b2b', label: 'B2B & Advisory', defaultTicket: 7500, min: 2500, max: 30000, step: 500, lostDealsMonth: 1 },
+      ],
+    },
+    pillars: {
+      eyebrow: 'The VELTOR Architecture',
+      heading: 'Three pillars built around speed, direction, and automation.',
+      lead: 'High-speed web infrastructure & AI automation: sub-second frontend delivery paired with structured qualification and rapid routing.',
+      items: [
+        {
+          step: '01',
+          name: 'Ultra-Fast Frontend',
+          tech: 'Next.js / React / Tailwind CSS',
+          benefit: 'Target load time under 1.5s. Zero plugin bloat.',
+          desc: 'Lean, engineered frontend architecture designed for rapid mobile loading, clear authority, and smooth conversion.',
+        },
+        {
+          step: '02',
+          name: 'Direct-Response Funnels',
+          tech: 'Qualification Architecture',
+          benefit: 'Structured pre-qualification instead of passive contact forms.',
+          desc: 'Prospects complete focused qualification steps covering scope, budget, and timing so high-value enquiries are prioritised.',
+        },
+        {
+          step: '03',
+          name: 'AI & Workflow Backend',
+          tech: 'Automation & API Routing',
+          benefit: 'Rapid lead dispatch via email, SMS & CRM.',
+          desc: 'Qualified leads are structured and routed in seconds to the right team member or decision-maker.',
+        },
+      ],
+    },
+    pricing: {
+      eyebrow: 'Investment & ROI',
+      heading: 'Infrastructure engineered to pay back from your first closed deal.',
+      lead: 'Transparent fixed-fee build packages. Ongoing maintenance is offered separately under dedicated terms if needed.',
+      vatNote: 'one-off build (excl. applicable VAT)',
+      tiers: [
+        {
+          badge: 'Foundation',
+          name: 'VELTOR Core',
+          desc: 'Fast web infrastructure and direct lead capture for businesses establishing speed and authority.',
+          price: '€5,000',
+          cta: 'Select Core Setup',
+          value: 'VELTOR Core (€5k)',
+          featured: false,
+          features: [
+            { ok: true, strong: false, text: 'High-speed brand website (modern frontend stack)' },
+            { ok: true, strong: false, text: 'Target load time < 1.5s (PageSpeed 95+)' },
+            { ok: true, strong: false, text: '1x direct-response landing page' },
+            { ok: true, strong: false, text: 'Automated email lead routing' },
+            { ok: false, strong: false, text: 'No AI lead qualification workflow' },
+            { ok: false, strong: false, text: 'No instant SMS alerts or reminder sequence' },
+          ],
+        },
+        {
+          badge: 'Complete System',
+          pill: 'Most Popular',
+          name: 'VELTOR Vector Engine',
+          desc: 'High-speed web infrastructure & AI automation for rapid lead response and streamlined intake.',
+          price: '€7,000',
+          cta: 'Request Vector Engine',
+          value: 'VELTOR Vector Engine (€7k)',
+          featured: true,
+          roiBox:
+            'ROI Lever: Recovering just one high-value project, two private treatments, or one B2B deal can cover the build.',
+          features: [
+            { ok: true, strong: true, text: 'Everything in the €5,000 Core build' },
+            { ok: true, strong: true, text: '3-step lead qualifier with structured pre-screening' },
+            { ok: true, strong: true, text: 'Real-time routing: structured email brief & instant SMS' },
+            { ok: true, strong: true, text: 'Booking confirmation & reminder automation' },
+            { ok: true, strong: true, text: 'AI-assisted lead triage for clearer prioritisation' },
+            { ok: true, strong: true, text: 'Handover & launch calibration' },
+          ],
+        },
+        {
+          badge: 'Enterprise',
+          name: 'VELTOR Command',
+          desc: 'For multi-site operators, clinics, or B2B organisations needing custom integrations and tailored workflows.',
+          price: '€10,000',
+          cta: 'Evaluate Command',
+          value: 'VELTOR Command (€10k)',
+          featured: false,
+          features: [
+            { ok: true, strong: true, text: 'Everything in the €7,000 Vector Engine build' },
+            { ok: true, strong: false, text: 'Multi-funnel: main site + 2 targeted landing pages' },
+            { ok: true, strong: false, text: 'Custom CRM, booking, or API integrations' },
+            { ok: true, strong: false, text: 'Expanded AI triage & notification routing' },
+            { ok: true, strong: false, text: 'Post-launch funnel tuning' },
+          ],
+        },
+      ],
+    },
+    funnel: {
+      eyebrow: '3-Minute Readiness Check',
+      heading: 'Map your VELTOR web & automation setup.',
+      selectedPlanPrefix: 'Selected tier:',
+      changePlan: 'change',
+      step1Tab: '1. Sector',
+      step2Tab: '2. Deal Size',
+      step3Tab: '3. Contact',
+      step1Title: 'Which sector best describes your organisation?',
+      industries: [
+        'Trades / Retrofit / Energy',
+        'Private Clinic / Specialist / Surgery',
+        'Property / Development / Agency',
+        'B2B Services / Consultancy / Industry',
+      ],
+      step2Title: 'What is your typical gross profit or value per new client?',
+      ticketSizes: ['Under €3,000', '€3,000 – €8,000', '€8,000 – €25,000', 'Over €25,000'],
+      backBtn: 'Back',
+      toStep3Btn: 'Continue to Step 3',
+      step3Title: 'Where should we send your system review?',
+      nameLabel: 'Your full name *',
+      namePlaceholder: 'e.g. Aoife Byrne',
+      companyLabel: 'Company / Clinic *',
+      companyPlaceholder: 'Company or practice name',
+      phoneLabel: 'Business phone (for urgent lead alerts) *',
+      phonePlaceholder: '+353 1 555 0199',
+      emailLabel: 'Work email address *',
+      emailPlaceholder: 'name@company.ie',
+      privacyConsent:
+        'I agree that VELTOR may process my submitted details in accordance with the Privacy Notice (EU GDPR & Irish Data Protection Act 2018) to handle my enquiry. Consent may be withdrawn at any time.',
+      newsletterConsent:
+        'Optional: Send me occasional practical notes and updates from VELTOR (unsubscribe anytime).',
+      privacyError: 'Please confirm that you accept the privacy notice.',
+      networkError: 'Network error while submitting. Please check your connection or contact VELTOR directly.',
+      submittingBtn: 'Submitting enquiry...',
+      submitBtn: 'Request Free System Review',
+      successTitle: 'Enquiry received by VELTOR.',
+      successBody:
+        'Your details have been routed to VELTOR. We will review your setup and follow up by phone or email shortly.',
+    },
+    cookie: {
+      ariaLabel: 'Cookie preferences (Ireland · S.I. No. 336/2011 & EU GDPR)',
+      title: 'VELTOR Cookies & Privacy (Ireland)',
+      body: 'Under the Irish ePrivacy Regulations (S.I. No. 336 of 2011) and EU GDPR, non-essential analytics or marketing scripts are only loaded after your prior opt-in consent. Strictly necessary technical functions remain active.',
+      rejectAll: 'Reject All',
+      acceptAll: 'Accept All',
+    },
+    footer: {
+      brandDesc:
+        'High-speed web infrastructure & AI automation for high-value businesses in Ireland and international markets.',
+      complianceBadge: 'EU GDPR · S.I. 336/2011 · WCAG 2.2 AA',
+      colTitle: 'Legal Notice (Ireland)',
+      imprintLink: 'Legal Notice & Company Info',
+      privacyLink: 'Privacy & Cookies Policy',
+      accessibilityLink: 'Accessibility Statement (WCAG 2.2 AA)',
+      revokeCookiesLink: 'Manage / Withdraw Cookie Consent',
+      locationTitle: 'Operations & Contact',
+      addressLine1: 'VELTOR (Cross-border operations from Vienna)',
+      addressLine2: 'Neulerchenfelderstraße 68 Top 1',
+      addressLine3: '1160 Vienna, Austria · contact@veltor.at',
+      copyright: 'VELTOR. All rights reserved.',
+      tagline: 'High-speed web infrastructure & AI automation.',
+      closeAria: 'Close',
+      closeBtn: 'Close',
+      modals: {
+        impressum: {
+          title: 'Legal Notice & Company Information (Ireland — Companies Act 2014 & E-Commerce Regs 2003)',
+          blocks: [
+            {
+              heading: 'Operator & Cross-Border Provision',
+              text: 'VELTOR (operated by Ante Katic, Neulerchenfelderstraße 68 Top 1, 1160 Vienna, Austria; contact: contact@veltor.at) provides web infrastructure and automation services across Ireland and international markets.',
+            },
+            {
+              heading: 'Irish Corporate, VAT & Consumer / Commercial Terms',
+              text: 'Where an Irish-registered entity or Irish VAT registration applies to a specific engagement, its registered company name, CRO number, registered office address, and VAT number are stated in the contract schedule. Consumer engagements are subject to the Consumer Rights Act 2022 and applicable EU/Irish distance/off-premises rules where relevant; B2B engagements follow agreed commercial terms.',
+            },
+          ],
+        },
+        datenschutz: {
+          title: 'Privacy & Cookies Notice (EU GDPR, Irish Data Protection Act 2018 & S.I. No. 336/2011)',
+          blocks: [
+            {
+              heading: '1. Data Controller & Data Protection Commission (DPC)',
+              text: 'Personal data submitted via this site is processed under the EU General Data Protection Regulation (EU GDPR) and the Irish Data Protection Act 2018. You have the right to lodge a complaint with the Data Protection Commission (DPC) in Ireland.',
+            },
+            {
+              heading: '2. Cookies & Electronic Marketing (S.I. No. 336 of 2011)',
+              text: 'Prior opt-in consent is obtained before setting non-essential cookies or analytics scripts under the European Communities (Electronic Communications Networks and Services) (Privacy and Electronic Communications) Regulations 2011 (S.I. No. 336 of 2011). Direct marketing requires prior consent or an applicable existing-customer soft opt-in with immediate opt-out.',
+            },
+            {
+              heading: '3. Data Subject Rights & AI Transparency',
+              text: 'You have rights of access, rectification, erasure, restriction, data portability, and objection under EU GDPR. Any AI-assisted lead triage supports workflow organisation without replacing human oversight.',
+            },
+          ],
+        },
+        accessibility: {
+          title: 'Accessibility Statement (WCAG 2.2 Level AA / EN 301 549 / S.I. No. 636/2023)',
+          blocks: [
+            {
+              heading: 'Conformance Target',
+              text: 'This website aligns with WCAG 2.2 Level AA and EN 301 549 requirements, including keyboard focus visibility, >= 4.5:1 contrast, semantic landmarks, and accessible modal dialogs.',
+            },
+            {
+              heading: 'Feedback & Assistance',
+              text: 'If you experience any accessibility barrier or need information in another format, please contact contact@veltor.at.',
+            },
+          ],
+        },
+      },
+    },
+  },
+};
 </file>
 
 <file path="src/App.css">
@@ -410,10 +1211,6 @@ export default function NicheMatrix() {
 }
 </file>
 
-<file path="src/index.css">
-@import "tailwindcss";
-</file>
-
 <file path="src/main.jsx">
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
@@ -513,34 +1310,126 @@ If you are developing a production application, we recommend using TypeScript wi
 }
 </file>
 
+<file path="src/components/NicheMatrix.jsx">
+import React from 'react';
+
+export default function NicheMatrix({ content }) {
+  const icons = [
+    <svg key="0" className="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" />
+    </svg>,
+    <svg key="1" className="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
+    </svg>,
+    <svg key="2" className="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+    </svg>,
+    <svg key="3" className="w-6 h-6 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+    </svg>,
+  ];
+
+  return (
+    <section className="py-24 bg-[#111827] text-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div className="text-center max-w-3xl mx-auto mb-16">
+          <h2 className="text-xs font-semibold uppercase tracking-widest text-blue-400">
+            {content.eyebrow}
+          </h2>
+          <p className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight">
+            {content.heading}
+          </p>
+          <p className="mt-4 text-slate-400">
+            {content.lead}
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {content.items.map((niche, index) => (
+            <div
+              key={index}
+              className="p-8 rounded-xl bg-[#1E293B] border border-slate-800 hover:border-slate-700 transition-all flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-4">
+                  <div className="p-3 bg-slate-900 rounded-lg border border-slate-800">
+                    {icons[index]}
+                  </div>
+                  <span className="text-xs font-bold px-3 py-1 bg-blue-950 text-blue-300 border border-blue-800 rounded-full">
+                    {niche.ticket}
+                  </span>
+                </div>
+                <h3 className="text-xl font-bold text-white">{niche.title}</h3>
+                <p className="text-xs text-slate-400 mb-6 font-medium">{niche.subtitle}</p>
+
+                <div className="space-y-4 text-sm">
+                  <div className="p-4 rounded-lg bg-red-950/20 border border-red-900/30 text-slate-300">
+                    <span className="text-red-400 font-semibold block mb-1">{content.painLabel}</span>
+                    {niche.pain}
+                  </div>
+                  <div className="p-4 rounded-lg bg-emerald-950/20 border border-emerald-900/30 text-slate-300">
+                    <span className="text-emerald-400 font-semibold block mb-1">{content.solutionLabel}</span>
+                    {niche.solution}
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+      </div>
+    </section>
+  );
+}
+</file>
+
+<file path="src/index.css">
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+section[id],
+div[id="funnel"] {
+  scroll-margin-top: 5rem;
+}
+
+:focus-visible {
+  outline: 2px solid #38bdf8;
+  outline-offset: 2px;
+}
+</file>
+
 <file path="src/components/CookieBanner.jsx">
 import React, { useState, useEffect } from 'react';
 
-export default function CookieBanner() {
+export default function CookieBanner({ content, jurisdiction }) {
   const [visible, setVisible] = useState(false);
+  const storageKey = `veltor_cookie_consent_${jurisdiction}`;
 
   useEffect(() => {
-    const consent = localStorage.getItem('convect_cookie_consent');
+    const consent = localStorage.getItem(storageKey);
     if (!consent) {
       setVisible(true);
     }
 
-    // Hört auf den Widerruf-Klick aus dem Footer
     const handleShowBanner = () => {
       setVisible(true);
     };
 
     window.addEventListener('show-cookie-banner', handleShowBanner);
     return () => window.removeEventListener('show-cookie-banner', handleShowBanner);
-  }, []);
+  }, [storageKey]);
 
   const handleAccept = () => {
-    localStorage.setItem('convect_cookie_consent', 'all');
+    localStorage.setItem(storageKey, 'all');
     setVisible(false);
   };
 
   const handleDecline = () => {
-    localStorage.setItem('convect_cookie_consent', 'essential');
+    localStorage.setItem(storageKey, 'essential');
     setVisible(false);
   };
 
@@ -549,18 +1438,15 @@ export default function CookieBanner() {
   return (
     <div
       role="region"
-      aria-label="Cookie-Einstellungen"
-      className="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:max-w-md z-50 p-6 rounded-xl bg-[#1E293B] border border-slate-700 shadow-2xl text-white animate-in fade-in duration-200"
+      aria-label={content.ariaLabel}
+      className="fixed bottom-4 left-4 right-4 sm:left-auto sm:right-6 sm:max-w-md z-50 p-6 rounded-xl bg-[#1E293B] border border-slate-700 shadow-2xl text-white"
     >
       <div className="flex items-center gap-2 mb-3">
         <span className="w-2 h-2 rounded-full bg-blue-500" />
-        <h4 className="text-sm font-bold">Privatsphäre &amp; Datensparsamkeit</h4>
+        <h4 className="text-sm font-bold">{content.title}</h4>
       </div>
       <p className="text-xs text-slate-300 leading-relaxed">
-        Wir setzen standardmäßig keine Marketing-Cookies vor Ihrer Zustimmung ein. Wir verwenden ausschließlich technisch notwendige Session-Mechanismen zur Ausführung von Vorqualifizierungs-Anfragen. Weitere Details finden Sie in unserer{' '}
-        <a href="/datenschutz" className="text-blue-400 underline">
-          Datenschutzerklärung
-        </a>.
+        {content.body}
       </p>
 
       <div className="mt-5 grid grid-cols-2 gap-3">
@@ -569,14 +1455,14 @@ export default function CookieBanner() {
           onClick={handleDecline}
           className="py-2 px-4 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-600 text-xs font-bold transition-colors cursor-pointer"
         >
-          Nur Notwendige
+          {content.rejectAll}
         </button>
         <button
           type="button"
           onClick={handleAccept}
           className="py-2 px-4 rounded-lg bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold transition-colors cursor-pointer"
         >
-          Alle Akzeptieren
+          {content.acceptAll}
         </button>
       </div>
     </div>
@@ -587,43 +1473,38 @@ export default function CookieBanner() {
 <file path="src/components/HeroAuthority.jsx">
 import React from 'react';
 
-export default function HeroAuthority({ onCtaClick }) {
+export default function HeroAuthority({ content, onCtaClick }) {
   return (
     <section className="relative overflow-hidden bg-[#0B0F17] pt-24 pb-20 md:pt-32 md:pb-28 text-[#F8FAFC]">
-      {/* Background Subtle Glow Grid */}
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-blue-900/20 via-transparent to-transparent pointer-events-none" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="flex flex-col items-center text-center">
-          
-          {/* Live Performance & Authority Badge */}
-          <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#1E293B] border border-slate-800 text-xs font-semibold uppercase tracking-wider text-emerald-400 mb-8 shadow-inner">
+
+          <div className="inline-flex flex-wrap items-center justify-center gap-2 px-4 py-1.5 rounded-full bg-[#1E293B] border border-slate-800 text-xs font-semibold uppercase tracking-wider text-emerald-400 mb-8 shadow-inner">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-            <span>Garantierte Ladezeit: &lt; s1.5s | Google PageSpeed 95+ | Zero-Bloat Code</span>
+            <span>{content.badge}</span>
           </div>
 
-          {/* Hard-Hitting Direct-Response Headline */}
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-extrabold tracking-tight text-white max-w-4xl leading-[1.15]">
-            Schluss mit lahmen Baukästen und versickerten Leads.{' '}
+            {content.h1Prefix}{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-emerald-400">
-              High-Ticket-Infrastruktur
+              {content.h1Highlight}
             </span>{' '}
-            für Ihren Betrieb.
+            {content.h1Suffix}
           </h1>
 
-          {/* Subheadline (Hormozi / Sales-Engineering Framing) */}
           <p className="mt-6 text-lg sm:text-xl text-slate-400 max-w-2xl leading-relaxed">
-            Convect entwickelt maßgeschneiderte High-Speed-Websysteme gekoppelt mit autonomen Make.com-Pipelines. 
-            Für Fachärzte, Handwerksbetriebe, Bauträger und B2B-Dienstleister, die Anfragen ab 3.000 € bis 30.000 €+ in Sekunden erfassen, vorqualifizieren und abschließen wollen.
+            {content.subheadline}
           </p>
 
-          {/* Dual Action Buttons */}
           <div className="mt-10 flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
             <button
+              type="button"
               onClick={onCtaClick}
-              className="px-8 py-4 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg transition-all duration-200 shadow-lg shadow-blue-600/30 flex items-center justify-center gap-3 group"
+              className="px-8 py-4 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg transition-all duration-200 shadow-lg shadow-blue-600/30 flex items-center justify-center gap-3 group cursor-pointer"
             >
-              <span>Vertriebs-Audit &amp; Pipeline-Check buchen</span>
+              <span>{content.primaryCta}</span>
               <svg className="w-5 h-5 group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
               </svg>
@@ -632,28 +1513,17 @@ export default function HeroAuthority({ onCtaClick }) {
               href="#problem"
               className="px-8 py-4 bg-[#1E293B] hover:bg-slate-800 text-slate-300 font-semibold rounded-lg border border-slate-700 transition-colors flex items-center justify-center"
             >
-              Umsatz-Verlust kalkulieren
+              {content.secondaryCta}
             </a>
           </div>
 
-          {/* Proof / Trust Metrics */}
           <div className="mt-16 pt-12 border-t border-slate-800/80 grid grid-cols-2 md:grid-cols-4 gap-8 w-full">
-            <div>
-              <div className="text-3xl font-bold text-white">&lt; 1.5 Sek.</div>
-              <div className="text-xs text-slate-400 uppercase tracking-wider mt-1">Garantierte Ladezeit</div>
-            </div>
-            <div>
-              <div className="text-3xl font-bold text-emerald-400">3 Sek.</div>
-              <div className="text-xs text-slate-400 uppercase tracking-wider mt-1">Lead-to-SMS/Mail Reaktionszeit</div>
-            </div>
-            <div>
-              <div className="text-3xl font-bold text-white">0 %</div>
-              <div className="text-xs text-slate-400 uppercase tracking-wider mt-1">WordPress / Plugin-Ballast</div>
-            </div>
-            <div>
-              <div className="text-3xl font-bold text-blue-400">100 %</div>
-              <div className="text-xs text-slate-400 uppercase tracking-wider mt-1">DACH DSGVO-Konformität</div>
-            </div>
+            {content.metrics.map((m, idx) => (
+              <div key={idx}>
+                <div className={`text-3xl font-bold ${m.accent}`}>{m.value}</div>
+                <div className="text-xs text-slate-400 uppercase tracking-wider mt-1">{m.label}</div>
+              </div>
+            ))}
           </div>
 
         </div>
@@ -664,59 +1534,54 @@ export default function HeroAuthority({ onCtaClick }) {
 </file>
 
 <file path="src/components/LeadQualifierFunnel.jsx">
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 
-export default function LeadQualifierFunnel({ selectedPlan, onResetPlan }) {
+export default function LeadQualifierFunnel({ content, jurisdiction, selectedPlan, onResetPlan }) {
   const [step, setStep] = useState(1);
   const [formData, setFormData] = useState({
     industry: '',
     ticketSize: '',
-    leadTimeWaste: '',
     fullName: '',
     company: '',
     workEmail: '',
     phone: '',
-    preferredPackage: selectedPlan || 'Noch unentschieden',
     privacyAccepted: false,
+    marketingOptIn: false,
   });
   const [status, setStatus] = useState({ loading: false, success: false, error: null });
 
-  const handleNextStep = () => setStep((prev) => prev + 1);
+  useEffect(() => {
+    setFormData((prev) => ({ ...prev, industry: '', ticketSize: '' }));
+  }, [jurisdiction]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
     if (!formData.privacyAccepted) {
-      setStatus({ loading: false, success: false, error: 'Bitte stimmen Sie den Datenschutzbestimmungen zu.' });
+      setStatus({ loading: false, success: false, error: content.privacyError });
       return;
     }
 
     setStatus({ loading: true, error: null, success: false });
 
-    // Vorbereitung der Make.com Webhook Payload
     const payload = {
-      source: 'Convect High-Ticket Qualifier',
+      source: 'VELTOR Qualifier',
+      jurisdiction,
       submittedAt: new Date().toISOString(),
       industry: formData.industry,
       averageDealSize: formData.ticketSize,
-      internalFriction: formData.leadTimeWaste,
-      preferredTier: formData.preferredPackage,
+      preferredTier: selectedPlan || 'Undecided',
+      marketingOptIn: Boolean(formData.marketingOptIn),
       contact: {
         fullName: formData.fullName,
         company: formData.company,
         workEmail: formData.workEmail,
         phone: formData.phone,
       },
-      routingTargets: {
-        alertChannels: ['Email', 'SMS'],
-      },
     };
 
     try {
       const webhookUrl = import.meta.env.VITE_MAKE_WEBHOOK_URL;
-
       if (!webhookUrl) {
-        console.warn('VITE_MAKE_WEBHOOK_URL ist nicht gesetzt. Demo-Payload im Dev-Modus:', payload);
-        // Simulation bei fehlendem Webhook
         await new Promise((resolve) => setTimeout(resolve, 800));
       } else {
         const response = await fetch(webhookUrl, {
@@ -724,19 +1589,16 @@ export default function LeadQualifierFunnel({ selectedPlan, onResetPlan }) {
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload),
         });
-
         if (!response.ok) {
-          throw new Error('Fehler bei der Übertragung zu Make.com.');
+          throw new Error('Submission failed');
         }
       }
-
       setStatus({ loading: false, success: true, error: null });
-    } catch (err) {
-      console.error(err);
+    } catch {
       setStatus({
         loading: false,
         success: false,
-        error: 'Verbindungsfehler beim Absenden. Bitte prüfen Sie Ihre Verbindung oder kontaktieren Sie uns direkt.',
+        error: content.networkError,
       });
     }
   };
@@ -750,11 +1612,8 @@ export default function LeadQualifierFunnel({ selectedPlan, onResetPlan }) {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M5 13l4 4L19 7" />
             </svg>
           </div>
-          <h2 className="text-3xl font-extrabold text-white">Vielen Dank für Ihre Anfrage.</h2>
-          <p className="mt-4 text-slate-300">
-            Ihre Angaben wurden via Make.com in Sekundenschnelle an unsere Geschäftsleitung übermittelt. 
-            Wir prüfen die Machbarkeit und melden uns innerhalb der nächsten 4 Stunden telefonisch oder per E-Mail bei Ihnen.
-          </p>
+          <h2 className="text-3xl font-extrabold text-white">{content.successTitle}</h2>
+          <p className="mt-4 text-slate-300">{content.successBody}</p>
         </div>
       </section>
     );
@@ -763,50 +1622,44 @@ export default function LeadQualifierFunnel({ selectedPlan, onResetPlan }) {
   return (
     <section id="funnel" className="py-24 bg-[#111827] text-white">
       <div className="max-w-3xl mx-auto px-4 sm:px-6">
-        
+
         <div className="text-center mb-12">
           <span className="text-xs font-bold uppercase tracking-widest text-emerald-400">
-            3-Minuten Potenzial-Check
+            {content.eyebrow}
           </span>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-2">
-            Lassen Sie uns Ihre Vertriebs-Infrastruktur berechnen.
+            {content.heading}
           </h2>
           {selectedPlan && (
             <div className="mt-3 inline-flex items-center gap-2 text-xs bg-blue-950/70 border border-blue-800 text-blue-300 px-3 py-1 rounded-full">
-              <span>Ausgewähltes Paket: <strong>{selectedPlan}</strong></span>
-              <button onClick={onResetPlan} className="hover:text-white underline">ändern</button>
+              <span>{content.selectedPlanPrefix} <strong>{selectedPlan}</strong></span>
+              <button type="button" onClick={onResetPlan} className="hover:text-white underline cursor-pointer">
+                {content.changePlan}
+              </button>
             </div>
           )}
         </div>
 
         <div className="bg-[#1E293B] border border-slate-800 rounded-2xl p-6 sm:p-10 shadow-2xl">
-          
-          {/* Step Indicators */}
           <div className="flex justify-between items-center mb-8 border-b border-slate-800 pb-4">
-            <span className={`text-xs font-bold ${step >= 1 ? 'text-blue-400' : 'text-slate-400'}`}>1. Branche</span>
-            <span className={`text-xs font-bold ${step >= 2 ? 'text-blue-400' : 'text-slate-400'}`}>2. Deal-Größe</span>
-            <span className={`text-xs font-bold ${step >= 3 ? 'text-blue-400' : 'text-slate-400'}`}>3. Kontakt</span>
+            <span className={`text-xs font-bold ${step >= 1 ? 'text-blue-400' : 'text-slate-400'}`}>{content.step1Tab}</span>
+            <span className={`text-xs font-bold ${step >= 2 ? 'text-blue-400' : 'text-slate-400'}`}>{content.step2Tab}</span>
+            <span className={`text-xs font-bold ${step >= 3 ? 'text-blue-400' : 'text-slate-400'}`}>{content.step3Tab}</span>
           </div>
 
-          {/* STEP 1: BRANCHE */}
           {step === 1 && (
             <div>
-              <h3 className="text-xl font-bold mb-4">In welchem Bereich ist Ihr Betrieb tätig?</h3>
+              <h3 className="text-xl font-bold mb-4">{content.step1Title}</h3>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                {[
-                  'Handwerk / Sanierung / Energetik',
-                  'Privat- oder Facharzt / Chirurgie',
-                  'Immobilien / Bauträger / Makler',
-                  'B2B-Dienstleistung / Beratung / Industrie',
-                ].map((item) => (
+                {content.industries.map((item) => (
                   <button
                     key={item}
                     type="button"
                     onClick={() => {
-                      setFormData({ ...formData, industry: item });
-                      handleNextStep();
+                      setFormData((prev) => ({ ...prev, industry: item }));
+                      setStep(2);
                     }}
-                    className="p-5 rounded-xl border border-slate-700 bg-slate-900/60 hover:border-blue-500 hover:bg-slate-900 transition-all text-left font-semibold text-sm"
+                    className="p-5 rounded-xl border border-slate-700 bg-slate-900/60 hover:border-blue-500 hover:bg-slate-900 transition-all text-left font-semibold text-sm cursor-pointer"
                   >
                     {item}
                   </button>
@@ -815,17 +1668,16 @@ export default function LeadQualifierFunnel({ selectedPlan, onResetPlan }) {
             </div>
           )}
 
-          {/* STEP 2: DEAL SIZE & REAKTIONSZEIT */}
           {step === 2 && (
             <div>
-              <h3 className="text-xl font-bold mb-4">Wie hoch ist der durchschnittliche Deckungsbeitrag/Wert pro Neukunde?</h3>
+              <h3 className="text-xl font-bold mb-4">{content.step2Title}</h3>
               <div className="space-y-3 mb-6">
-                {['Unter 3.000 €', '3.000 € – 8.000 €', '8.000 € – 25.000 €', 'Über 25.000 €'].map((val) => (
+                {content.ticketSizes.map((val) => (
                   <button
                     key={val}
                     type="button"
-                    onClick={() => setFormData({ ...formData, ticketSize: val })}
-                    className={`w-full p-4 rounded-xl border text-left text-sm font-semibold transition-all ${
+                    onClick={() => setFormData((prev) => ({ ...prev, ticketSize: val }))}
+                    className={`w-full p-4 rounded-xl border text-left text-sm font-semibold transition-all cursor-pointer ${
                       formData.ticketSize === val
                         ? 'border-blue-500 bg-blue-950/40 text-white'
                         : 'border-slate-700 bg-slate-900/40 text-slate-300'
@@ -835,101 +1687,116 @@ export default function LeadQualifierFunnel({ selectedPlan, onResetPlan }) {
                   </button>
                 ))}
               </div>
-
               <div className="flex gap-4">
                 <button
                   type="button"
                   onClick={() => setStep(1)}
-                  className="w-1/3 py-3 rounded-lg border border-slate-700 text-slate-400 hover:text-white"
+                  className="w-1/3 py-3 rounded-lg border border-slate-700 text-slate-400 hover:text-white cursor-pointer"
                 >
-                  Zurück
+                  {content.backBtn}
                 </button>
                 <button
                   type="button"
                   disabled={!formData.ticketSize}
-                  onClick={handleNextStep}
-                  className="w-2/3 py-3 rounded-lg bg-blue-600 hover:bg-blue-500 disabled:opacity-40 text-white font-bold"
+                  onClick={() => setStep(3)}
+                  className="w-2/3 py-3 rounded-lg bg-blue-600 hover:bg-blue-500 disabled:opacity-40 text-white font-bold cursor-pointer"
                 >
-                  Weiter zu Schritt 3
+                  {content.toStep3Btn}
                 </button>
               </div>
             </div>
           )}
 
-          {/* STEP 3: KONTAKTDATEN */}
           {step === 3 && (
             <form onSubmit={handleSubmit} className="space-y-4">
-              <h3 className="text-xl font-bold mb-4">Wohin dürfen wir den Prüfbericht senden?</h3>
+              <h3 className="text-xl font-bold mb-4">{content.step3Title}</h3>
 
               <div>
-                <label className="block text-xs font-semibold text-slate-300 mb-1">Ihr vollständiger Name *</label>
+                <label htmlFor="veltor-fullname" className="block text-xs font-semibold text-slate-300 mb-1">
+                  {content.nameLabel}
+                </label>
                 <input
+                  id="veltor-fullname"
                   required
                   type="text"
                   value={formData.fullName}
-                  onChange={(e) => setFormData({ ...formData, fullName: e.target.value })}
-                  placeholder="z. B. Dr. Michael Weber"
+                  onChange={(e) => setFormData((prev) => ({ ...prev, fullName: e.target.value }))}
+                  placeholder={content.namePlaceholder}
                   className="w-full px-4 py-3 rounded-lg bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-blue-500"
                 />
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label className="block text-xs font-semibold text-slate-300 mb-1">Firma / Praxis *</label>
+                  <label htmlFor="veltor-company" className="block text-xs font-semibold text-slate-300 mb-1">
+                    {content.companyLabel}
+                  </label>
                   <input
+                    id="veltor-company"
                     required
                     type="text"
                     value={formData.company}
-                    onChange={(e) => setFormData({ ...formData, company: e.target.value })}
-                    placeholder="Firma / Kanzlei / Praxis"
+                    onChange={(e) => setFormData((prev) => ({ ...prev, company: e.target.value }))}
+                    placeholder={content.companyPlaceholder}
                     className="w-full px-4 py-3 rounded-lg bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-blue-500"
                   />
                 </div>
                 <div>
-                  <label className="block text-xs font-semibold text-slate-300 mb-1">Geschäftliche Telefonnummer (für SMS-Alert) *</label>
+                  <label htmlFor="veltor-phone" className="block text-xs font-semibold text-slate-300 mb-1">
+                    {content.phoneLabel}
+                  </label>
                   <input
+                    id="veltor-phone"
                     required
                     type="tel"
                     value={formData.phone}
-                    onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
-                    placeholder="+43 660 0000000"
+                    onChange={(e) => setFormData((prev) => ({ ...prev, phone: e.target.value }))}
+                    placeholder={content.phonePlaceholder}
                     className="w-full px-4 py-3 rounded-lg bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-blue-500"
                   />
                 </div>
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-slate-300 mb-1">Geschäftliche E-Mail-Adresse *</label>
+                <label htmlFor="veltor-email" className="block text-xs font-semibold text-slate-300 mb-1">
+                  {content.emailLabel}
+                </label>
                 <input
+                  id="veltor-email"
                   required
                   type="email"
                   value={formData.workEmail}
-                  onChange={(e) => setFormData({ ...formData, workEmail: e.target.value })}
-                  placeholder="name@unternehmen.at"
+                  onChange={(e) => setFormData((prev) => ({ ...prev, workEmail: e.target.value }))}
+                  placeholder={content.emailPlaceholder}
                   className="w-full px-4 py-3 rounded-lg bg-slate-900 border border-slate-700 text-white focus:outline-none focus:border-blue-500"
                 />
               </div>
 
-              <div className="pt-2">
+              <div className="space-y-3 pt-2">
                 <label className="flex items-start gap-3 cursor-pointer">
                   <input
                     required
                     type="checkbox"
                     checked={formData.privacyAccepted}
-                    onChange={(e) => setFormData({ ...formData, privacyAccepted: e.target.checked })}
+                    onChange={(e) => setFormData((prev) => ({ ...prev, privacyAccepted: e.target.checked }))}
                     className="mt-1 rounded bg-slate-900 border-slate-700 text-blue-600 focus:ring-blue-500"
                   />
-                  <span className="text-xs text-slate-400">
-                    Ich stimme zu, dass meine Daten zur Kontaktaufnahme und Evaluierung unseres Vertriebssystems verarbeitet werden. Details siehe{' '}
-                    <a href="/datenschutz" target="_blank" rel="noreferrer" className="text-blue-400 underline">
-                      Datenschutzerklärung
-                    </a>. Keine Werbeanrufe, kein Spam.
-                  </span>
+                  <span className="text-xs text-slate-300 leading-relaxed">{content.privacyConsent}</span>
+                </label>
+
+                <label className="flex items-start gap-3 cursor-pointer">
+                  <input
+                    type="checkbox"
+                    checked={formData.marketingOptIn}
+                    onChange={(e) => setFormData((prev) => ({ ...prev, marketingOptIn: e.target.checked }))}
+                    className="mt-1 rounded bg-slate-900 border-slate-700 text-blue-600 focus:ring-blue-500"
+                  />
+                  <span className="text-xs text-slate-400 leading-relaxed">{content.newsletterConsent}</span>
                 </label>
               </div>
 
               {status.error && (
-                <div className="p-3 bg-red-950/40 border border-red-800 text-red-300 text-xs rounded-lg">
+                <div role="alert" className="p-3 bg-red-950/40 border border-red-800 text-red-300 text-xs rounded-lg">
                   {status.error}
                 </div>
               )}
@@ -938,16 +1805,16 @@ export default function LeadQualifierFunnel({ selectedPlan, onResetPlan }) {
                 <button
                   type="button"
                   onClick={() => setStep(2)}
-                  className="w-1/3 py-3 rounded-lg border border-slate-700 text-slate-400 hover:text-white"
+                  className="w-1/3 py-3 rounded-lg border border-slate-700 text-slate-400 hover:text-white cursor-pointer"
                 >
-                  Zurück
+                  {content.backBtn}
                 </button>
                 <button
                   type="submit"
                   disabled={status.loading}
-                  className="w-2/3 py-3 rounded-lg bg-emerald-600 hover:bg-emerald-500 disabled:opacity-50 text-white font-bold transition-all shadow-lg shadow-emerald-600/20"
+                  className="w-2/3 py-3 rounded-lg bg-emerald-600 hover:bg-emerald-500 disabled:opacity-50 text-white font-bold transition-all shadow-lg shadow-emerald-600/20 cursor-pointer"
                 >
-                  {status.loading ? 'Übermittle an Make.com...' : 'Kostenfreie Analyse anfordern'}
+                  {status.loading ? content.submittingBtn : content.submitBtn}
                 </button>
               </div>
             </form>
@@ -962,69 +1829,35 @@ export default function LeadQualifierFunnel({ selectedPlan, onResetPlan }) {
 </file>
 
 <file path="src/components/ProblemSpeedLeak.jsx">
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 
-export default function ProblemSpeedLeak() {
-  const niches = [
-    {
-      id: 'handwerk',
-      label: 'Handwerk & Sanierung',
-      defaultTicket: 12000,
-      min: 4000,
-      max: 40000,
-      step: 1000,
-      lostDealsMonth: 1,
-      scenario: 'Interessent wartet 6 Stunden auf Rückruf und unterschreibt beim Mitbewerber.',
-    },
-    {
-      id: 'arzt',
-      label: 'Privatarzt / Selbstzahler',
-      defaultTicket: 4000,
-      min: 1500,
-      max: 12000,
-      step: 500,
-      lostDealsMonth: 2,
-      scenario: 'Selbstzahler erreichen nur die Warteschleife oder lassen Termine ohne SMS-Erinnerung platzen.',
-    },
-    {
-      id: 'immo',
-      label: 'Immobilien & Bauträger',
-      defaultTicket: 18000,
-      min: 5000,
-      max: 50000,
-      step: 1000,
-      lostDealsMonth: 1,
-      scenario: 'Solventer Käufer wartet zu lange auf das Exposé und kauft ein anderes Objekt.',
-    },
-    {
-      id: 'b2b',
-      label: 'B2B & Dienstleister',
-      defaultTicket: 7500,
-      min: 2500,
-      max: 30000,
-      step: 500,
-      lostDealsMonth: 1,
-      scenario: 'Anfrage liegt 2 Tage im E-Mail-Postfach. Der Entscheider hat längst woanders beauftragt.',
-    },
-  ];
+export default function ProblemSpeedLeak({ content, locale }) {
+  const [selectedIdx, setSelectedIdx] = useState(0);
+  const [ticketValue, setTicketValue] = useState(content.niches[0].defaultTicket);
+  const [lostPerMonth, setLostPerMonth] = useState(content.niches[0].lostDealsMonth);
 
-  const [selectedNiche, setSelectedNiche] = useState(niches[0]);
-  const [ticketValue, setTicketValue] = useState(niches[0].defaultTicket);
-  const [lostPerMonth, setLostPerMonth] = useState(niches[0].lostDealsMonth);
+  useEffect(() => {
+    const current = content.niches[selectedIdx] || content.niches[0];
+    setTicketValue(current.defaultTicket);
+    setLostPerMonth(current.lostDealsMonth);
+  }, [content, selectedIdx]);
 
-  const handleNicheChange = (niche) => {
-    setSelectedNiche(niche);
-    setTicketValue(niche.defaultTicket);
-    setLostPerMonth(niche.lostDealsMonth);
+  const activeNiche = content.niches[selectedIdx] || content.niches[0];
+  const currency = locale === 'en-GB' ? 'GBP' : 'EUR';
+
+  const handleNicheChange = (idx) => {
+    setSelectedIdx(idx);
+    setTicketValue(content.niches[idx].defaultTicket);
+    setLostPerMonth(content.niches[idx].lostDealsMonth);
   };
 
   const monthlyLoss = ticketValue * lostPerMonth;
   const annualLoss = monthlyLoss * 12;
 
-  const formatEuro = (val) =>
-    new Intl.NumberFormat('de-AT', {
+  const formatMoney = (val) =>
+    new Intl.NumberFormat(locale, {
       style: 'currency',
-      currency: 'EUR',
+      currency,
       maximumFractionDigits: 0,
     }).format(val);
 
@@ -1032,31 +1865,31 @@ export default function ProblemSpeedLeak() {
     <section id="problem" className="py-24 bg-[#0B0F17] text-white relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          
+
           <div className="lg:col-span-6 space-y-6 text-left">
             <span className="text-xs font-bold uppercase tracking-widest text-red-500">
-              Der monatliche Umsatz-Leak
+              {content.eyebrow}
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
-              Jeden Monat verliert Ihr Betrieb 1 bis 2 lukrative Aufträge an schnellere Mitbewerber.
+              {content.heading}
             </h2>
             <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
-              Niemand ruft an und beschwert sich, dass Ihre Seite zu langsam lädt oder die Anfrage zu spät bearbeitet wurde. 
-              <strong> Die Interessenten kaufen einfach stillschweigend woanders.</strong>
+              {content.bodyBeforeStrong}{' '}
+              <strong>{content.bodyStrong}</strong>
             </p>
 
             <div className="space-y-4 pt-1">
               <div className="p-4 rounded-xl bg-[#1E293B] border border-slate-800">
-                <div className="text-white font-bold text-sm mb-1">Fakt 1: 5 Minuten entscheiden über den Deal</div>
+                <div className="text-white font-bold text-sm mb-1">{content.fact1Title}</div>
                 <div className="text-xs text-slate-300 leading-relaxed">
-                  Wer eine High-Ticket-Anfrage innerhalb von <strong>5 Minuten</strong> vorqualifiziert kontaktiert, hat eine <strong>21-mal höhere Abschlussquote</strong> als nach 30 Minuten. Bei Standard-Websites vergehen oft 4 bis 24 Stunden.
+                  {content.fact1Body}
                 </div>
               </div>
 
               <div className="p-4 rounded-xl bg-[#1E293B] border border-slate-800">
-                <div className="text-white font-bold text-sm mb-1">Fakt 2: No-Shows &amp; unqualifizierte Termine</div>
+                <div className="text-white font-bold text-sm mb-1">{content.fact2Title}</div>
                 <div className="text-xs text-slate-300 leading-relaxed">
-                  Ohne automatisierte Vorab-Nachrichten und SMS-Erinnerungen platzen im Schnitt <strong>20 % bis 30 % aller gebuchten Termine</strong>. Das ist bares Geld, das jeden Monat verpufft.
+                  {content.fact2Body}
                 </div>
               </div>
             </div>
@@ -1064,25 +1897,25 @@ export default function ProblemSpeedLeak() {
 
           <div className="lg:col-span-6 p-6 sm:p-8 rounded-2xl bg-[#1E293B] border border-slate-800 shadow-2xl text-left">
             <div className="flex items-center justify-between border-b border-slate-800 pb-4 mb-6">
-              <h3 className="text-lg font-bold text-white">Rechnen Sie den Ausfall vor:</h3>
+              <h3 className="text-lg font-bold text-white">{content.calcTitle}</h3>
               <span className="text-[11px] font-mono text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-800/40">
-                Live-Kalkulation
+                {content.calcBadge}
               </span>
             </div>
 
             <div className="space-y-6">
               <div>
-                <label className="block text-xs font-semibold text-slate-200 mb-2">
-                  1. Ihre Branche wählen:
-                </label>
+                <div className="block text-xs font-semibold text-slate-200 mb-2">
+                  {content.step1Label}
+                </div>
                 <div className="grid grid-cols-2 gap-2">
-                  {niches.map((niche) => (
+                  {content.niches.map((niche, idx) => (
                     <button
                       key={niche.id}
                       type="button"
-                      onClick={() => handleNicheChange(niche)}
+                      onClick={() => handleNicheChange(idx)}
                       className={`p-3 rounded-lg text-xs font-bold transition-all text-left border cursor-pointer ${
-                        selectedNiche.id === niche.id
+                        selectedIdx === idx
                           ? 'border-blue-500 bg-blue-950/60 text-white shadow-sm'
                           : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:text-white hover:border-slate-700'
                       }`}
@@ -1096,34 +1929,33 @@ export default function ProblemSpeedLeak() {
               <div>
                 <div className="flex justify-between text-sm mb-2 font-medium">
                   <label htmlFor="ticket-slider" className="text-slate-200">
-                    2. Ihr Deckungsbeitrag / Auftragswert:
+                    {content.step2Label}
                   </label>
-                  <span className="text-emerald-400 font-bold text-base">{formatEuro(ticketValue)}</span>
+                  <span className="text-emerald-400 font-bold text-base">{formatMoney(ticketValue)}</span>
                 </div>
-                {/* Barrierefreier Slider mit ID & aria-label */}
                 <input
                   id="ticket-slider"
-                  aria-label="Durchschnittlicher Auftragswert"
+                  aria-label={content.sliderAria}
                   type="range"
-                  min={selectedNiche.min}
-                  max={selectedNiche.max}
-                  step={selectedNiche.step}
+                  min={activeNiche.min}
+                  max={activeNiche.max}
+                  step={activeNiche.step}
                   value={ticketValue}
                   onChange={(e) => setTicketValue(Number(e.target.value))}
                   className="w-full h-2 bg-slate-900 rounded-lg appearance-none cursor-pointer accent-emerald-500"
                 />
                 <div className="flex justify-between text-xs text-slate-300 mt-1 font-medium">
-                  <span>{formatEuro(selectedNiche.min)}</span>
-                  <span className="text-slate-400">Regler anpassen</span>
-                  <span>{formatEuro(selectedNiche.max)}</span>
+                  <span>{formatMoney(activeNiche.min)}</span>
+                  <span className="text-slate-400">{content.adjustHint}</span>
+                  <span>{formatMoney(activeNiche.max)}</span>
                 </div>
               </div>
 
               <div>
                 <div className="flex justify-between text-sm mb-2 font-medium">
-                  <span className="text-slate-200">3. Verpasste Anfragen / No-Shows im Monat:</span>
+                  <span className="text-slate-200">{content.step3Label}</span>
                   <span className="text-red-400 font-bold text-base">
-                    {lostPerMonth} {lostPerMonth === 1 ? 'Auftrag' : 'Aufträge'}
+                    {lostPerMonth} {lostPerMonth === 1 ? content.dealSingular : content.dealPlural}
                   </span>
                 </div>
                 <div className="grid grid-cols-4 gap-2">
@@ -1138,7 +1970,7 @@ export default function ProblemSpeedLeak() {
                           : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:text-white'
                       }`}
                     >
-                      {num} {num === 1 ? 'Deal' : 'Deals'} / Mo.
+                      {num} {num === 1 ? content.dealShortSingular : content.dealShortPlural} {content.perMonthSuffix}
                     </button>
                   ))}
                 </div>
@@ -1148,20 +1980,20 @@ export default function ProblemSpeedLeak() {
                 <div className="flex justify-between items-start">
                   <div>
                     <div className="text-[11px] uppercase tracking-wider text-red-300 font-semibold">
-                      Ihr jährlicher Gewinnausfall:
+                      {content.annualLossLabel}
                     </div>
                     <div className="text-3xl sm:text-4xl font-black text-red-400 mt-0.5 tracking-tight">
-                      - {formatEuro(annualLoss)}
+                      - {formatMoney(annualLoss)}
                     </div>
                   </div>
                   <div className="text-right">
-                    <span className="text-xs text-slate-300 block">Jeden Monat:</span>
-                    <span className="text-sm font-bold text-red-300">- {formatEuro(monthlyLoss)}</span>
+                    <span className="text-xs text-slate-300 block">{content.monthlyLossLabel}</span>
+                    <span className="text-sm font-bold text-red-300">- {formatMoney(monthlyLoss)}</span>
                   </div>
                 </div>
 
                 <div className="text-[12px] text-slate-200 pt-3 border-t border-red-900/40 leading-relaxed">
-                  💡 <strong>Die Convect-Gegenrechnung:</strong> Mit unserem <strong>7.000 € Komplettsystem</strong> reicht es, im ganzen Jahr <strong>einen einzigen Auftrag</strong> zu retten, den Sie sonst verloren hätten. Ab Monat 2 ist das System reiner Zusatzgewinn für Ihren Betrieb.
+                  {content.counterNote}
                 </div>
               </div>
 
@@ -1173,503 +2005,6 @@ export default function ProblemSpeedLeak() {
     </section>
   );
 }
-</file>
-
-<file path="src/components/LegalFooter.jsx">
-import React, { useState, useEffect } from 'react';
-
-export default function LegalFooter() {
-  const [modal, setModal] = useState(null); // 'impressum' | 'datenschutz' | null
-
-  // ESC-Taste abfangen & Scrollen im Hintergrund sperren
-  useEffect(() => {
-    const handleKeyDown = (e) => {
-      if (e.key === 'Escape') {
-        setModal(null);
-      }
-    };
-
-    if (modal) {
-      window.addEventListener('keydown', handleKeyDown);
-      document.body.style.overflow = 'hidden';
-    }
-
-    return () => {
-      window.removeEventListener('keydown', handleKeyDown);
-      document.body.style.overflow = 'unset';
-    };
-  }, [modal]);
-
-  return (
-    <footer className="bg-[#0B0F17] border-t border-slate-800 text-slate-400 text-sm py-16">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 mb-14 text-left">
-          
-          {/* Brand Info */}
-          <div className="md:col-span-6 space-y-4">
-            <div className="text-xl font-black tracking-wider text-white">CONVECT</div>
-            <p className="text-slate-400 text-sm max-w-sm leading-relaxed">
-              High-Speed Web-Systeme &amp; autonome Make.com Vertriebs-Infrastrukturen für Betriebe mit hohem Kundenwert in der DACH-Region.
-            </p>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1E293B] border border-slate-800 text-xs text-emerald-400">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-              <span>DSGVO-konform &amp; serverlos optimiert</span>
-            </div>
-          </div>
-
-          {/* Rechtliches Menü */}
-          <div className="md:col-span-3 text-left">
-            <h4 className="font-semibold text-white text-xs uppercase tracking-widest mb-4 text-slate-300">
-              Rechtliches (DACH)
-            </h4>
-            <ul className="space-y-2.5 text-sm">
-              <li>
-                <button
-                  type="button"
-                  onClick={() => setModal('impressum')}
-                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
-                >
-                  <span className="text-slate-600 group-hover:text-blue-400 transition-colors">›</span>
-                  <span>Impressum &amp; Offenlegung</span>
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  onClick={() => setModal('datenschutz')}
-                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
-                >
-                  <span className="text-slate-600 group-hover:text-blue-400 transition-colors">›</span>
-                  <span>Datenschutzerklärung</span>
-                </button>
-              </li>
-              <li>
-  <button
-    type="button"
-    onClick={() => {
-      localStorage.removeItem('convect_cookie_consent');
-      window.dispatchEvent(new Event('show-cookie-banner'));
-    }}
-    className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
-  >
-    <span className="text-slate-600 group-hover:text-blue-400 transition-colors">›</span>
-    <span>Cookie-Einstellungen widerrufen</span>
-  </button>
-</li>
-            </ul>
-          </div>
-
-          {/* Standort / Kontakt */}
-          <div className="md:col-span-3 text-left">
-            <h4 className="font-semibold text-white text-xs uppercase tracking-widest mb-4 text-slate-300">
-              Standort Wien
-            </h4>
-            <address className="not-italic text-slate-400 text-sm leading-relaxed space-y-1">
-              <div className="font-medium text-slate-300">Convect</div>
-              <div>Neulerchenfelderstraße 68 Top 1</div>
-              <div>1160 Wien, Österreich</div>
-            </address>
-          </div>
-
-        </div>
-
-        {/* Bottom Bar */}
-        <div className="pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <div>
-            © {new Date().getFullYear()} Convect. Alle Rechte vorbehalten.
-          </div>
-          <div>
-            Entwickelt für maximale Performance &amp; messbaren ROI.
-          </div>
-        </div>
-
-      </div>
-
-      {/* MODAL: IMPRESSUM & DATENSCHUTZ */}
-      {modal && (
-        <div
-          onClick={() => setModal(null)} // Schließt bei Klick auf den Hintergrund
-          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 animate-in fade-in duration-150"
-        >
-          <div
-            onClick={(e) => e.stopPropagation()} // Verhindert Schließen beim Klick INS Fenster
-            className="bg-[#1E293B] text-slate-200 border border-slate-700 max-w-2xl w-full max-h-[85vh] overflow-y-auto rounded-xl p-6 sm:p-8 shadow-2xl text-left"
-          >
-            
-            <div className="flex justify-between items-center pb-4 border-b border-slate-700 mb-6">
-              <h3 className="text-lg font-bold text-white">
-                {modal === 'impressum' ? 'Impressum (§ 5 ECG / § 25 MedienG)' : 'Datenschutzerklärung (DSGVO)'}
-              </h3>
-              <div className="flex items-center gap-2">
-                <span className="hidden sm:inline text-[10px] uppercase font-mono text-slate-500 border border-slate-700 px-1.5 py-0.5 rounded">
-                  ESC
-                </span>
-                <button
-                  type="button"
-                  onClick={() => setModal(null)}
-                  className="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white flex items-center justify-center transition-colors"
-                  aria-label="Schließen"
-                >
-                  ✕
-                </button>
-              </div>
-            </div>
-
-            {modal === 'impressum' ? (
-              <div className="space-y-4 text-xs leading-relaxed">
-                <div>
-                  <strong className="text-white block mb-1">Medieninhaber &amp; Betreiber:</strong>
-                  Convect<br />
-                  Inhaber: Ante Katic<br />
-                  Neulerchenfelderstraße 68 Top 1<br />
-                  1160 Wien, Österreich
-                </div>
-
-                <div>
-                  <strong className="text-white block mb-1">Kontakt:</strong>
-                  E-Mail: kontakt@convect.at (oder direkt über das Vorqualifizierungs-Formular)
-                </div>
-
-                <div>
-                  <strong className="text-white block mb-1">Gewerberechtliche Zuordnung:</strong>
-                  Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik (IT-Dienstleistung)<br />
-                  Kammer: Wirtschaftskammer Wien (WKO), Fachgruppe UBIT<br />
-                  Gewerbebehörde: Magistratisches Bezirksamt des 16. Bezirkes, Wien<br />
-                  Status: Gewerbeanmeldung in Vorbereitung / Abwicklung
-                </div>
-
-                <div>
-                  <strong className="text-white block mb-1">Umsatzsteuer-Identifikationsnummer (UID):</strong>
-                  In Beantragung (Kleinunternehmerregelung gem. § 6 Abs. 1 Z 27 UStG bzw. UID in Zuteilung)
-                </div>
-
-                <div>
-                  <strong className="text-white block mb-1">Unternehmensgegenstand &amp; Blattlinie:</strong>
-                  Konzeption, Entwicklung und Implementierung technischer Web-Infrastrukturen, Landingpages und Make.com-Schnittstellen für Unternehmen.
-                </div>
-              </div>
-            ) : (
-              <div className="space-y-4 text-xs leading-relaxed">
-                <p>
-                  Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO):
-                  <br /><strong className="text-white">Ante Katic</strong>, Neulerchenfelderstraße 68 Top 1, 1160 Wien, Österreich.
-                </p>
-
-                <div>
-                  <strong className="text-white block mb-1">1. Erhebung und Verarbeitung bei Funnel-Nutzung:</strong>
-                  Wenn Sie unser Vorqualifizierungsformular nutzen, verarbeiten wir Ihre eingegebenen Daten (Name, Unternehmen, E-Mail, Telefonnummer sowie Projektdaten) ausschließlich zur Bearbeitung Ihrer Anfrage und zur Vorbereitung unseres Erstgesprächs (Art. 6 Abs. 1 lit. b DSGVO).
-                </div>
-
-                <div>
-                  <strong className="text-white block mb-1">2. Weiterleitung via Make.com:</strong>
-                  Zur unverzüglichen Bearbeitung leiten wir diese Daten über eine gesicherte HTTPS-Schnittstelle (Webhook) an Make.com weiter. Von dort aus wird eine interne Benachrichtigung via E-Mail und SMS an uns generiert. Es erfolgt keine Weitergabe an unberechtigte Dritte.
-                </div>
-
-                <div>
-                  <strong className="text-white block mb-1">3. Ihre Betroffenenrechte:</strong>
-                  Sie haben nach der DSGVO jederzeit das Recht auf unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft und Empfänger sowie den Zweck der Datenverarbeitung und ein Recht auf Berichtigung oder Löschung.
-                </div>
-              </div>
-            )}
-
-            <div className="mt-8 pt-4 border-t border-slate-700 flex justify-end">
-              <button
-                type="button"
-                onClick={() => setModal(null)}
-                className="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg text-xs font-semibold transition-colors"
-              >
-                Schließen
-              </button>
-            </div>
-
-          </div>
-        </div>
-      )}
-    </footer>
-  );
-}
-</file>
-
-<file path="src/components/PricingMatrix.jsx">
-import React from 'react';
-
-export default function PricingMatrix({ onSelectTier }) {
-  return (
-    <section id="pricing" className="py-24 bg-[#0B0F17] text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-blue-400">
-            Investition &amp; ROI
-          </h2>
-          <p className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight">
-            Systeme, die sich ab dem ersten Abschluss vollständig amortisieren.
-          </p>
-          <p className="mt-4 text-slate-400 text-sm sm:text-base">
-            Transparente Festpreise ohne versteckte Agentur-Aufschläge. Wählen Sie das Setup, das Ihren Wachstumszielen entspricht.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
-          
-          {/* Tier 1: 5.000 € */}
-          <div className="p-7 sm:p-8 rounded-2xl bg-[#1E293B] border border-slate-800 flex flex-col justify-between text-left">
-            <div>
-              <div className="text-xs uppercase font-bold tracking-wider text-slate-400">Einstieg</div>
-              <h3 className="text-2xl font-bold text-white mt-1">Speed &amp; Pipeline Core</h3>
-              <p className="text-sm text-slate-400 mt-2">
-                Das Fundament für Betriebe, die maximale Geschwindigkeit und professionelles Auftreten suchen.
-              </p>
-              <div className="mt-6 mb-8">
-                <span className="text-4xl font-extrabold text-white">5.000 €</span>
-                <span className="text-slate-400 text-xs sm:text-sm ml-2">einmalig zzgl. USt.</span>
-              </div>
-              <ul className="space-y-3.5 text-sm text-slate-300">
-                <li className="flex items-start gap-3">
-                  <span className="text-blue-400 font-bold shrink-0">✓</span>
-                  <span className="leading-snug">High-Speed Brand Website (React &amp; Tailwind)</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-blue-400 font-bold shrink-0">✓</span>
-                  <span className="leading-snug">Garantierte Ladezeit &lt; 1,5s (PageSpeed 95+)</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-blue-400 font-bold shrink-0">✓</span>
-                  <span className="leading-snug">1x Direct-Response Landingpage</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-blue-400 font-bold shrink-0">✓</span>
-                  <span className="leading-snug">Basis Make.com Weiterleitung per E-Mail</span>
-                </li>
-                <li className="flex items-start gap-3 text-slate-400">
-                  <span className="shrink-0">✕</span>
-                  <span className="leading-snug">Keine KI-Vorqualifizierung</span>
-                </li>
-                <li className="flex items-start gap-3 text-slate-400">
-                  <span className="shrink-0">✕</span>
-                  <span className="leading-snug">Keine SMS-Eil-Alerts &amp; No-Show-Sequenz</span>
-                </li>
-              </ul>
-            </div>
-            <button
-              type="button"
-              onClick={() => onSelectTier('Speed & Pipeline Core (5k)')}
-              className="mt-8 w-full py-3.5 px-4 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-lg transition-colors border border-slate-700 cursor-pointer text-sm"
-            >
-              Core-Setup wählen
-            </button>
-          </div>
-
-          {/* Tier 2: 7.000 € — DER BESTSELLER */}
-          <div className="relative p-7 sm:p-8 rounded-2xl bg-gradient-to-b from-[#1E293B] to-[#111827] border-2 border-blue-500 shadow-2xl shadow-blue-500/10 flex flex-col justify-between text-left">
-            <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 bg-blue-600 text-white font-bold text-[11px] uppercase tracking-widest rounded-full shadow whitespace-nowrap">
-              Bestseller &amp; Empfehlung
-            </div>
-            <div>
-              <div className="text-xs uppercase font-bold tracking-wider text-blue-400">Komplettsystem</div>
-              <h3 className="text-2xl font-bold text-white mt-1">Full Sales &amp; Automation Engine</h3>
-              <p className="text-sm text-slate-300 mt-2">
-                Das autonome Vertriebs- &amp; Patienten-Backoffice. Spart Ihrem Team 10–15 Stunden Handarbeit pro Woche.
-              </p>
-              <div className="mt-6 mb-8">
-                <span className="text-4xl font-extrabold text-white">7.000 €</span>
-                <span className="text-slate-400 text-xs sm:text-sm ml-2">einmalig zzgl. USt.</span>
-              </div>
-              <ul className="space-y-3.5 text-sm text-slate-200">
-                <li className="flex items-start gap-3 text-emerald-400 font-semibold">
-                  <span className="shrink-0">✓</span>
-                  <span className="leading-snug">Alles aus dem 5.000 € Core-Paket enthalten</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-emerald-400 font-bold shrink-0">✓</span>
-                  <span className="leading-snug"><strong>Interaktiver 3-Stufen Lead-Qualifier</strong> für passgenaue Anfragen</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-emerald-400 font-bold shrink-0">✓</span>
-                  <span className="leading-snug"><strong>Make.com Echtzeit-Routing:</strong> E-Mail-Dossier &amp; Sofort-SMS</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-emerald-400 font-bold shrink-0">✓</span>
-                  <span className="leading-snug"><strong>The Show-Up Killer:</strong> Automatisierte Bestätigungen &amp; Terminerinnerungen</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-emerald-400 font-bold shrink-0">✓</span>
-                  <span className="leading-snug"><strong>Automated Onboarding:</strong> Datenübergabe direkt bei Abschluss</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-emerald-400 font-bold shrink-0">✓</span>
-                  <span className="leading-snug"><strong>30 Tage Hypercare:</strong> Aktive Szenario-Überwachung &amp; Support</span>
-                </li>
-              </ul>
-              
-              <div className="mt-6 p-3.5 rounded-xl bg-blue-950/40 border border-blue-800/50 text-xs text-blue-200 leading-relaxed">
-                <strong className="text-blue-300">ROI-Hebel:</strong> Ein einziger geretteter Sanierungsauftrag, 2 Augenlaser-Behandlungen oder 1 B2B-Deal amortisieren dieses System sofort.
-              </div>
-            </div>
-            
-            <button
-              type="button"
-              onClick={() => onSelectTier('Full Sales & Automation Engine (7k)')}
-              className="mt-8 w-full py-3.5 px-4 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg transition-all shadow-lg shadow-blue-600/30 cursor-pointer text-sm"
-            >
-              Bestseller anfordern
-            </button>
-          </div>
-
-          {/* Tier 3: 10.000 € */}
-          <div className="p-7 sm:p-8 rounded-2xl bg-[#1E293B] border border-slate-800 flex flex-col justify-between text-left">
-            <div>
-              <div className="text-xs uppercase font-bold tracking-wider text-slate-400">Enterprise</div>
-              <h3 className="text-2xl font-bold text-white mt-1">Enterprise Sales Infrastructure</h3>
-              <p className="text-sm text-slate-400 mt-2">
-                Für Mehrbetrieb-Strukturen, Filialen oder Großpraxen mit komplexen Schnittstellen.
-              </p>
-              <div className="mt-6 mb-8">
-                <span className="text-4xl font-extrabold text-white">10.000 €</span>
-                <span className="text-slate-400 text-xs sm:text-sm ml-2">einmalig zzgl. USt.</span>
-              </div>
-              <ul className="space-y-3.5 text-sm text-slate-300">
-                <li className="flex items-start gap-3 text-emerald-400 font-semibold">
-                  <span className="shrink-0">✓</span>
-                  <span className="leading-snug">Alles aus dem 7.000 € Hero-Paket enthalten</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-blue-400 font-bold shrink-0">✓</span>
-                  <span className="leading-snug">Multi-Funnel: Hauptseite + 2 zielgruppenspezifische Landingpages</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-blue-400 font-bold shrink-0">✓</span>
-                  <span className="leading-snug">Custom API-Anbindung an Praxis- / CRM- / ERP-Systeme</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-blue-400 font-bold shrink-0">✓</span>
-                  <span className="leading-snug">WhatsApp Business API Integration</span>
-                </li>
-                <li className="flex items-start gap-3">
-                  <span className="text-blue-400 font-bold shrink-0">✓</span>
-                  <span className="leading-snug">90 Tage Intensivbegleitung &amp; A/B Split-Testing</span>
-                </li>
-              </ul>
-            </div>
-            <button
-              type="button"
-              onClick={() => onSelectTier('Enterprise Sales Infrastructure (10k)')}
-              className="mt-8 w-full py-3.5 px-4 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-lg transition-colors border border-slate-700 cursor-pointer text-sm"
-            >
-              Enterprise prüfen
-            </button>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-  );
-}
-</file>
-
-<file path="src/components/SolutionPillars.jsx">
-import React from 'react';
-
-export default function SolutionPillars() {
-  const pillars = [
-    {
-      step: '01',
-      name: 'Ultra-Fast Frontend',
-      tech: 'React / Vite / Tailwind CSS',
-      benefit: 'Garantierte Ladezeit unter 1,5s. Keine Plugins. Kein WordPress.',
-      desc: 'Wir schreiben sauberen, schlanken Quellcode. Ihre Seite lädt mobil in unter einer Sekunde. Google belohnt das mit Top-Rankings, und bezahlte Werbekampagnen konvertieren ohne Absprungverluste.',
-    },
-    {
-      step: '02',
-      name: 'Direct-Response Funnels',
-      tech: 'Qualifizierungs-Architektur',
-      benefit: 'Interaktive Vorfilterung statt passiver Kontaktformulare.',
-      desc: 'Interessenten klicken sich durch einen 3-Schritt-Funnel. Budget, Zeitrahmen und Machbarkeit werden sofort erfasst. Unpassende Anfragen werden diskret aussortiert; lukrative Deals erhalten Priorität.',
-    },
-    {
-      step: '03',
-      name: 'Make.com Sales Backend',
-      tech: 'Workflow- & API-Automation',
-      benefit: 'Lead-Eskalation in 3 Sekunden via SMS & E-Mail.',
-      desc: 'Sobald ein hochkarätiger Lead eintrifft, sendet Make.com eine strukturierte E-Mail-Zusammenfassung an Ihr Team und eine SMS-Eilnachricht direkt auf das Smartphone der Geschäftsleitung.',
-    },
-  ];
-
-  return (
-    <section className="py-24 bg-[#111827] text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
-        <div className="text-center max-w-3xl mx-auto mb-16">
-          <h2 className="text-xs font-semibold uppercase tracking-widest text-emerald-400">
-            Die Convect-Methode
-          </h2>
-          <p className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight">
-            Die 3-Säulen-Infrastruktur für maximale Abschlussquoten.
-          </p>
-          <p className="mt-4 text-slate-300">
-            Verkaufserfolg im High-Ticket-Segment ist keine Frage von „schönen Bildern“, sondern von Geschwindigkeit, Psychologie und prozessualer Disziplin.
-          </p>
-        </div>
-
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {pillars.map((pillar, i) => (
-            <div
-              key={i}
-              className="relative p-8 rounded-xl bg-[#1E293B] border border-slate-800 hover:border-slate-700 transition-all flex flex-col justify-between"
-            >
-              <div>
-                <div className="flex items-center justify-between mb-6">
-                  {/* Kontrast korrigiert von text-slate-700 zu text-slate-400 */}
-                  <span className="text-3xl font-black text-slate-400">{pillar.step}</span>
-                  <span className="text-xs font-mono text-emerald-400 bg-emerald-950/60 px-2.5 py-1 rounded border border-emerald-800/40">
-                    {pillar.tech}
-                  </span>
-                </div>
-                <h3 className="text-xl font-bold text-white mb-2">{pillar.name}</h3>
-                <p className="text-sm font-semibold text-blue-400 mb-4">{pillar.benefit}</p>
-                <p className="text-sm text-slate-300 leading-relaxed">{pillar.desc}</p>
-              </div>
-            </div>
-          ))}
-        </div>
-
-      </div>
-    </section>
-  );
-}
-</file>
-
-<file path="index.html">
-<!doctype html>
-<html lang="de">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Convect | High-Speed Web-Systeme &amp; Automation</title>
-    <meta
-      name="description"
-      content="Convect entwickelt High-Speed Web-Systeme und automatisierte Make.com Vertriebs-Infrastrukturen für Branchen mit hohem Kundenwert in der DACH-Region."
-    />
-    <link rel="canonical" href="https://convect-chi.vercel.app" />
-    <meta name="theme-color" content="#0B0F17" />
-    <style>
-      /* Kritisches Above-The-Fold CSS für Sub-Sekunden-Paint */
-      html, body {
-        background-color: #0B0F17;
-        color: #F8FAFC;
-        margin: 0;
-        padding: 0;
-        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-      }
-    </style>
-  </head>
-  <body class="bg-[#0B0F17] text-white">
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
-</html>
 </file>
 
 <file path="package.json">
@@ -1739,12 +2074,374 @@ export default defineConfig({
 })
 </file>
 
+<file path="src/components/LegalFooter.jsx">
+import React, { useState, useEffect } from 'react';
+
+export default function LegalFooter({ content, jurisdiction }) {
+  const [modalKey, setModalKey] = useState(null); // 'impressum' | 'datenschutz' | 'accessibility' | null
+
+  useEffect(() => {
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        setModalKey(null);
+      }
+    };
+
+    if (modalKey) {
+      window.addEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = 'hidden';
+    }
+
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = 'unset';
+    };
+  }, [modalKey]);
+
+  const activeModal = modalKey ? content.modals[modalKey] : null;
+  const storageKey = `veltor_cookie_consent_${jurisdiction}`;
+
+  return (
+    <footer className="bg-[#0B0F17] border-t border-slate-800 text-slate-400 text-sm py-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 mb-14 text-left">
+
+          <div className="md:col-span-6 space-y-4">
+            <div className="text-xl font-black tracking-[0.18em] text-white">VELTOR</div>
+            <p className="text-slate-400 text-sm max-w-sm leading-relaxed">
+              {content.brandDesc}
+            </p>
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1E293B] border border-slate-800 text-xs text-emerald-400">
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+              <span>{content.complianceBadge}</span>
+            </div>
+          </div>
+
+          <div className="md:col-span-3 text-left">
+            <h4 className="font-semibold text-xs uppercase tracking-widest mb-4 text-slate-300">
+              {content.colTitle}
+            </h4>
+            <ul className="space-y-2.5 text-sm">
+              <li>
+                <button
+                  type="button"
+                  onClick={() => setModalKey('impressum')}
+                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
+                >
+                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
+                  <span>{content.imprintLink}</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => setModalKey('datenschutz')}
+                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
+                >
+                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
+                  <span>{content.privacyLink}</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => setModalKey('accessibility')}
+                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
+                >
+                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
+                  <span>{content.accessibilityLink}</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => {
+                    localStorage.removeItem(storageKey);
+                    window.dispatchEvent(new Event('show-cookie-banner'));
+                  }}
+                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
+                >
+                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
+                  <span>{content.revokeCookiesLink}</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <div className="md:col-span-3 text-left">
+            <h4 className="font-semibold text-xs uppercase tracking-widest mb-4 text-slate-300">
+              {content.locationTitle}
+            </h4>
+            <address className="not-italic text-slate-400 text-sm leading-relaxed space-y-1">
+              <div className="font-medium text-slate-300">{content.addressLine1}</div>
+              <div>{content.addressLine2}</div>
+              <div>{content.addressLine3}</div>
+            </address>
+          </div>
+
+        </div>
+
+        <div className="pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+          <div>© {new Date().getFullYear()} {content.copyright}</div>
+          <div>{content.tagline}</div>
+        </div>
+
+      </div>
+
+      {activeModal && (
+        <div
+          onClick={() => setModalKey(null)}
+          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4"
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="veltor-legal-modal-title"
+            onClick={(e) => e.stopPropagation()}
+            className="bg-[#1E293B] text-slate-200 border border-slate-700 max-w-2xl w-full max-h-[85vh] overflow-y-auto rounded-xl p-6 sm:p-8 shadow-2xl text-left"
+          >
+            <div className="flex justify-between items-center pb-4 border-b border-slate-700 mb-6">
+              <h3 id="veltor-legal-modal-title" className="text-lg font-bold text-white">
+                {activeModal.title}
+              </h3>
+              <button
+                type="button"
+                onClick={() => setModalKey(null)}
+                className="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+                aria-label={content.closeAria}
+              >
+                ✕
+              </button>
+            </div>
+
+            <div className="space-y-4 text-xs leading-relaxed">
+              {activeModal.blocks.map((block, idx) => (
+                <div key={idx}>
+                  <strong className="text-white block mb-1">{block.heading}</strong>
+                  <div className="whitespace-pre-line text-slate-300">{block.text}</div>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-8 pt-4 border-t border-slate-700 flex justify-end">
+              <button
+                type="button"
+                onClick={() => setModalKey(null)}
+                className="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg text-xs font-semibold transition-colors cursor-pointer"
+              >
+                {content.closeBtn}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+    </footer>
+  );
+}
+</file>
+
+<file path="src/components/PricingMatrix.jsx">
+import React from 'react';
+
+export default function PricingMatrix({ content, onSelectTier }) {
+  const [coreTier, heroTier, enterpriseTier] = content.tiers;
+
+  return (
+    <section id="pricing" className="py-24 bg-[#0B0F17] text-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div className="text-center max-w-3xl mx-auto mb-16">
+          <h2 className="text-xs font-semibold uppercase tracking-widest text-blue-400">
+            {content.eyebrow}
+          </h2>
+          <p className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight">
+            {content.heading}
+          </p>
+          <p className="mt-4 text-slate-400 text-sm sm:text-base">
+            {content.lead}
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+
+          <div className="p-7 sm:p-8 rounded-2xl bg-[#1E293B] border border-slate-800 flex flex-col justify-between text-left">
+            <div>
+              <div className="text-xs uppercase font-bold tracking-wider text-slate-400">{coreTier.badge}</div>
+              <h3 className="text-2xl font-bold text-white mt-1">{coreTier.name}</h3>
+              <p className="text-sm text-slate-400 mt-2">{coreTier.desc}</p>
+              <div className="mt-6 mb-8">
+                <span className="text-4xl font-extrabold text-white">{coreTier.price}</span>
+                <span className="text-slate-400 text-xs sm:text-sm ml-2">{content.vatNote}</span>
+              </div>
+              <ul className="space-y-3.5 text-sm text-slate-300">
+                {coreTier.features.map((f, idx) => (
+                  <li key={idx} className={`flex items-start gap-3 ${f.ok ? '' : 'text-slate-400'}`}>
+                    <span className={f.ok ? 'text-blue-400 font-bold shrink-0' : 'shrink-0'}>{f.ok ? '✓' : '✕'}</span>
+                    <span className="leading-snug">{f.text}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <button
+              type="button"
+              onClick={() => onSelectTier(coreTier.value)}
+              className="mt-8 w-full py-3.5 px-4 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-lg transition-colors border border-slate-700 cursor-pointer text-sm"
+            >
+              {coreTier.cta}
+            </button>
+          </div>
+
+          <div className="relative p-7 sm:p-8 rounded-2xl bg-gradient-to-b from-[#1E293B] to-[#111827] border-2 border-blue-500 shadow-2xl shadow-blue-500/10 flex flex-col justify-between text-left">
+            <div className="absolute -top-3.5 left-1/2 -translate-x-1/2 px-4 py-1 bg-blue-600 text-white font-bold text-[11px] uppercase tracking-widest rounded-full shadow whitespace-nowrap">
+              {heroTier.pill}
+            </div>
+            <div>
+              <div className="text-xs uppercase font-bold tracking-wider text-blue-400">{heroTier.badge}</div>
+              <h3 className="text-2xl font-bold text-white mt-1">{heroTier.name}</h3>
+              <p className="text-sm text-slate-300 mt-2">{heroTier.desc}</p>
+              <div className="mt-6 mb-8">
+                <span className="text-4xl font-extrabold text-white">{heroTier.price}</span>
+                <span className="text-slate-400 text-xs sm:text-sm ml-2">{content.vatNote}</span>
+              </div>
+              <ul className="space-y-3.5 text-sm text-slate-200">
+                {heroTier.features.map((f, idx) => (
+                  <li key={idx} className={`flex items-start gap-3 ${idx === 0 ? 'text-emerald-400 font-semibold' : ''}`}>
+                    <span className="text-emerald-400 font-bold shrink-0">✓</span>
+                    <span className="leading-snug">{f.strong ? <strong>{f.text}</strong> : f.text}</span>
+                  </li>
+                ))}
+              </ul>
+              <div className="mt-6 p-3.5 rounded-xl bg-blue-950/40 border border-blue-800/50 text-xs text-blue-200 leading-relaxed">
+                {heroTier.roiBox}
+              </div>
+            </div>
+            <button
+              type="button"
+              onClick={() => onSelectTier(heroTier.value)}
+              className="mt-8 w-full py-3.5 px-4 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg transition-all shadow-lg shadow-blue-600/30 cursor-pointer text-sm"
+            >
+              {heroTier.cta}
+            </button>
+          </div>
+
+          <div className="p-7 sm:p-8 rounded-2xl bg-[#1E293B] border border-slate-800 flex flex-col justify-between text-left">
+            <div>
+              <div className="text-xs uppercase font-bold tracking-wider text-slate-400">{enterpriseTier.badge}</div>
+              <h3 className="text-2xl font-bold text-white mt-1">{enterpriseTier.name}</h3>
+              <p className="text-sm text-slate-400 mt-2">{enterpriseTier.desc}</p>
+              <div className="mt-6 mb-8">
+                <span className="text-4xl font-extrabold text-white">{enterpriseTier.price}</span>
+                <span className="text-slate-400 text-xs sm:text-sm ml-2">{content.vatNote}</span>
+              </div>
+              <ul className="space-y-3.5 text-sm text-slate-300">
+                {enterpriseTier.features.map((f, idx) => (
+                  <li key={idx} className={`flex items-start gap-3 ${idx === 0 ? 'text-emerald-400 font-semibold' : ''}`}>
+                    <span className="text-blue-400 font-bold shrink-0">✓</span>
+                    <span className="leading-snug">{f.text}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <button
+              type="button"
+              onClick={() => onSelectTier(enterpriseTier.value)}
+              className="mt-8 w-full py-3.5 px-4 bg-slate-800 hover:bg-slate-700 text-white font-semibold rounded-lg transition-colors border border-slate-700 cursor-pointer text-sm"
+            >
+              {enterpriseTier.cta}
+            </button>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+  );
+}
+</file>
+
+<file path="src/components/SolutionPillars.jsx">
+import React from 'react';
+
+export default function SolutionPillars({ content }) {
+  return (
+    <section className="py-24 bg-[#111827] text-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div className="text-center max-w-3xl mx-auto mb-16">
+          <h2 className="text-xs font-semibold uppercase tracking-widest text-emerald-400">
+            {content.eyebrow}
+          </h2>
+          <p className="mt-3 text-3xl sm:text-4xl font-extrabold tracking-tight">
+            {content.heading}
+          </p>
+          <p className="mt-4 text-slate-300">
+            {content.lead}
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {content.items.map((pillar, i) => (
+            <div
+              key={i}
+              className="relative p-8 rounded-xl bg-[#1E293B] border border-slate-800 hover:border-slate-700 transition-all flex flex-col justify-between"
+            >
+              <div>
+                <div className="flex items-center justify-between mb-6">
+                  <span className="text-3xl font-black text-slate-400">{pillar.step}</span>
+                  <span className="text-xs font-mono text-emerald-400 bg-emerald-950/60 px-2.5 py-1 rounded border border-emerald-800/40">
+                    {pillar.tech}
+                  </span>
+                </div>
+                <h3 className="text-xl font-bold text-white mb-2">{pillar.name}</h3>
+                <p className="text-sm font-semibold text-blue-400 mb-4">{pillar.benefit}</p>
+                <p className="text-sm text-slate-300 leading-relaxed">{pillar.desc}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+
+      </div>
+    </section>
+  );
+}
+</file>
+
+<file path="index.html">
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>VELTOR | High-speed web infrastructure &amp; AI automation</title>
+    <meta
+      name="description"
+      content="VELTOR — High-speed web infrastructure &amp; AI automation for high-value businesses across DACH, Ireland, and the UK."
+    />
+    <meta name="theme-color" content="#0B0F17" />
+    <style>
+      html, body {
+        background-color: #0B0F17;
+        color: #F8FAFC;
+        margin: 0;
+        padding: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-[#0B0F17] text-white">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
+</file>
+
 <file path="src/App.jsx">
 import React, { useState, useEffect, Suspense, lazy } from 'react';
 import HeroAuthority from './components/HeroAuthority';
 import CookieBanner from './components/CookieBanner';
+import { CONTENT, JURISDICTIONS } from './i18n/veltorContent';
 
-// Alle nicht direkt sichtbaren Bereiche streng lazy laden
 const NicheMatrix = lazy(() => import('./components/NicheMatrix'));
 const ProblemSpeedLeak = lazy(() => import('./components/ProblemSpeedLeak'));
 const SolutionPillars = lazy(() => import('./components/SolutionPillars'));
@@ -1753,12 +2450,23 @@ const LeadQualifierFunnel = lazy(() => import('./components/LeadQualifierFunnel'
 const LegalFooter = lazy(() => import('./components/LegalFooter'));
 
 export default function App() {
+  const [jurisdiction, setJurisdiction] = useState('dach');
   const [selectedPlan, setSelectedPlan] = useState(null);
   const [loadBelowFold, setLoadBelowFold] = useState(false);
 
+  const activeJur = JURISDICTIONS.find((j) => j.id === jurisdiction) || JURISDICTIONS[0];
+  const t = CONTENT[jurisdiction] || CONTENT.dach;
+
   useEffect(() => {
-    // Lädt die restlichen Chunks erst nach der ersten Nutzerinteraktion (Scroll, Touch)
-    // oder nach 2,5 Sekunden Leerlauf, damit der Speed Index für den First Fold unter 1s bleibt.
+    document.documentElement.lang = activeJur.lang;
+    document.title = t.metaTitle;
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc) {
+      metaDesc.setAttribute('content', t.metaDescription);
+    }
+  }, [activeJur, t]);
+
+  useEffect(() => {
     const triggerLoad = () => {
       setLoadBelowFold(true);
       window.removeEventListener('scroll', triggerLoad);
@@ -1797,48 +2505,81 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-[#0B0F17] text-white selection:bg-blue-600 selection:text-white">
-      {/* Header */}
-      <header className="fixed top-0 left-0 right-0 z-40 bg-[#0B0F17]/80 backdrop-blur-md border-b border-slate-800/60">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <a
+        href="#main-content"
+        className="sr-only focus:not-sr-only focus:fixed focus:top-20 focus:left-4 focus:z-50 focus:px-4 focus:py-2 focus:rounded-lg focus:bg-blue-600 focus:text-white focus:text-xs focus:font-bold"
+      >
+        {t.header.skipToContent}
+      </a>
+
+      <header className="fixed top-0 left-0 right-0 z-40 bg-[#0B0F17]/90 backdrop-blur-md border-b border-slate-800/60">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
           <button
+            type="button"
             onClick={scrollToTop}
-            className="text-lg font-black tracking-wider text-white hover:text-blue-400 transition-colors focus:outline-none cursor-pointer"
-            aria-label="Nach oben scrollen"
+            className="text-lg font-black tracking-[0.18em] text-white hover:text-blue-400 transition-colors cursor-pointer shrink-0"
+            aria-label={t.header.topAria}
           >
-            CONVECT
+            VELTOR
           </button>
-          <button
-            onClick={() => scrollToFunnel()}
-            className="text-xs font-bold px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white transition-colors cursor-pointer"
-          >
-            Pipeline-Audit anfordern
-          </button>
+
+          <div className="flex items-center gap-2 sm:gap-3">
+            <div
+              role="group"
+              aria-label="Jurisdiction & Language"
+              className="inline-flex rounded-lg bg-[#1E293B] border border-slate-700 p-0.5"
+            >
+              {JURISDICTIONS.map((j) => (
+                <button
+                  key={j.id}
+                  type="button"
+                  onClick={() => setJurisdiction(j.id)}
+                  aria-pressed={jurisdiction === j.id}
+                  className={`px-2.5 py-1 rounded-md text-[11px] font-bold transition-colors cursor-pointer ${
+                    jurisdiction === j.id
+                      ? 'bg-blue-600 text-white'
+                      : 'text-slate-300 hover:text-white'
+                  }`}
+                >
+                  {j.label}
+                </button>
+              ))}
+            </div>
+
+            <button
+              type="button"
+              onClick={() => scrollToFunnel()}
+              className="text-xs font-bold px-3.5 sm:px-4 py-2 rounded-lg bg-blue-600 hover:bg-blue-500 text-white transition-colors cursor-pointer whitespace-nowrap"
+            >
+              {t.header.cta}
+            </button>
+          </div>
         </div>
       </header>
 
-      <main>
-        {/* Der einzige Bereich, der für den First-Fold-Speed gerendert werden muss */}
-        <HeroAuthority onCtaClick={() => scrollToFunnel()} />
+      <main id="main-content">
+        <HeroAuthority content={t.hero} onCtaClick={() => scrollToFunnel()} />
 
-        {/* Alles unterhalb des Hero-Folds lädt entkoppelt */}
         {loadBelowFold ? (
           <Suspense fallback={<div className="h-64 bg-[#0B0F17]" />}>
-            <NicheMatrix />
-            <ProblemSpeedLeak />
-            <SolutionPillars />
-            <PricingMatrix onSelectTier={(tier) => scrollToFunnel(tier)} />
+            <NicheMatrix content={t.niches} />
+            <ProblemSpeedLeak content={t.leak} locale={activeJur.locale} />
+            <SolutionPillars content={t.pillars} />
+            <PricingMatrix content={t.pricing} onSelectTier={(tier) => scrollToFunnel(tier)} />
             <LeadQualifierFunnel
+              content={t.funnel}
+              jurisdiction={jurisdiction}
               selectedPlan={selectedPlan}
               onResetPlan={() => setSelectedPlan(null)}
             />
-            <LegalFooter />
+            <LegalFooter content={t.footer} jurisdiction={jurisdiction} />
           </Suspense>
         ) : (
           <div className="h-64 bg-[#0B0F17]" />
         )}
       </main>
 
-      <CookieBanner />
+      <CookieBanner content={t.cookie} jurisdiction={jurisdiction} />
     </div>
   );
 }
