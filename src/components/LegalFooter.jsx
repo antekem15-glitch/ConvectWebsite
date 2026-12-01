@@ -31,7 +31,15 @@ export default function LegalFooter({ content, jurisdiction }) {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 mb-14 text-left">
 
           <div className="md:col-span-6 space-y-4">
-            <div className="text-xl font-black tracking-[0.18em] text-white">VELTOR</div>
+            <div className="inline-flex items-center gap-2.5 text-xl font-black tracking-[0.18em] text-white">
+              <img
+                src="/favicon.svg"
+                alt=""
+                aria-hidden="true"
+                className="w-7 h-7 object-contain"
+              />
+              <span>VELTOR</span>
+          </div>
             <p className="text-slate-400 text-sm max-w-sm leading-relaxed">
               {content.brandDesc}
             </p>

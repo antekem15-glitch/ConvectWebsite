@@ -78,10 +78,16 @@ export default function App() {
           <button
             type="button"
             onClick={scrollToTop}
-            className="text-lg font-black tracking-[0.18em] text-white hover:text-blue-400 transition-colors cursor-pointer shrink-0"
+            className="inline-flex items-center gap-2.5 text-lg font-black tracking-[0.18em] text-white hover:text-blue-400 transition-colors cursor-pointer shrink-0"
             aria-label={t.header.topAria}
           >
-            VELTOR
+            <img
+              src="/favicon.svg"
+              alt=""
+              aria-hidden="true"
+              className="w-7 h-7 object-contain"
+            />
+            <span>VELTOR</span>
           </button>
 
           <div className="flex items-center gap-2 sm:gap-3">
