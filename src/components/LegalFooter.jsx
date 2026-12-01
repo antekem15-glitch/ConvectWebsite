@@ -1,17 +1,16 @@
 import React, { useState, useEffect } from 'react';
 
-export default function LegalFooter() {
-  const [modal, setModal] = useState(null); // 'impressum' | 'datenschutz' | null
+export default function LegalFooter({ content, jurisdiction }) {
+  const [modalKey, setModalKey] = useState(null); // 'impressum' | 'datenschutz' | 'accessibility' | null
 
-  // ESC-Taste abfangen & Scrollen im Hintergrund sperren
   useEffect(() => {
     const handleKeyDown = (e) => {
       if (e.key === 'Escape') {
-        setModal(null);
+        setModalKey(null);
       }
     };
 
-    if (modal) {
+    if (modalKey) {
       window.addEventListener('keydown', handleKeyDown);
       document.body.style.overflow = 'hidden';
     }
@@ -20,191 +19,143 @@ export default function LegalFooter() {
       window.removeEventListener('keydown', handleKeyDown);
       document.body.style.overflow = 'unset';
     };
-  }, [modal]);
+  }, [modalKey]);
+
+  const activeModal = modalKey ? content.modals[modalKey] : null;
+  const storageKey = `veltor_cookie_consent_${jurisdiction}`;
 
   return (
     <footer className="bg-[#0B0F17] border-t border-slate-800 text-slate-400 text-sm py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        
+
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 mb-14 text-left">
-          
-          {/* Brand Info */}
+
           <div className="md:col-span-6 space-y-4">
-            <div className="text-xl font-black tracking-wider text-white">CONVECT</div>
+            <div className="text-xl font-black tracking-[0.18em] text-white">VELTOR</div>
             <p className="text-slate-400 text-sm max-w-sm leading-relaxed">
-              High-Speed Web-Systeme &amp; autonome Make.com Vertriebs-Infrastrukturen für Betriebe mit hohem Kundenwert in der DACH-Region.
+              {content.brandDesc}
             </p>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1E293B] border border-slate-800 text-xs text-emerald-400">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-              <span>DSGVO-konform &amp; serverlos optimiert</span>
+              <span>{content.complianceBadge}</span>
             </div>
           </div>
 
-          {/* Rechtliches Menü */}
           <div className="md:col-span-3 text-left">
-            <h4 className="font-semibold text-white text-xs uppercase tracking-widest mb-4 text-slate-300">
-              Rechtliches (DACH)
+            <h4 className="font-semibold text-xs uppercase tracking-widest mb-4 text-slate-300">
+              {content.colTitle}
             </h4>
             <ul className="space-y-2.5 text-sm">
               <li>
                 <button
                   type="button"
-                  onClick={() => setModal('impressum')}
+                  onClick={() => setModalKey('impressum')}
                   className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
                 >
-                  <span className="text-slate-600 group-hover:text-blue-400 transition-colors">›</span>
-                  <span>Impressum &amp; Offenlegung</span>
+                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
+                  <span>{content.imprintLink}</span>
                 </button>
               </li>
               <li>
                 <button
                   type="button"
-                  onClick={() => setModal('datenschutz')}
+                  onClick={() => setModalKey('datenschutz')}
                   className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
                 >
-                  <span className="text-slate-600 group-hover:text-blue-400 transition-colors">›</span>
-                  <span>Datenschutzerklärung</span>
+                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
+                  <span>{content.privacyLink}</span>
                 </button>
               </li>
               <li>
-  <button
-    type="button"
-    onClick={() => {
-      localStorage.removeItem('convect_cookie_consent');
-      window.dispatchEvent(new Event('show-cookie-banner'));
-    }}
-    className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
-  >
-    <span className="text-slate-600 group-hover:text-blue-400 transition-colors">›</span>
-    <span>Cookie-Einstellungen widerrufen</span>
-  </button>
-</li>
+                <button
+                  type="button"
+                  onClick={() => setModalKey('accessibility')}
+                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
+                >
+                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
+                  <span>{content.accessibilityLink}</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => {
+                    localStorage.removeItem(storageKey);
+                    window.dispatchEvent(new Event('show-cookie-banner'));
+                  }}
+                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
+                >
+                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
+                  <span>{content.revokeCookiesLink}</span>
+                </button>
+              </li>
             </ul>
           </div>
 
-          {/* Standort / Kontakt */}
           <div className="md:col-span-3 text-left">
-            <h4 className="font-semibold text-white text-xs uppercase tracking-widest mb-4 text-slate-300">
-              Standort Wien
+            <h4 className="font-semibold text-xs uppercase tracking-widest mb-4 text-slate-300">
+              {content.locationTitle}
             </h4>
             <address className="not-italic text-slate-400 text-sm leading-relaxed space-y-1">
-              <div className="font-medium text-slate-300">Convect</div>
-              <div>Neulerchenfelderstraße 68 Top 1</div>
-              <div>1160 Wien, Österreich</div>
+              <div className="font-medium text-slate-300">{content.addressLine1}</div>
+              <div>{content.addressLine2}</div>
+              <div>{content.addressLine3}</div>
             </address>
           </div>
 
         </div>
 
-        {/* Bottom Bar */}
         <div className="pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <div>
-            © {new Date().getFullYear()} Convect. Alle Rechte vorbehalten.
-          </div>
-          <div>
-            Entwickelt für maximale Performance &amp; messbaren ROI.
-          </div>
+          <div>© {new Date().getFullYear()} {content.copyright}</div>
+          <div>{content.tagline}</div>
         </div>
 
       </div>
 
-      {/* MODAL: IMPRESSUM & DATENSCHUTZ */}
-      {modal && (
+      {activeModal && (
         <div
-          onClick={() => setModal(null)} // Schließt bei Klick auf den Hintergrund
-          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 animate-in fade-in duration-150"
+          onClick={() => setModalKey(null)}
+          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4"
         >
           <div
-            onClick={(e) => e.stopPropagation()} // Verhindert Schließen beim Klick INS Fenster
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="veltor-legal-modal-title"
+            onClick={(e) => e.stopPropagation()}
             className="bg-[#1E293B] text-slate-200 border border-slate-700 max-w-2xl w-full max-h-[85vh] overflow-y-auto rounded-xl p-6 sm:p-8 shadow-2xl text-left"
           >
-            
             <div className="flex justify-between items-center pb-4 border-b border-slate-700 mb-6">
-              <h3 className="text-lg font-bold text-white">
-                {modal === 'impressum' ? 'Impressum (§ 5 ECG / § 25 MedienG)' : 'Datenschutzerklärung (DSGVO)'}
+              <h3 id="veltor-legal-modal-title" className="text-lg font-bold text-white">
+                {activeModal.title}
               </h3>
-              <div className="flex items-center gap-2">
-                <span className="hidden sm:inline text-[10px] uppercase font-mono text-slate-500 border border-slate-700 px-1.5 py-0.5 rounded">
-                  ESC
-                </span>
-                <button
-                  type="button"
-                  onClick={() => setModal(null)}
-                  className="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-400 hover:text-white flex items-center justify-center transition-colors"
-                  aria-label="Schließen"
-                >
-                  ✕
-                </button>
-              </div>
+              <button
+                type="button"
+                onClick={() => setModalKey(null)}
+                className="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+                aria-label={content.closeAria}
+              >
+                ✕
+              </button>
             </div>
 
-            {modal === 'impressum' ? (
-              <div className="space-y-4 text-xs leading-relaxed">
-                <div>
-                  <strong className="text-white block mb-1">Medieninhaber &amp; Betreiber:</strong>
-                  Convect<br />
-                  Inhaber: Ante Katic<br />
-                  Neulerchenfelderstraße 68 Top 1<br />
-                  1160 Wien, Österreich
+            <div className="space-y-4 text-xs leading-relaxed">
+              {activeModal.blocks.map((block, idx) => (
+                <div key={idx}>
+                  <strong className="text-white block mb-1">{block.heading}</strong>
+                  <div className="whitespace-pre-line text-slate-300">{block.text}</div>
                 </div>
-
-                <div>
-                  <strong className="text-white block mb-1">Kontakt:</strong>
-                  E-Mail: kontakt@convect.at (oder direkt über das Vorqualifizierungs-Formular)
-                </div>
-
-                <div>
-                  <strong className="text-white block mb-1">Gewerberechtliche Zuordnung:</strong>
-                  Dienstleistungen in der automatischen Datenverarbeitung und Informationstechnik (IT-Dienstleistung)<br />
-                  Kammer: Wirtschaftskammer Wien (WKO), Fachgruppe UBIT<br />
-                  Gewerbebehörde: Magistratisches Bezirksamt des 16. Bezirkes, Wien<br />
-                  Status: Gewerbeanmeldung in Vorbereitung / Abwicklung
-                </div>
-
-                <div>
-                  <strong className="text-white block mb-1">Umsatzsteuer-Identifikationsnummer (UID):</strong>
-                  In Beantragung (Kleinunternehmerregelung gem. § 6 Abs. 1 Z 27 UStG bzw. UID in Zuteilung)
-                </div>
-
-                <div>
-                  <strong className="text-white block mb-1">Unternehmensgegenstand &amp; Blattlinie:</strong>
-                  Konzeption, Entwicklung und Implementierung technischer Web-Infrastrukturen, Landingpages und Make.com-Schnittstellen für Unternehmen.
-                </div>
-              </div>
-            ) : (
-              <div className="space-y-4 text-xs leading-relaxed">
-                <p>
-                  Verantwortlicher im Sinne der Datenschutz-Grundverordnung (DSGVO):
-                  <br /><strong className="text-white">Ante Katic</strong>, Neulerchenfelderstraße 68 Top 1, 1160 Wien, Österreich.
-                </p>
-
-                <div>
-                  <strong className="text-white block mb-1">1. Erhebung und Verarbeitung bei Funnel-Nutzung:</strong>
-                  Wenn Sie unser Vorqualifizierungsformular nutzen, verarbeiten wir Ihre eingegebenen Daten (Name, Unternehmen, E-Mail, Telefonnummer sowie Projektdaten) ausschließlich zur Bearbeitung Ihrer Anfrage und zur Vorbereitung unseres Erstgesprächs (Art. 6 Abs. 1 lit. b DSGVO).
-                </div>
-
-                <div>
-                  <strong className="text-white block mb-1">2. Weiterleitung via Make.com:</strong>
-                  Zur unverzüglichen Bearbeitung leiten wir diese Daten über eine gesicherte HTTPS-Schnittstelle (Webhook) an Make.com weiter. Von dort aus wird eine interne Benachrichtigung via E-Mail und SMS an uns generiert. Es erfolgt keine Weitergabe an unberechtigte Dritte.
-                </div>
-
-                <div>
-                  <strong className="text-white block mb-1">3. Ihre Betroffenenrechte:</strong>
-                  Sie haben nach der DSGVO jederzeit das Recht auf unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft und Empfänger sowie den Zweck der Datenverarbeitung und ein Recht auf Berichtigung oder Löschung.
-                </div>
-              </div>
-            )}
+              ))}
+            </div>
 
             <div className="mt-8 pt-4 border-t border-slate-700 flex justify-end">
               <button
                 type="button"
-                onClick={() => setModal(null)}
-                className="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg text-xs font-semibold transition-colors"
+                onClick={() => setModalKey(null)}
+                className="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg text-xs font-semibold transition-colors cursor-pointer"
               >
-                Schließen
+                {content.closeBtn}
               </button>
             </div>
-
           </div>
         </div>
       )}

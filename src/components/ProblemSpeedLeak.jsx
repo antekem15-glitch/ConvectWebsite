@@ -1,66 +1,32 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 
-export default function ProblemSpeedLeak() {
-  const niches = [
-    {
-      id: 'handwerk',
-      label: 'Handwerk & Sanierung',
-      defaultTicket: 12000,
-      min: 4000,
-      max: 40000,
-      step: 1000,
-      lostDealsMonth: 1,
-      scenario: 'Interessent wartet 6 Stunden auf Rückruf und unterschreibt beim Mitbewerber.',
-    },
-    {
-      id: 'arzt',
-      label: 'Privatarzt / Selbstzahler',
-      defaultTicket: 4000,
-      min: 1500,
-      max: 12000,
-      step: 500,
-      lostDealsMonth: 2,
-      scenario: 'Selbstzahler erreichen nur die Warteschleife oder lassen Termine ohne SMS-Erinnerung platzen.',
-    },
-    {
-      id: 'immo',
-      label: 'Immobilien & Bauträger',
-      defaultTicket: 18000,
-      min: 5000,
-      max: 50000,
-      step: 1000,
-      lostDealsMonth: 1,
-      scenario: 'Solventer Käufer wartet zu lange auf das Exposé und kauft ein anderes Objekt.',
-    },
-    {
-      id: 'b2b',
-      label: 'B2B & Dienstleister',
-      defaultTicket: 7500,
-      min: 2500,
-      max: 30000,
-      step: 500,
-      lostDealsMonth: 1,
-      scenario: 'Anfrage liegt 2 Tage im E-Mail-Postfach. Der Entscheider hat längst woanders beauftragt.',
-    },
-  ];
+export default function ProblemSpeedLeak({ content, locale }) {
+  const [selectedIdx, setSelectedIdx] = useState(0);
+  const [ticketValue, setTicketValue] = useState(content.niches[0].defaultTicket);
+  const [lostPerMonth, setLostPerMonth] = useState(content.niches[0].lostDealsMonth);
 
-  const [selectedNiche, setSelectedNiche] = useState(niches[0]);
-  const [ticketValue, setTicketValue] = useState(niches[0].defaultTicket);
-  const [lostPerMonth, setLostPerMonth] = useState(niches[0].lostDealsMonth);
+  useEffect(() => {
+    const current = content.niches[selectedIdx] || content.niches[0];
+    setTicketValue(current.defaultTicket);
+    setLostPerMonth(current.lostDealsMonth);
+  }, [content, selectedIdx]);
 
-  const handleNicheChange = (niche) => {
-    setSelectedNiche(niche);
-    setTicketValue(niche.defaultTicket);
-    setLostPerMonth(niche.lostDealsMonth);
+  const activeNiche = content.niches[selectedIdx] || content.niches[0];
+  const currency = locale === 'en-GB' ? 'GBP' : 'EUR';
+
+  const handleNicheChange = (idx) => {
+    setSelectedIdx(idx);
+    setTicketValue(content.niches[idx].defaultTicket);
+    setLostPerMonth(content.niches[idx].lostDealsMonth);
   };
 
   const monthlyLoss = ticketValue * lostPerMonth;
   const annualLoss = monthlyLoss * 12;
 
-  const formatEuro = (val) =>
-    new Intl.NumberFormat('de-AT', {
+  const formatMoney = (val) =>
+    new Intl.NumberFormat(locale, {
       style: 'currency',
-      currency: 'EUR',
+      currency,
       maximumFractionDigits: 0,
     }).format(val);
 
@@ -68,31 +34,31 @@ export default function ProblemSpeedLeak() {
     <section id="problem" className="py-24 bg-[#0B0F17] text-white relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-          
+
           <div className="lg:col-span-6 space-y-6 text-left">
             <span className="text-xs font-bold uppercase tracking-widest text-red-500">
-              Der monatliche Umsatz-Leak
+              {content.eyebrow}
             </span>
             <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight leading-tight">
-              Jeden Monat verliert Ihr Betrieb 1 bis 2 lukrative Aufträge an schnellere Mitbewerber.
+              {content.heading}
             </h2>
             <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
-              Niemand ruft an und beschwert sich, dass Ihre Seite zu langsam lädt oder die Anfrage zu spät bearbeitet wurde. 
-              <strong> Die Interessenten kaufen einfach stillschweigend woanders.</strong>
+              {content.bodyBeforeStrong}{' '}
+              <strong>{content.bodyStrong}</strong>
             </p>
 
             <div className="space-y-4 pt-1">
               <div className="p-4 rounded-xl bg-[#1E293B] border border-slate-800">
-                <div className="text-white font-bold text-sm mb-1">Fakt 1: 5 Minuten entscheiden über den Deal</div>
+                <div className="text-white font-bold text-sm mb-1">{content.fact1Title}</div>
                 <div className="text-xs text-slate-300 leading-relaxed">
-                  Wer eine High-Ticket-Anfrage innerhalb von <strong>5 Minuten</strong> vorqualifiziert kontaktiert, hat eine <strong>21-mal höhere Abschlussquote</strong> als nach 30 Minuten. Bei Standard-Websites vergehen oft 4 bis 24 Stunden.
+                  {content.fact1Body}
                 </div>
               </div>
 
               <div className="p-4 rounded-xl bg-[#1E293B] border border-slate-800">
-                <div className="text-white font-bold text-sm mb-1">Fakt 2: No-Shows &amp; unqualifizierte Termine</div>
+                <div className="text-white font-bold text-sm mb-1">{content.fact2Title}</div>
                 <div className="text-xs text-slate-300 leading-relaxed">
-                  Ohne automatisierte Vorab-Nachrichten und SMS-Erinnerungen platzen im Schnitt <strong>20 % bis 30 % aller gebuchten Termine</strong>. Das ist bares Geld, das jeden Monat verpufft.
+                  {content.fact2Body}
                 </div>
               </div>
             </div>
@@ -100,25 +66,25 @@ export default function ProblemSpeedLeak() {
 
           <div className="lg:col-span-6 p-6 sm:p-8 rounded-2xl bg-[#1E293B] border border-slate-800 shadow-2xl text-left">
             <div className="flex items-center justify-between border-b border-slate-800 pb-4 mb-6">
-              <h3 className="text-lg font-bold text-white">Rechnen Sie den Ausfall vor:</h3>
+              <h3 className="text-lg font-bold text-white">{content.calcTitle}</h3>
               <span className="text-[11px] font-mono text-emerald-400 bg-emerald-950/60 px-2 py-0.5 rounded border border-emerald-800/40">
-                Live-Kalkulation
+                {content.calcBadge}
               </span>
             </div>
 
             <div className="space-y-6">
               <div>
-                <label className="block text-xs font-semibold text-slate-200 mb-2">
-                  1. Ihre Branche wählen:
-                </label>
+                <div className="block text-xs font-semibold text-slate-200 mb-2">
+                  {content.step1Label}
+                </div>
                 <div className="grid grid-cols-2 gap-2">
-                  {niches.map((niche) => (
+                  {content.niches.map((niche, idx) => (
                     <button
                       key={niche.id}
                       type="button"
-                      onClick={() => handleNicheChange(niche)}
+                      onClick={() => handleNicheChange(idx)}
                       className={`p-3 rounded-lg text-xs font-bold transition-all text-left border cursor-pointer ${
-                        selectedNiche.id === niche.id
+                        selectedIdx === idx
                           ? 'border-blue-500 bg-blue-950/60 text-white shadow-sm'
                           : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:text-white hover:border-slate-700'
                       }`}
@@ -132,34 +98,33 @@ export default function ProblemSpeedLeak() {
               <div>
                 <div className="flex justify-between text-sm mb-2 font-medium">
                   <label htmlFor="ticket-slider" className="text-slate-200">
-                    2. Ihr Deckungsbeitrag / Auftragswert:
+                    {content.step2Label}
                   </label>
-                  <span className="text-emerald-400 font-bold text-base">{formatEuro(ticketValue)}</span>
+                  <span className="text-emerald-400 font-bold text-base">{formatMoney(ticketValue)}</span>
                 </div>
-                {/* Barrierefreier Slider mit ID & aria-label */}
                 <input
                   id="ticket-slider"
-                  aria-label="Durchschnittlicher Auftragswert"
+                  aria-label={content.sliderAria}
                   type="range"
-                  min={selectedNiche.min}
-                  max={selectedNiche.max}
-                  step={selectedNiche.step}
+                  min={activeNiche.min}
+                  max={activeNiche.max}
+                  step={activeNiche.step}
                   value={ticketValue}
                   onChange={(e) => setTicketValue(Number(e.target.value))}
                   className="w-full h-2 bg-slate-900 rounded-lg appearance-none cursor-pointer accent-emerald-500"
                 />
                 <div className="flex justify-between text-xs text-slate-300 mt-1 font-medium">
-                  <span>{formatEuro(selectedNiche.min)}</span>
-                  <span className="text-slate-400">Regler anpassen</span>
-                  <span>{formatEuro(selectedNiche.max)}</span>
+                  <span>{formatMoney(activeNiche.min)}</span>
+                  <span className="text-slate-400">{content.adjustHint}</span>
+                  <span>{formatMoney(activeNiche.max)}</span>
                 </div>
               </div>
 
               <div>
                 <div className="flex justify-between text-sm mb-2 font-medium">
-                  <span className="text-slate-200">3. Verpasste Anfragen / No-Shows im Monat:</span>
+                  <span className="text-slate-200">{content.step3Label}</span>
                   <span className="text-red-400 font-bold text-base">
-                    {lostPerMonth} {lostPerMonth === 1 ? 'Auftrag' : 'Aufträge'}
+                    {lostPerMonth} {lostPerMonth === 1 ? content.dealSingular : content.dealPlural}
                   </span>
                 </div>
                 <div className="grid grid-cols-4 gap-2">
@@ -174,7 +139,7 @@ export default function ProblemSpeedLeak() {
                           : 'border-slate-800 bg-slate-900/60 text-slate-300 hover:text-white'
                       }`}
                     >
-                      {num} {num === 1 ? 'Deal' : 'Deals'} / Mo.
+                      {num} {num === 1 ? content.dealShortSingular : content.dealShortPlural} {content.perMonthSuffix}
                     </button>
                   ))}
                 </div>
@@ -184,20 +149,20 @@ export default function ProblemSpeedLeak() {
                 <div className="flex justify-between items-start">
                   <div>
                     <div className="text-[11px] uppercase tracking-wider text-red-300 font-semibold">
-                      Ihr jährlicher Gewinnausfall:
+                      {content.annualLossLabel}
                     </div>
                     <div className="text-3xl sm:text-4xl font-black text-red-400 mt-0.5 tracking-tight">
-                      - {formatEuro(annualLoss)}
+                      - {formatMoney(annualLoss)}
                     </div>
                   </div>
                   <div className="text-right">
-                    <span className="text-xs text-slate-300 block">Jeden Monat:</span>
-                    <span className="text-sm font-bold text-red-300">- {formatEuro(monthlyLoss)}</span>
+                    <span className="text-xs text-slate-300 block">{content.monthlyLossLabel}</span>
+                    <span className="text-sm font-bold text-red-300">- {formatMoney(monthlyLoss)}</span>
                   </div>
                 </div>
 
                 <div className="text-[12px] text-slate-200 pt-3 border-t border-red-900/40 leading-relaxed">
-                  💡 <strong>Die Convect-Gegenrechnung:</strong> Mit unserem <strong>7.000 € Komplettsystem</strong> reicht es, im ganzen Jahr <strong>einen einzigen Auftrag</strong> zu retten, den Sie sonst verloren hätten. Ab Monat 2 ist das System reiner Zusatzgewinn für Ihren Betrieb.
+                  {content.counterNote}
                 </div>
               </div>
 
