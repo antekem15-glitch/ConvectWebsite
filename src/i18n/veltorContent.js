@@ -182,7 +182,7 @@ export const CONTENT = {
           featured: false,
           features: [
             { ok: true, strong: true, text: 'Alles aus dem 7.000 € Hero-Paket enthalten' },
-            { ok: true, strong: false, text: 'Multi-Funnel: Hauptseite + 2 zielgruppenspezifische Landingpages' },
+            { ok: true, strong: false, text: 'Multi-Funnel: Hauptseite + 1 zielgruppenspezifische Landingpage' },
             { ok: true, strong: false, text: 'Individuelle API- & CRM- / Praxis-Anbindung' },
             { ok: true, strong: false, text: 'Erweiterte KI-Qualifizierung & Benachrichtigungskanäle' },
             { ok: true, strong: false, text: 'Conversion- & Funnel-Feinabstimmung zum Launch' },
