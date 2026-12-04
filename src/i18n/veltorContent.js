@@ -239,7 +239,7 @@ export const CONTENT = {
     },
     footer: {
       brandDesc:
-        'High-speed web infrastructure & AI automation für Betriebe mit hohem Kundenwert im DACH-Raum.',
+        'High-speed web infrastructure & AI automation für Betriebe mit hohem Kundenwert.',
       complianceBadge: 'DSGVO · TDDDG / TKG · WCAG 2.2 AA',
       colTitle: 'Rechtliches (DACH)',
       imprintLink: 'Impressum & Offenlegung',
