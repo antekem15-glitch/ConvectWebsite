@@ -1,5 +1,21 @@
 import React, { useState, useEffect } from 'react';
 
+function loadClarity() {
+  if (typeof window === 'undefined' || window.clarity) return;
+  (function (c, l, a, r, i, t, y) {
+    c[a] =
+      c[a] ||
+      function () {
+        (c[a].q = c[a].q || []).push(arguments);
+      };
+    t = l.createElement(r);
+    t.async = 1;
+    t.src = 'https://www.clarity.ms/tag/' + i;
+    y = l.getElementsByTagName(r)[0];
+    y.parentNode.insertBefore(t, y);
+  })(window, document, 'clarity', 'script', 'znslqz7dgk');
+}
+
 export default function CookieBanner({ content, jurisdiction }) {
   const [visible, setVisible] = useState(false);
   const storageKey = `veltor_cookie_consent_${jurisdiction}`;
@@ -8,6 +24,8 @@ export default function CookieBanner({ content, jurisdiction }) {
     const consent = localStorage.getItem(storageKey);
     if (!consent) {
       setVisible(true);
+    } else if (consent === 'all') {
+      loadClarity();
     }
 
     const handleShowBanner = () => {
@@ -20,6 +38,7 @@ export default function CookieBanner({ content, jurisdiction }) {
 
   const handleAccept = () => {
     localStorage.setItem(storageKey, 'all');
+    loadClarity();
     setVisible(false);
   };
 

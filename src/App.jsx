@@ -30,14 +30,16 @@ export default function App() {
   useEffect(() => {
     const triggerLoad = () => {
       setLoadBelowFold(true);
-      window.removeEventListener('scroll', triggerLoad);
-      window.removeEventListener('touchstart', triggerLoad);
-      window.removeEventListener('mousemove', triggerLoad);
     };
 
-    window.addEventListener('scroll', triggerLoad, { passive: true });
-    window.addEventListener('touchstart', triggerLoad, { passive: true });
-    window.addEventListener('mousemove', triggerLoad, { passive: true });
+    if ('requestIdleCallback' in window) {
+      const id = window.requestIdleCallback(triggerLoad, { timeout: 300 });
+      return () => window.cancelIdleCallback(id);
+    }
+
+    const timer = setTimeout(triggerLoad, 50);
+    return () => clearTimeout(timer);
+  }, []);
 
     const timer = setTimeout(triggerLoad, 2500);
 
