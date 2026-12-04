@@ -43,12 +43,9 @@ The content is organized as follows:
 <directory_structure>
 public/
   favicon.svg
-  icons.svg
 src/
   assets/
     hero.png
-    react.svg
-    vite.svg
   components/
     CookieBanner.jsx
     HeroAuthority.jsx
@@ -75,954 +72,6 @@ vite.config.js
 
 <files>
 This section contains the contents of the repository's files.
-
-<file path="public/favicon.svg">
-<svg xmlns="http://www.w3.org/2000/svg" width="48" height="46" fill="none" viewBox="0 0 48 46"><path fill="#863bff" d="M25.946 44.938c-.664.845-2.021.375-2.021-.698V33.937a2.26 2.26 0 0 0-2.262-2.262H10.287c-.92 0-1.456-1.04-.92-1.788l7.48-10.471c1.07-1.497 0-3.578-1.842-3.578H1.237c-.92 0-1.456-1.04-.92-1.788L10.013.474c.214-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.471c-1.07 1.498 0 3.579 1.842 3.579h11.377c.943 0 1.473 1.088.89 1.83L25.947 44.94z" style="fill:#863bff;fill:color(display-p3 .5252 .23 1);fill-opacity:1"/><mask id="a" width="48" height="46" x="0" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#000" d="M25.842 44.938c-.664.844-2.021.375-2.021-.698V33.937a2.26 2.26 0 0 0-2.262-2.262H10.183c-.92 0-1.456-1.04-.92-1.788l7.48-10.471c1.07-1.498 0-3.579-1.842-3.579H1.133c-.92 0-1.456-1.04-.92-1.787L9.91.473c.214-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.471c-1.07 1.498 0 3.578 1.842 3.578h11.377c.943 0 1.473 1.088.89 1.832L25.843 44.94z" style="fill:#000;fill-opacity:1"/></mask><g mask="url(#a)"><g filter="url(#b)"><ellipse cx="5.508" cy="14.704" fill="#ede6ff" rx="5.508" ry="14.704" style="fill:#ede6ff;fill:color(display-p3 .9275 .9033 1);fill-opacity:1" transform="matrix(.00324 1 1 -.00324 -4.47 31.516)"/></g><g filter="url(#c)"><ellipse cx="10.399" cy="29.851" fill="#ede6ff" rx="10.399" ry="29.851" style="fill:#ede6ff;fill:color(display-p3 .9275 .9033 1);fill-opacity:1" transform="matrix(.00324 1 1 -.00324 -39.328 7.883)"/></g><g filter="url(#d)"><ellipse cx="5.508" cy="30.487" fill="#7e14ff" rx="5.508" ry="30.487" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.814 -25.913 -14.639)scale(1 -1)"/></g><g filter="url(#e)"><ellipse cx="5.508" cy="30.599" fill="#7e14ff" rx="5.508" ry="30.599" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.814 -32.644 -3.334)scale(1 -1)"/></g><g filter="url(#f)"><ellipse cx="5.508" cy="30.599" fill="#7e14ff" rx="5.508" ry="30.599" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="matrix(.00324 1 1 -.00324 -34.34 30.47)"/></g><g filter="url(#g)"><ellipse cx="14.072" cy="22.078" fill="#ede6ff" rx="14.072" ry="22.078" style="fill:#ede6ff;fill:color(display-p3 .9275 .9033 1);fill-opacity:1" transform="rotate(93.35 24.506 48.493)scale(-1 1)"/></g><g filter="url(#h)"><ellipse cx="3.47" cy="21.501" fill="#7e14ff" rx="3.47" ry="21.501" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.009 28.708 47.59)scale(-1 1)"/></g><g filter="url(#i)"><ellipse cx="3.47" cy="21.501" fill="#7e14ff" rx="3.47" ry="21.501" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(89.009 28.708 47.59)scale(-1 1)"/></g><g filter="url(#j)"><ellipse cx=".387" cy="8.972" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(39.51 .387 8.972)"/></g><g filter="url(#k)"><ellipse cx="47.523" cy="-6.092" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 47.523 -6.092)"/></g><g filter="url(#l)"><ellipse cx="41.412" cy="6.333" fill="#47bfff" rx="5.971" ry="9.665" style="fill:#47bfff;fill:color(display-p3 .2799 .748 1);fill-opacity:1" transform="rotate(37.892 41.412 6.333)"/></g><g filter="url(#m)"><ellipse cx="-1.879" cy="38.332" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 -1.88 38.332)"/></g><g filter="url(#n)"><ellipse cx="-1.879" cy="38.332" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 -1.88 38.332)"/></g><g filter="url(#o)"><ellipse cx="35.651" cy="29.907" fill="#7e14ff" rx="4.407" ry="29.108" style="fill:#7e14ff;fill:color(display-p3 .4922 .0767 1);fill-opacity:1" transform="rotate(37.892 35.651 29.907)"/></g><g filter="url(#p)"><ellipse cx="38.418" cy="32.4" fill="#47bfff" rx="5.971" ry="15.297" style="fill:#47bfff;fill:color(display-p3 .2799 .748 1);fill-opacity:1" transform="rotate(37.892 38.418 32.4)"/></g></g><defs><filter id="b" width="60.045" height="41.654" x="-19.77" y="16.149" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="7.659"/></filter><filter id="c" width="90.34" height="51.437" x="-54.613" y="-7.533" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="7.659"/></filter><filter id="d" width="79.355" height="29.4" x="-49.64" y="2.03" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="e" width="79.579" height="29.4" x="-45.045" y="20.029" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="f" width="79.579" height="29.4" x="-43.513" y="21.178" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="g" width="74.749" height="58.852" x="15.756" y="-17.901" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="7.659"/></filter><filter id="h" width="61.377" height="25.362" x="23.548" y="2.284" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="i" width="61.377" height="25.362" x="23.548" y="2.284" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="j" width="56.045" height="63.649" x="-27.636" y="-22.853" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="k" width="54.814" height="64.646" x="20.116" y="-38.415" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="l" width="33.541" height="35.313" x="24.641" y="-11.323" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="m" width="54.814" height="64.646" x="-29.286" y="6.009" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="n" width="54.814" height="64.646" x="-29.286" y="6.009" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="o" width="54.814" height="64.646" x="8.244" y="-2.416" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter><filter id="p" width="39.409" height="43.623" x="18.713" y="10.588" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17158" stdDeviation="4.596"/></filter></defs></svg>
-</file>
-
-<file path="public/icons.svg">
-<svg xmlns="http://www.w3.org/2000/svg">
-  <symbol id="bluesky-icon" viewBox="0 0 16 17">
-    <g clip-path="url(#bluesky-clip)"><path fill="#08060d" d="M7.75 7.735c-.693-1.348-2.58-3.86-4.334-5.097-1.68-1.187-2.32-.981-2.74-.79C.188 2.065.1 2.812.1 3.251s.241 3.602.398 4.13c.52 1.744 2.367 2.333 4.07 2.145-2.495.37-4.71 1.278-1.805 4.512 3.196 3.309 4.38-.71 4.987-2.746.608 2.036 1.307 5.91 4.93 2.746 2.72-2.746.747-4.143-1.747-4.512 1.702.189 3.55-.4 4.07-2.145.156-.528.397-3.691.397-4.13s-.088-1.186-.575-1.406c-.42-.19-1.06-.395-2.741.79-1.755 1.24-3.64 3.752-4.334 5.099"/></g>
-    <defs><clipPath id="bluesky-clip"><path fill="#fff" d="M.1.85h15.3v15.3H.1z"/></clipPath></defs>
-  </symbol>
-  <symbol id="discord-icon" viewBox="0 0 20 19">
-    <path fill="#08060d" d="M16.224 3.768a14.5 14.5 0 0 0-3.67-1.153c-.158.286-.343.67-.47.976a13.5 13.5 0 0 0-4.067 0c-.128-.306-.317-.69-.476-.976A14.4 14.4 0 0 0 3.868 3.77C1.546 7.28.916 10.703 1.231 14.077a14.7 14.7 0 0 0 4.5 2.306q.545-.748.965-1.587a9.5 9.5 0 0 1-1.518-.74q.191-.14.372-.293c2.927 1.369 6.107 1.369 8.999 0q.183.152.372.294-.723.437-1.52.74.418.838.963 1.588a14.6 14.6 0 0 0 4.504-2.308c.37-3.911-.63-7.302-2.644-10.309m-9.13 8.234c-.878 0-1.599-.82-1.599-1.82 0-.998.705-1.82 1.6-1.82.894 0 1.614.82 1.599 1.82.001 1-.705 1.82-1.6 1.82m5.91 0c-.878 0-1.599-.82-1.599-1.82 0-.998.705-1.82 1.6-1.82.893 0 1.614.82 1.599 1.82 0 1-.706 1.82-1.6 1.82"/>
-  </symbol>
-  <symbol id="documentation-icon" viewBox="0 0 21 20">
-    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="m15.5 13.333 1.533 1.322c.645.555.967.833.967 1.178s-.322.623-.967 1.179L15.5 18.333m-3.333-5-1.534 1.322c-.644.555-.966.833-.966 1.178s.322.623.966 1.179l1.534 1.321"/>
-    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M17.167 10.836v-4.32c0-1.41 0-2.117-.224-2.68-.359-.906-1.118-1.621-2.08-1.96-.599-.21-1.349-.21-2.848-.21-2.623 0-3.935 0-4.983.369-1.684.591-3.013 1.842-3.641 3.428C3 6.449 3 7.684 3 10.154v2.122c0 2.558 0 3.838.706 4.726q.306.383.713.671c.76.536 1.79.64 3.581.66"/>
-    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M3 10a2.78 2.78 0 0 1 2.778-2.778c.555 0 1.209.097 1.748-.047.48-.129.854-.503.982-.982.145-.54.048-1.194.048-1.749a2.78 2.78 0 0 1 2.777-2.777"/>
-  </symbol>
-  <symbol id="github-icon" viewBox="0 0 19 19">
-    <path fill="#08060d" fill-rule="evenodd" d="M9.356 1.85C5.05 1.85 1.57 5.356 1.57 9.694a7.84 7.84 0 0 0 5.324 7.44c.387.079.528-.168.528-.376 0-.182-.013-.805-.013-1.454-2.165.467-2.616-.935-2.616-.935-.349-.91-.864-1.143-.864-1.143-.71-.48.051-.48.051-.48.787.051 1.2.805 1.2.805.695 1.194 1.817.857 2.268.649.064-.507.27-.857.49-1.052-1.728-.182-3.545-.857-3.545-3.87 0-.857.31-1.558.8-2.104-.078-.195-.349-1 .077-2.078 0 0 .657-.208 2.14.805a7.5 7.5 0 0 1 1.946-.26c.657 0 1.328.092 1.946.26 1.483-1.013 2.14-.805 2.14-.805.426 1.078.155 1.883.078 2.078.502.546.799 1.247.799 2.104 0 3.013-1.818 3.675-3.558 3.87.284.247.528.714.528 1.454 0 1.052-.012 1.896-.012 2.156 0 .208.142.455.528.377a7.84 7.84 0 0 0 5.324-7.441c.013-4.338-3.48-7.844-7.773-7.844" clip-rule="evenodd"/>
-  </symbol>
-  <symbol id="social-icon" viewBox="0 0 20 20">
-    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M12.5 6.667a4.167 4.167 0 1 0-8.334 0 4.167 4.167 0 0 0 8.334 0"/>
-    <path fill="none" stroke="#aa3bff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.35" d="M2.5 16.667a5.833 5.833 0 0 1 8.75-5.053m3.837.474.513 1.035c.07.144.257.282.414.309l.93.155c.596.1.736.536.307.965l-.723.73a.64.64 0 0 0-.152.531l.207.903c.164.715-.213.991-.84.618l-.872-.52a.63.63 0 0 0-.577 0l-.872.52c-.624.373-1.003.094-.84-.618l.207-.903a.64.64 0 0 0-.152-.532l-.723-.729c-.426-.43-.289-.864.306-.964l.93-.156a.64.64 0 0 0 .412-.31l.513-1.034c.28-.562.735-.562 1.012 0"/>
-  </symbol>
-  <symbol id="x-icon" viewBox="0 0 19 19">
-    <path fill="#08060d" fill-rule="evenodd" d="M1.893 1.98c.052.072 1.245 1.769 2.653 3.77l2.892 4.114c.183.261.333.48.333.486s-.068.089-.152.183l-.522.593-.765.867-3.597 4.087c-.375.426-.734.834-.798.905a1 1 0 0 0-.118.148c0 .01.236.017.664.017h.663l.729-.83c.4-.457.796-.906.879-.999a692 692 0 0 0 1.794-2.038c.034-.037.301-.34.594-.675l.551-.624.345-.392a7 7 0 0 1 .34-.374c.006 0 .93 1.306 2.052 2.903l2.084 2.965.045.063h2.275c1.87 0 2.273-.003 2.266-.021-.008-.02-1.098-1.572-3.894-5.547-2.013-2.862-2.28-3.246-2.273-3.266.008-.019.282-.332 2.085-2.38l2-2.274 1.567-1.782c.022-.028-.016-.03-.65-.03h-.674l-.3.342a871 871 0 0 1-1.782 2.025c-.067.075-.405.458-.75.852a100 100 0 0 1-.803.91c-.148.172-.299.344-.99 1.127-.304.343-.32.358-.345.327-.015-.019-.904-1.282-1.976-2.808L6.365 1.85H1.8zm1.782.91 8.078 11.294c.772 1.08 1.413 1.973 1.425 1.984.016.017.241.02 1.05.017l1.03-.004-2.694-3.766L7.796 5.75 5.722 2.852l-1.039-.004-1.039-.004z" clip-rule="evenodd"/>
-  </symbol>
-</svg>
-</file>
-
-<file path="src/assets/react.svg">
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" aria-hidden="true" role="img" class="iconify iconify--logos" width="35.93" height="32" preserveAspectRatio="xMidYMid meet" viewBox="0 0 256 228"><path fill="#00D8FF" d="M210.483 73.824a171.49 171.49 0 0 0-8.24-2.597c.465-1.9.893-3.777 1.273-5.621c6.238-30.281 2.16-54.676-11.769-62.708c-13.355-7.7-35.196.329-57.254 19.526a171.23 171.23 0 0 0-6.375 5.848a155.866 155.866 0 0 0-4.241-3.917C100.759 3.829 77.587-4.822 63.673 3.233C50.33 10.957 46.379 33.89 51.995 62.588a170.974 170.974 0 0 0 1.892 8.48c-3.28.932-6.445 1.924-9.474 2.98C17.309 83.498 0 98.307 0 113.668c0 15.865 18.582 31.778 46.812 41.427a145.52 145.52 0 0 0 6.921 2.165a167.467 167.467 0 0 0-2.01 9.138c-5.354 28.2-1.173 50.591 12.134 58.266c13.744 7.926 36.812-.22 59.273-19.855a145.567 145.567 0 0 0 5.342-4.923a168.064 168.064 0 0 0 6.92 6.314c21.758 18.722 43.246 26.282 56.54 18.586c13.731-7.949 18.194-32.003 12.4-61.268a145.016 145.016 0 0 0-1.535-6.842c1.62-.48 3.21-.974 4.76-1.488c29.348-9.723 48.443-25.443 48.443-41.52c0-15.417-17.868-30.326-45.517-39.844Zm-6.365 70.984c-1.4.463-2.836.91-4.3 1.345c-3.24-10.257-7.612-21.163-12.963-32.432c5.106-11 9.31-21.767 12.459-31.957c2.619.758 5.16 1.557 7.61 2.4c23.69 8.156 38.14 20.213 38.14 29.504c0 9.896-15.606 22.743-40.946 31.14Zm-10.514 20.834c2.562 12.94 2.927 24.64 1.23 33.787c-1.524 8.219-4.59 13.698-8.382 15.893c-8.067 4.67-25.32-1.4-43.927-17.412a156.726 156.726 0 0 1-6.437-5.87c7.214-7.889 14.423-17.06 21.459-27.246c12.376-1.098 24.068-2.894 34.671-5.345a134.17 134.17 0 0 1 1.386 6.193ZM87.276 214.515c-7.882 2.783-14.16 2.863-17.955.675c-8.075-4.657-11.432-22.636-6.853-46.752a156.923 156.923 0 0 1 1.869-8.499c10.486 2.32 22.093 3.988 34.498 4.994c7.084 9.967 14.501 19.128 21.976 27.15a134.668 134.668 0 0 1-4.877 4.492c-9.933 8.682-19.886 14.842-28.658 17.94ZM50.35 144.747c-12.483-4.267-22.792-9.812-29.858-15.863c-6.35-5.437-9.555-10.836-9.555-15.216c0-9.322 13.897-21.212 37.076-29.293c2.813-.98 5.757-1.905 8.812-2.773c3.204 10.42 7.406 21.315 12.477 32.332c-5.137 11.18-9.399 22.249-12.634 32.792a134.718 134.718 0 0 1-6.318-1.979Zm12.378-84.26c-4.811-24.587-1.616-43.134 6.425-47.789c8.564-4.958 27.502 2.111 47.463 19.835a144.318 144.318 0 0 1 3.841 3.545c-7.438 7.987-14.787 17.08-21.808 26.988c-12.04 1.116-23.565 2.908-34.161 5.309a160.342 160.342 0 0 1-1.76-7.887Zm110.427 27.268a347.8 347.8 0 0 0-7.785-12.803c8.168 1.033 15.994 2.404 23.343 4.08c-2.206 7.072-4.956 14.465-8.193 22.045a381.151 381.151 0 0 0-7.365-13.322Zm-45.032-43.861c5.044 5.465 10.096 11.566 15.065 18.186a322.04 322.04 0 0 0-30.257-.006c4.974-6.559 10.069-12.652 15.192-18.18ZM82.802 87.83a323.167 323.167 0 0 0-7.227 13.238c-3.184-7.553-5.909-14.98-8.134-22.152c7.304-1.634 15.093-2.97 23.209-3.984a321.524 321.524 0 0 0-7.848 12.897Zm8.081 65.352c-8.385-.936-16.291-2.203-23.593-3.793c2.26-7.3 5.045-14.885 8.298-22.6a321.187 321.187 0 0 0 7.257 13.246c2.594 4.48 5.28 8.868 8.038 13.147Zm37.542 31.03c-5.184-5.592-10.354-11.779-15.403-18.433c4.902.192 9.899.29 14.978.29c5.218 0 10.376-.117 15.453-.343c-4.985 6.774-10.018 12.97-15.028 18.486Zm52.198-57.817c3.422 7.8 6.306 15.345 8.596 22.52c-7.422 1.694-15.436 3.058-23.88 4.071a382.417 382.417 0 0 0 7.859-13.026a347.403 347.403 0 0 0 7.425-13.565Zm-16.898 8.101a358.557 358.557 0 0 1-12.281 19.815a329.4 329.4 0 0 1-23.444.823c-7.967 0-15.716-.248-23.178-.732a310.202 310.202 0 0 1-12.513-19.846h.001a307.41 307.41 0 0 1-10.923-20.627a310.278 310.278 0 0 1 10.89-20.637l-.001.001a307.318 307.318 0 0 1 12.413-19.761c7.613-.576 15.42-.876 23.31-.876H128c7.926 0 15.743.303 23.354.883a329.357 329.357 0 0 1 12.335 19.695a358.489 358.489 0 0 1 11.036 20.54a329.472 329.472 0 0 1-11 20.722Zm22.56-122.124c8.572 4.944 11.906 24.881 6.52 51.026c-.344 1.668-.73 3.367-1.15 5.09c-10.622-2.452-22.155-4.275-34.23-5.408c-7.034-10.017-14.323-19.124-21.64-27.008a160.789 160.789 0 0 1 5.888-5.4c18.9-16.447 36.564-22.941 44.612-18.3ZM128 90.808c12.625 0 22.86 10.235 22.86 22.86s-10.235 22.86-22.86 22.86s-22.86-10.235-22.86-22.86s10.235-22.86 22.86-22.86Z"></path></svg>
-</file>
-
-<file path="src/assets/vite.svg">
-<svg xmlns="http://www.w3.org/2000/svg" width="77" height="47" fill="none" aria-labelledby="vite-logo-title" viewBox="0 0 77 47"><title id="vite-logo-title">Vite</title><style>.parenthesis{fill:#000}@media (prefers-color-scheme:dark){.parenthesis{fill:#fff}}</style><path fill="#9135ff" d="M40.151 45.71c-.663.844-2.02.374-2.02-.699V34.708a2.26 2.26 0 0 0-2.262-2.262H24.493c-.92 0-1.457-1.04-.92-1.788l7.479-10.471c1.07-1.498 0-3.578-1.842-3.578H15.443c-.92 0-1.456-1.04-.92-1.788l9.696-13.576c.213-.297.556-.474.92-.474h28.894c.92 0 1.456 1.04.92 1.788l-7.48 10.472c-1.07 1.497 0 3.578 1.842 3.578h11.376c.944 0 1.474 1.087.89 1.83L40.153 45.712z"/><mask id="a" width="48" height="47" x="14" y="0" maskUnits="userSpaceOnUse" style="mask-type:alpha"><path fill="#000" d="M40.047 45.71c-.663.843-2.02.374-2.02-.699V34.708a2.26 2.26 0 0 0-2.262-2.262H24.389c-.92 0-1.457-1.04-.92-1.788l7.479-10.472c1.07-1.497 0-3.578-1.842-3.578H15.34c-.92 0-1.456-1.04-.92-1.788l9.696-13.575c.213-.297.556-.474.92-.474H53.93c.92 0 1.456 1.04.92 1.788L47.37 13.03c-1.07 1.498 0 3.578 1.842 3.578h11.376c.944 0 1.474 1.088.89 1.831L40.049 45.712z"/></mask><g mask="url(#a)"><g filter="url(#b)"><ellipse cx="5.508" cy="14.704" fill="#eee6ff" rx="5.508" ry="14.704" transform="rotate(269.814 20.96 11.29)scale(-1 1)"/></g><g filter="url(#c)"><ellipse cx="10.399" cy="29.851" fill="#eee6ff" rx="10.399" ry="29.851" transform="rotate(89.814 -16.902 -8.275)scale(1 -1)"/></g><g filter="url(#d)"><ellipse cx="5.508" cy="30.487" fill="#8900ff" rx="5.508" ry="30.487" transform="rotate(89.814 -19.197 -7.127)scale(1 -1)"/></g><g filter="url(#e)"><ellipse cx="5.508" cy="30.599" fill="#8900ff" rx="5.508" ry="30.599" transform="rotate(89.814 -25.928 4.177)scale(1 -1)"/></g><g filter="url(#f)"><ellipse cx="5.508" cy="30.599" fill="#8900ff" rx="5.508" ry="30.599" transform="rotate(89.814 -25.738 5.52)scale(1 -1)"/></g><g filter="url(#g)"><ellipse cx="14.072" cy="22.078" fill="#eee6ff" rx="14.072" ry="22.078" transform="rotate(93.35 31.245 55.578)scale(-1 1)"/></g><g filter="url(#h)"><ellipse cx="3.47" cy="21.501" fill="#8900ff" rx="3.47" ry="21.501" transform="rotate(89.009 35.419 55.202)scale(-1 1)"/></g><g filter="url(#i)"><ellipse cx="3.47" cy="21.501" fill="#8900ff" rx="3.47" ry="21.501" transform="rotate(89.009 35.419 55.202)scale(-1 1)"/></g><g filter="url(#j)"><ellipse cx="14.592" cy="9.743" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(39.51 14.592 9.743)"/></g><g filter="url(#k)"><ellipse cx="61.728" cy="-5.321" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 61.728 -5.32)"/></g><g filter="url(#l)"><ellipse cx="55.618" cy="7.104" fill="#00c2ff" rx="5.971" ry="9.665" transform="rotate(37.892 55.618 7.104)"/></g><g filter="url(#m)"><ellipse cx="12.326" cy="39.103" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 12.326 39.103)"/></g><g filter="url(#n)"><ellipse cx="12.326" cy="39.103" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 12.326 39.103)"/></g><g filter="url(#o)"><ellipse cx="49.857" cy="30.678" fill="#8900ff" rx="4.407" ry="29.108" transform="rotate(37.892 49.857 30.678)"/></g><g filter="url(#p)"><ellipse cx="52.623" cy="33.171" fill="#00c2ff" rx="5.971" ry="15.297" transform="rotate(37.892 52.623 33.17)"/></g></g><path d="M6.919 0c-9.198 13.166-9.252 33.575 0 46.789h6.215c-9.25-13.214-9.196-33.623 0-46.789zm62.424 0h-6.215c9.198 13.166 9.252 33.575 0 46.789h6.215c9.25-13.214 9.196-33.623 0-46.789" class="parenthesis"/><defs><filter id="b" width="60.045" height="41.654" x="-5.564" y="16.92" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="c" width="90.34" height="51.437" x="-40.407" y="-6.762" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="d" width="79.355" height="29.4" x="-35.435" y="2.801" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="e" width="79.579" height="29.4" x="-30.84" y="20.8" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="f" width="79.579" height="29.4" x="-29.307" y="21.949" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="g" width="74.749" height="58.852" x="29.961" y="-17.13" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="7.659"/></filter><filter id="h" width="61.377" height="25.362" x="37.754" y="3.055" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="i" width="61.377" height="25.362" x="37.754" y="3.055" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="j" width="56.045" height="63.649" x="-13.43" y="-22.082" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="k" width="54.814" height="64.646" x="34.321" y="-37.644" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="l" width="33.541" height="35.313" x="38.847" y="-10.552" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="m" width="54.814" height="64.646" x="-15.081" y="6.78" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="n" width="54.814" height="64.646" x="-15.081" y="6.78" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="o" width="54.814" height="64.646" x="22.45" y="-1.645" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter><filter id="p" width="39.409" height="43.623" x="32.919" y="11.36" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix"/><feBlend in="SourceGraphic" in2="BackgroundImageFix" result="shape"/><feGaussianBlur result="effect1_foregroundBlur_2002_17286" stdDeviation="4.596"/></filter></defs></svg>
-</file>
-
-<file path="src/i18n/veltorContent.js">
-export const JURISDICTIONS = [
-  { id: 'dach', lang: 'de', locale: 'de-AT', label: 'DE · DACH', shortName: 'DACH' },
-  { id: 'uk', lang: 'en', locale: 'en-GB', label: 'EN · UK', shortName: 'UK (England & Wales)' },
-  { id: 'ie', lang: 'en', locale: 'en-IE', label: 'EN · IE', shortName: 'Ireland' },
-];
-
-export const CONTENT = {
-  dach: {
-    metaTitle: 'VELTOR | High-speed web infrastructure & AI automation',
-    metaDescription:
-      'VELTOR liefert High-speed web infrastructure & AI automation für Betriebe mit hohem Kundenwert: Höchstgeschwindigkeit in Umsetzung, Lead-Reaktion und Automatisierung.',
-    header: {
-      skipToContent: 'Direkt zum Inhalt springen',
-      cta: 'Pipeline-Audit anfordern',
-      topAria: 'VELTOR — Nach oben scrollen',
-    },
-    hero: {
-      badge: 'VELTOR — High-speed web infrastructure & AI automation | Ladezeit < 1,5s | PageSpeed 95+',
-      h1Prefix: 'Kontrolliertes Tempo. Klare Richtung.',
-      h1Highlight: 'High-Speed Web-Infrastruktur & KI-Automatisierung',
-      h1Suffix: 'ohne ungenutzte Leads.',
-      subheadline:
-        'VELTOR steht für Höchstgeschwindigkeit in Umsetzung und Lead-Reaktion, gepaart mit zielgerichteter Automatisierung. Für Handwerksmeister, Fachärzte, Immobilienunternehmen und B2B-Berater, die wertvolle Anfragen sofort erfassen, vorqualifizieren und in Abschlüsse lenken.',
-      primaryCta: 'VELTOR System-Check buchen',
-      secondaryCta: 'Umsatz-Verlust kalkulieren',
-      metrics: [
-        { value: '< 1,5 Sek.', label: 'Garantierte Ladezeit', accent: 'text-white' },
-        { value: '3 Sek.', label: 'Lead-Reaktion & Routing', accent: 'text-emerald-400' },
-        { value: '0 %', label: 'Baukasten- & Plugin-Ballast', accent: 'text-white' },
-        { value: '100 %', label: 'DSGVO-Konformität', accent: 'text-blue-400' },
-      ],
-    },
-    niches: {
-      eyebrow: 'Fokussierte Marktsegmente',
-      heading: 'Wir bauen nicht für jeden. Wir bauen für Branchen mit hohem Kundenwert.',
-      lead: 'Wenn ein einziger Kunde bei Ihnen 3.000 € bis 30.000 € wert ist, können Sie es sich betriebswirtschaftlich nicht leisten, auch nur 10 % Ihrer Leads durch Reibung oder Verzögerung zu verlieren.',
-      painLabel: 'Das Problem heute:',
-      solutionLabel: 'Die VELTOR Lösung:',
-      items: [
-        {
-          title: 'Handwerk & Energetik',
-          subtitle: 'PV, Wärmepumpen, Dach- & Sanierungsbau',
-          ticket: 'Deals ab 10.000 € – 50.000 €+',
-          pain: 'Unqualifizierte Kleinreparatur-Anfragen verstopfen das Büro, während Interessenten für 25k€-Sanierungen nach 2 Tagen Wartezeit abspringen.',
-          solution: 'Gezielte Vorqualifizierung filtert Sanierungsvolumen, Budget und Eigentumsstatus vorab. Sofortiger Alert via SMS direkt an die Projektleitung.',
-        },
-        {
-          title: 'Privat- & Fachärzte',
-          subtitle: 'KFO, Plastische Chirurgie, Augenlaser & Implantate',
-          ticket: 'Behandlungen ab 3.000 € – 8.000 €',
-          pain: 'Empfangspersonal erstickt in Kassen-Telefonaten; Selbstzahler-Patienten finden keine adäquate digitale Buchung und springen ab.',
-          solution: 'Diskrete, digitale Indikations-Vorprüfung online. Bestätigte Termine automatisiert synchronisiert mit SMS-Vorab-Infomaterial.',
-        },
-        {
-          title: 'Immobilienwirtschaft',
-          subtitle: 'Bauträger, Makler & Projektentwickler',
-          ticket: 'Objektvolumen 5- bis 7-stellig',
-          pain: 'Exposé-Jäger binden wertvolle Vertriebskapazitäten. Echte Kapitalanleger und solvente Verkäufer werden nicht sofort priorisiert.',
-          solution: 'Automatisierte Bonitäts- und Absichtsqualifizierung. Sofortige Exposé-Freigabe und Lead-Eskalation per SMS an den Vertrieb.',
-        },
-        {
-          title: 'B2B & Industriezulieferer',
-          subtitle: 'Spezialberater, Agenturen & Lösungsanbieter',
-          ticket: 'Retainer / Projekte ab 5.000 € – 30.000 €+',
-          pain: 'Kontaktformulare landen in Sammelpostfächern. Entscheider warten 48 Stunden und haben bereits beim Wettbewerber angefragt.',
-          solution: 'Strukturierte Bedarfsabfrage mit sofortigem Routing in Ihren Kalender. Automatisierte Lead-Aufbereitung für die Geschäftsführung.',
-        },
-      ],
-    },
-    leak: {
-      eyebrow: 'Der monatliche Umsatz-Leak',
-      heading: 'Jeden Monat verliert Ihr Betrieb 1 bis 2 lukrative Aufträge an schnellere Mitbewerber.',
-      bodyBeforeStrong: 'Niemand ruft an und beschwert sich, dass Ihre Seite zu langsam lädt oder die Anfrage zu spät bearbeitet wurde.',
-      bodyStrong: 'Die Interessenten kaufen einfach stillschweigend woanders.',
-      fact1Title: 'Fakt 1: 5 Minuten entscheiden über den Deal',
-      fact1Body:
-        'Wer eine High-Ticket-Anfrage innerhalb von 5 Minuten vorqualifiziert kontaktiert, hat eine 21-mal höhere Abschlussquote als nach 30 Minuten. Bei Standard-Websites vergehen oft 4 bis 24 Stunden.',
-      fact2Title: 'Fakt 2: No-Shows & unqualifizierte Termine',
-      fact2Body:
-        'Ohne automatisierte Vorab-Nachrichten und SMS-Erinnerungen platzen im Schnitt 20 % bis 30 % aller gebuchten Termine. Das ist bares Geld, das jeden Monat verpufft.',
-      calcTitle: 'Rechnen Sie den Ausfall vor:',
-      calcBadge: 'Live-Kalkulation',
-      step1Label: '1. Ihre Branche wählen:',
-      step2Label: '2. Ihr Deckungsbeitrag / Auftragswert:',
-      sliderAria: 'Durchschnittlicher Auftragswert',
-      adjustHint: 'Regler anpassen',
-      step3Label: '3. Verpasste Anfragen / No-Shows im Monat:',
-      dealSingular: 'Auftrag',
-      dealPlural: 'Aufträge',
-      dealShortSingular: 'Deal',
-      dealShortPlural: 'Deals',
-      perMonthSuffix: '/ Mo.',
-      annualLossLabel: 'Ihr jährlicher Gewinnausfall:',
-      monthlyLossLabel: 'Jeden Monat:',
-      counterNote:
-        'Die VELTOR Gegenrechnung: Mit unserem 7.000 € Komplettsystem reicht es, im ganzen Jahr einen einzigen Auftrag zu retten, den Sie sonst verloren hätten. Danach arbeitet die Infrastruktur als direkter Ertragshebel für Ihren Betrieb.',
-      niches: [
-        { id: 'handwerk', label: 'Handwerk & Sanierung', defaultTicket: 12000, min: 4000, max: 40000, step: 1000, lostDealsMonth: 1 },
-        { id: 'arzt', label: 'Privatarzt / Selbstzahler', defaultTicket: 4000, min: 1500, max: 12000, step: 500, lostDealsMonth: 2 },
-        { id: 'immo', label: 'Immobilien & Bauträger', defaultTicket: 18000, min: 5000, max: 50000, step: 1000, lostDealsMonth: 1 },
-        { id: 'b2b', label: 'B2B & Dienstleister', defaultTicket: 7500, min: 2500, max: 30000, step: 500, lostDealsMonth: 1 },
-      ],
-    },
-    pillars: {
-      eyebrow: 'Die VELTOR Architektur',
-      heading: 'Drei Säulen aus Tempo, Richtung und Automatisierung.',
-      lead: 'High-speed web infrastructure & AI automation: Wir verbinden kompromisslose Ladezeiten mit automatisierter Vorqualifizierung und sofortiger Reaktion.',
-      items: [
-        {
-          step: '01',
-          name: 'Ultra-Fast Frontend',
-          tech: 'Next.js / React / Tailwind CSS',
-          benefit: 'Garantierte Ladezeit unter 1,5s. Keine Plugins. Kein Baukasten-Ballast.',
-          desc: 'Wir bauen schlanke, hochperformante Web-Infrastruktur mit präziser Nutzerführung. Ihre Seite lädt mobil in unter einer Sekunde – für maximale Conversion ohne Reibungsverluste.',
-        },
-        {
-          step: '02',
-          name: 'Direct-Response Funnels',
-          tech: 'Qualifizierungs-Architektur',
-          benefit: 'Zielgerichtete Vorqualifizierung statt passiver Kontaktformulare.',
-          desc: 'Interessenten durchlaufen einen strukturierten Qualifizierungsprozess. Bedarf, Budget und Zeitrahmen werden sauber erfasst, damit kein wertvoller Kundenkontakt ungenutzt bleibt.',
-        },
-        {
-          step: '03',
-          name: 'AI & Workflow Backend',
-          tech: 'Automatisierung & API-Routing',
-          benefit: 'Lead-Reaktion in Sekunden via E-Mail, SMS & CRM.',
-          desc: 'Sobald ein qualifizierter Lead eintrifft, wird er automatisch triagiert, aufbereitet und in Echtzeit an das zuständige Team oder die Geschäftsführung eskaliert.',
-        },
-      ],
-    },
-    pricing: {
-      eyebrow: 'Investition & ROI',
-      heading: 'Infrastruktur, die sich ab dem ersten Abschluss amortisiert.',
-      lead: 'Klare Festpreise für den einmaligen Aufbau Ihres Web- und Automatisierungssystems. Laufende Wartung bieten wir auf Wunsch in einem separaten Paket an.',
-      vatNote: 'einmalig zzgl. USt.',
-      tiers: [
-        {
-          badge: 'Einstieg',
-          name: 'VELTOR Core',
-          desc: 'Das schnelle Fundament für Betriebe, die maximale Geschwindigkeit und klare Positionierung suchen.',
-          price: '5.000 €',
-          cta: 'Core-Setup wählen',
-          value: 'VELTOR Core (5k)',
-          featured: false,
-          features: [
-            { ok: true, strong: false, text: 'High-Speed Brand Website (moderne Frontend-Architektur)' },
-            { ok: true, strong: false, text: 'Garantierte Ladezeit < 1,5s (PageSpeed 95+)' },
-            { ok: true, strong: false, text: '1x Direct-Response Landingpage' },
-            { ok: true, strong: false, text: 'Automatisierte Lead-Weiterleitung per E-Mail' },
-            { ok: false, strong: false, text: 'Keine KI-Lead-Qualifizierung' },
-            { ok: false, strong: false, text: 'Keine SMS-Eil-Alerts & No-Show-Sequenz' },
-          ],
-        },
-        {
-          badge: 'Komplettsystem',
-          pill: 'Bestseller & Empfehlung',
-          name: 'VELTOR Vector Engine',
-          desc: 'High-speed web infrastructure & AI automation für schnelle Lead-Reaktion und entlastete Abläufe.',
-          price: '7.000 €',
-          cta: 'Bestseller anfordern',
-          value: 'VELTOR Vector Engine (7k)',
-          featured: true,
-          roiBox:
-            'ROI-Hebel: Ein einziger geretteter Sanierungsauftrag, 2 Privatbehandlungen oder 1 B2B-Mandat amortisieren das System sofort.',
-          features: [
-            { ok: true, strong: true, text: 'Alles aus dem 5.000 € Core-Paket enthalten' },
-            { ok: true, strong: true, text: '3-Stufen Lead-Qualifier mit strukturierter Vorprüfung' },
-            { ok: true, strong: true, text: 'Automatisches Echtzeit-Routing: E-Mail-Dossier & Sofort-SMS' },
-            { ok: true, strong: true, text: 'Termin- & Follow-up-Automation: Weniger No-Shows' },
-            { ok: true, strong: true, text: 'KI-gestützte Lead-Triage für klare Priorisierung' },
-            { ok: true, strong: true, text: 'Übergabe- & Startbegleitung: Sauberer Livegang' },
-          ],
-        },
-        {
-          badge: 'Enterprise',
-          name: 'VELTOR Command',
-          desc: 'Für Mehrbetrieb-Strukturen, Standorte oder Praxen mit individuellen Schnittstellen und KI-Workflows.',
-          price: '10.000 €',
-          cta: 'Command prüfen',
-          value: 'VELTOR Command (10k)',
-          featured: false,
-          features: [
-            { ok: true, strong: true, text: 'Alles aus dem 7.000 € Hero-Paket enthalten' },
-            { ok: true, strong: false, text: 'Multi-Funnel: Hauptseite + 2 zielgruppenspezifische Landingpages' },
-            { ok: true, strong: false, text: 'Individuelle API- & CRM- / Praxis-Anbindung' },
-            { ok: true, strong: false, text: 'Erweiterte KI-Qualifizierung & Benachrichtigungskanäle' },
-            { ok: true, strong: false, text: 'Conversion- & Funnel-Feinabstimmung zum Launch' },
-          ],
-        },
-      ],
-    },
-    funnel: {
-      eyebrow: '3-Minuten Potenzial-Check',
-      heading: 'Lassen Sie uns Ihre VELTOR Infrastruktur berechnen.',
-      selectedPlanPrefix: 'Ausgewähltes Paket:',
-      changePlan: 'ändern',
-      step1Tab: '1. Branche',
-      step2Tab: '2. Deal-Größe',
-      step3Tab: '3. Kontakt',
-      step1Title: 'In welchem Bereich ist Ihr Betrieb tätig?',
-      industries: [
-        'Handwerk / Sanierung / Energetik',
-        'Privat- oder Facharzt / Chirurgie',
-        'Immobilien / Bauträger / Makler',
-        'B2B-Dienstleistung / Beratung / Industrie',
-      ],
-      step2Title: 'Wie hoch ist der durchschnittliche Deckungsbeitrag / Wert pro Neukunde?',
-      ticketSizes: ['Unter 3.000 €', '3.000 € – 8.000 €', '8.000 € – 25.000 €', 'Über 25.000 €'],
-      backBtn: 'Zurück',
-      toStep3Btn: 'Weiter zu Schritt 3',
-      step3Title: 'Wohin dürfen wir den Prüfbericht senden?',
-      nameLabel: 'Ihr vollständiger Name *',
-      namePlaceholder: 'z. B. Dr. Michael Weber',
-      companyLabel: 'Firma / Praxis *',
-      companyPlaceholder: 'Firma / Kanzlei / Praxis',
-      phoneLabel: 'Geschäftliche Telefonnummer (für SMS-Alert) *',
-      phonePlaceholder: '+43 660 0000000',
-      emailLabel: 'Geschäftliche E-Mail-Adresse *',
-      emailPlaceholder: 'name@unternehmen.at',
-      privacyConsent:
-        'Ich stimme zu, dass meine Daten von VELTOR zur Kontaktaufnahme und Bearbeitung meiner Anfrage gemäß der Datenschutzerklärung (Art. 6 Abs. 1 lit. b / lit. a DSGVO) verarbeitet werden. Diese Einwilligung kann ich jederzeit widerrufen.',
-      newsletterConsent:
-        'Optional (Double-Opt-in): Ich möchte gelegentliche Updates & Praxis-Impulse von VELTOR per E-Mail erhalten (jederzeit abbestellbar).',
-      privacyError: 'Bitte stimmen Sie den Datenschutzbestimmungen zu.',
-      networkError: 'Verbindungsfehler beim Absenden. Bitte prüfen Sie Ihre Verbindung oder kontaktieren Sie VELTOR direkt.',
-      submittingBtn: 'Übermittle Anfrage...',
-      submitBtn: 'Kostenfreie Analyse anfordern',
-      successTitle: 'Anfrage bei VELTOR eingegangen.',
-      successBody:
-        'Ihre Angaben wurden erfasst und an VELTOR übermittelt. Wir prüfen Ihr Setup und melden uns zeitnah per Telefon oder E-Mail bei Ihnen.',
-    },
-    cookie: {
-      ariaLabel: 'Cookie-Einstellungen (DACH)',
-      title: 'VELTOR Privatsphäre & Datensparsamkeit',
-      body: 'Wir laden nicht-essenzielle Analyse- oder Marketing-Skripte erst nach Ihrer ausdrücklichen Einwilligung (§ 25 TDDDG / § 165 Abs. 3 TKG 2021 / DSGVO). Technisch notwendige Funktionen für die Anfragesicherheit bleiben aktiv.',
-      rejectAll: 'Alle ablehnen',
-      acceptAll: 'Alle akzeptieren',
-    },
-    footer: {
-      brandDesc:
-        'High-speed web infrastructure & AI automation für Betriebe mit hohem Kundenwert im DACH-Raum.',
-      complianceBadge: 'DSGVO · TDDDG / TKG · WCAG 2.2 AA',
-      colTitle: 'Rechtliches (DACH)',
-      imprintLink: 'Impressum & Offenlegung',
-      privacyLink: 'Datenschutzerklärung',
-      accessibilityLink: 'Barrierefreiheit (WCAG 2.2 AA)',
-      revokeCookiesLink: 'Cookie-Einstellungen widerrufen',
-      locationTitle: 'Standort Wien',
-      addressLine1: 'VELTOR',
-      addressLine2: 'Neulerchenfelderstraße 68 Top 1',
-      addressLine3: '1160 Wien, Österreich',
-      copyright: 'VELTOR. Alle Rechte vorbehalten.',
-      tagline: 'High-speed web infrastructure & AI automation.',
-      closeAria: 'Schließen',
-      closeBtn: 'Schließen',
-      modals: {
-        impressum: {
-          title: 'Impressum & Anbieterkennzeichnung (DACH)',
-          blocks: [
-            {
-              heading: 'Anbieter & Betreiber (Österreich: § 5 ECG, § 14 UGB, § 63 GewO)',
-              text: 'VELTOR\nInhaber: Ante Katic\nNeulerchenfelderstraße 68 Top 1, 1160 Wien, Österreich\nKontakt: kontakt@veltor.at\nGewerbebehörde / Kammer: Magistratisches Bezirksamt des 16. Bezirkes · Wirtschaftskammer Wien (WKO, Fachgruppe UBIT)\nUSt-IdNr. (UID): In Beantragung / Kleinunternehmerregelung gem. § 6 Abs. 1 Z 27 UStG (sofern zutreffend)',
-            },
-            {
-              heading: 'Ergänzende Hinweise für DE (§ 5 DDG) & CH (Art. 3 Abs. 1 lit. s UWG)',
-              text: 'Für grenzüberschreitende Angebote in den DACH-Raum gelten im jeweiligen Sitzland zusätzlich die dortigen Pflichtangaben (z. B. vertretungsberechtigte Personen, Registergericht/-nummer oder UID CHE-xxx.xxx.xxx). Eine Offenlegung nach § 25 MedienG greift bei redaktionellen/periodischen Angeboten.',
-            },
-            {
-              heading: 'Preis- & Bewertungsangaben',
-              text: 'Angegebene Projektpreise richten sich an Unternehmer (B2B) und verstehen sich zzgl. gesetzlicher Umsatzsteuer. Bei Endkunden-Angeboten (B2C) werden Endpreise inkl. gesetzlicher MwSt. ausgewiesen. Veröffentlichte Bewertungen werden auf Echtheit geprüft; es werden keine manipulierten Aggregate-Ratings ausgespielt.',
-            },
-          ],
-        },
-        datenschutz: {
-          title: 'Datenschutzerklärung (DSGVO Art. 6, 7, 13, 17, 28 & CH-DSG)',
-          blocks: [
-            {
-              heading: '1. Verantwortlicher & Kontakt',
-              text: 'Verantwortlicher im Sinne der DSGVO: Ante Katic (VELTOR), Neulerchenfelderstraße 68 Top 1, 1160 Wien, Österreich · E-Mail: kontakt@veltor.at.',
-            },
-            {
-              heading: '2. Zwecke, Rechtsgrundlagen & Speicherdauer',
-              text: 'Wir verarbeiten Formulardaten (Name, Unternehmen, E-Mail, Telefonnummer, Branche, Projektangaben) zur Bearbeitung Ihrer Anfrage und Anbahnung/Erfüllung eines Vertrags (Art. 6 Abs. 1 lit. b DSGVO) sowie auf Basis Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, jederzeit widerruflich gem. Art. 7 Abs. 3 DSGVO). Anfragedaten werden nach Abschluss des Vorgangs bzw. Ablauf gesetzlicher Aufbewahrungspflichten gelöscht.',
-            },
-            {
-              heading: '3. Auftragsverarbeiter (Art. 28 DSGVO), Drittlandtransfers & EU AI Act',
-              text: 'Technische Dienstleister (Hosting, E-Mail-/SMS-Routing, Datenbank) handeln auf Grundlage von Auftragsverarbeitungsverträgen (AVV). Bei etwaigen Übermittlungen in Drittländer werden geeignete Garantien (z. B. EU-US Data Privacy Framework oder Standardvertragsklauseln / SCCs) eingesetzt. Soweit KI-gestützte Funktionen zur Lead-Triage eingesetzt werden, dienen diese unterstützend zur Strukturierung; es erfolgt keine vollautomatisierte Entscheidung mit rechtlicher Wirkung ohne menschliche Prüfung.',
-            },
-            {
-              heading: '4. Ihre Rechte (Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch, Datenübertragbarkeit)',
-              text: 'Sie haben jederzeit das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Datenübertragbarkeit (Art. 20) sowie Widerspruch (Art. 21 DSGVO) und das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde (in Österreich: Österreichische Datenschutzbehörde).',
-            },
-          ],
-        },
-        accessibility: {
-          title: 'Erklärung zur Barrierefreiheit (WCAG 2.2 Level AA / EN 301 549)',
-          blocks: [
-            {
-              heading: 'Konformitätsstatus',
-              text: 'Diese Website orientiert sich an WCAG 2.2 Level AA und EN 301 549 (u. a. semantische Struktur, Tastaturfokus, Kontraste >= 4,5:1, Dialog-Semantik und ESC-Steuerung).',
-            },
-            {
-              heading: 'Feedback & Kontakt',
-              text: 'Falls Ihnen Barrieren auffallen oder Sie Informationen in barrierefreier Form benötigen, wenden Sie sich bitte an kontakt@veltor.at.',
-            },
-          ],
-        },
-      },
-    },
-  },
-
-  uk: {
-    metaTitle: 'VELTOR | High-speed web infrastructure & AI automation',
-    metaDescription:
-      'VELTOR delivers high-speed web infrastructure & AI automation for high-ticket businesses across England & Wales and international markets.',
-    header: {
-      skipToContent: 'Skip to main content',
-      cta: 'Request Pipeline Audit',
-      topAria: 'VELTOR — Scroll to top',
-    },
-    hero: {
-      badge: 'VELTOR — High-speed web infrastructure & AI automation | Load Time < 1.5s | PageSpeed 95+',
-      h1Prefix: 'Controlled Velocity. Clear Direction.',
-      h1Highlight: 'High-Speed Web Infrastructure & AI Automation',
-      h1Suffix: 'with zero wasted leads.',
-      subheadline:
-        'VELTOR combines rapid execution and instant lead response with targeted automation. Built for skilled trades, private clinics, property firms, and B2B consultancies capturing high-value enquiries in seconds.',
-      primaryCta: 'Book VELTOR System Check',
-      secondaryCta: 'Calculate Revenue Leakage',
-      metrics: [
-        { value: '< 1.5 sec', label: 'Guaranteed Load Time', accent: 'text-white' },
-        { value: '3 sec', label: 'Lead Routing & Alert', accent: 'text-emerald-400' },
-        { value: '0 %', label: 'Bloated Page-Builder Code', accent: 'text-white' },
-        { value: '100 %', label: 'UK GDPR & PECR Ready', accent: 'text-blue-400' },
-      ],
-    },
-    niches: {
-      eyebrow: 'Focused Commercial Sectors',
-      heading: 'We do not build for everyone. We build for high-ticket operators.',
-      lead: 'When a single client or patient is worth £3,000 to £30,000+, losing even 10% of enquiries to slow response times or friction is an avoidable profit drain.',
-      painLabel: 'Today’s Bottleneck:',
-      solutionLabel: 'The VELTOR System:',
-      items: [
-        {
-          title: 'Trades & Energy Retrofit',
-          subtitle: 'Solar, Heat Pumps, Roofing & Refurbishment',
-          ticket: 'Projects £10,000 – £50,000+',
-          pain: 'Low-value repair requests clog the inbox while high-value retrofit buyers move on after waiting 24–48 hours for a quote.',
-          solution: 'Structured pre-qualification filters project scope, budget, and property status upfront, triggering an instant SMS/email alert to estimating or operations.',
-        },
-        {
-          title: 'Private & Specialist Clinics',
-          subtitle: 'Cosmetic, Dental, Laser & Elective Care',
-          ticket: 'Treatments £3,000 – £8,000+',
-          pain: 'Front-desk teams are tied up on routine calls while private self-pay patients drop off before booking a consultation.',
-          solution: 'Discreet online pre-screening paired with automated confirmation and reminder messaging to cut no-shows.',
-        },
-        {
-          title: 'Property & Development',
-          subtitle: 'Developers, Agents & Commercial Portfolios',
-          ticket: 'High-Value Transactions',
-          pain: 'Casual brochure hunters consume sales time while serious investors or sellers wait too long for a response.',
-          solution: 'Automated intent and qualification routing prioritises serious buyers and sellers immediately.',
-        },
-        {
-          title: 'B2B & Industrial Advisory',
-          subtitle: 'Consultancies, Agencies & Solution Providers',
-          ticket: 'Retainers / Projects £5,000 – £30,000+',
-          pain: 'Web enquiries sit in shared mailboxes while decision-makers contact faster competitors.',
-          solution: 'Guided discovery intake routes qualified prospects straight into your calendar with a structured lead brief.',
-        },
-      ],
-    },
-    leak: {
-      eyebrow: 'Monthly Revenue Leakage',
-      heading: 'Every month, slow follow-up hands high-value deals to faster competitors.',
-      bodyBeforeStrong: 'Prospects rarely complain that your site felt slow or your reply was late.',
-      bodyStrong: 'They simply buy from the first credible operator who responds.',
-      fact1Title: 'Fact 1: Speed to Lead Wins High-Ticket Deals',
-      fact1Body:
-        'Qualifying and responding to an enquiry within 5 minutes dramatically outperforms waiting 30 minutes or several hours.',
-      fact2Title: 'Fact 2: No-Shows & Unqualified Calls',
-      fact2Body:
-        'Without automated confirmations and timely reminders, 20% to 30% of booked calls or appointments can slip—costing real margin every month.',
-      calcTitle: 'Estimate Your Annual Leakage:',
-      calcBadge: 'Live Model',
-      step1Label: '1. Select your sector:',
-      step2Label: '2. Average gross profit / deal value:',
-      sliderAria: 'Average deal value',
-      adjustHint: 'Adjust slider',
-      step3Label: '3. Missed high-value enquiries / no-shows per month:',
-      dealSingular: 'deal',
-      dealPlural: 'deals',
-      dealShortSingular: 'deal',
-      dealShortPlural: 'deals',
-      perMonthSuffix: '/ mo.',
-      annualLossLabel: 'Estimated annual margin lost:',
-      monthlyLossLabel: 'Per month:',
-      counterNote:
-        'The VELTOR Maths: With our £7,000 / €7,000 core system, recovering even one missed high-value client across the year covers the build—turning subsequent wins into net upside.',
-      niches: [
-        { id: 'handwerk', label: 'Trades & Retrofit', defaultTicket: 12000, min: 4000, max: 40000, step: 1000, lostDealsMonth: 1 },
-        { id: 'arzt', label: 'Private Clinic / Self-Pay', defaultTicket: 4000, min: 1500, max: 12000, step: 500, lostDealsMonth: 2 },
-        { id: 'immo', label: 'Property & Development', defaultTicket: 18000, min: 5000, max: 50000, step: 1000, lostDealsMonth: 1 },
-        { id: 'b2b', label: 'B2B & Advisory', defaultTicket: 7500, min: 2500, max: 30000, step: 500, lostDealsMonth: 1 },
-      ],
-    },
-    pillars: {
-      eyebrow: 'The VELTOR Architecture',
-      heading: 'Three pillars built around speed, direction, and automation.',
-      lead: 'High-speed web infrastructure & AI automation: sub-second frontend performance paired with structured qualification and rapid routing.',
-      items: [
-        {
-          step: '01',
-          name: 'Ultra-Fast Frontend',
-          tech: 'Next.js / React / Tailwind CSS',
-          benefit: 'Sub-1.5s target load time. Zero plugin bloat.',
-          desc: 'Lean, engineered web architecture built for fast mobile rendering, clear positioning, and high conversion efficiency.',
-        },
-        {
-          step: '02',
-          name: 'Direct-Response Funnels',
-          tech: 'Qualification Architecture',
-          benefit: 'Structured pre-qualification instead of passive contact forms.',
-          desc: 'Prospects answer focused qualification steps covering scope, budget, and timing so high-intent leads are prioritised cleanly.',
-        },
-        {
-          step: '03',
-          name: 'AI & Workflow Backend',
-          tech: 'Automation & API Routing',
-          benefit: 'Rapid lead dispatch via email, SMS & CRM.',
-          desc: 'Qualified enquiries are organised and routed in seconds to the right team member or leadership contact.',
-        },
-      ],
-    },
-    pricing: {
-      eyebrow: 'Investment & ROI',
-      heading: 'Infrastructure engineered to pay back from your first closed deal.',
-      lead: 'Transparent fixed-fee build packages. Ongoing maintenance and support are offered separately under dedicated terms if required.',
-      vatNote: 'one-off build (excl. applicable tax)',
-      tiers: [
-        {
-          badge: 'Foundation',
-          name: 'VELTOR Core',
-          desc: 'Fast web infrastructure and direct lead capture for businesses establishing speed and authority.',
-          price: '£5,000',
-          cta: 'Select Core Setup',
-          value: 'VELTOR Core (£5k)',
-          featured: false,
-          features: [
-            { ok: true, strong: false, text: 'High-speed brand website (modern frontend stack)' },
-            { ok: true, strong: false, text: 'Target load time < 1.5s (PageSpeed 95+)' },
-            { ok: true, strong: false, text: '1x direct-response landing page' },
-            { ok: true, strong: false, text: 'Automated email lead routing' },
-            { ok: false, strong: false, text: 'No AI lead qualification workflow' },
-            { ok: false, strong: false, text: 'No instant SMS alerts or reminder sequence' },
-          ],
-        },
-        {
-          badge: 'Complete System',
-          pill: 'Most Popular',
-          name: 'VELTOR Vector Engine',
-          desc: 'High-speed web infrastructure & AI automation for rapid lead response and streamlined intake.',
-          price: '£7,000',
-          cta: 'Request Vector Engine',
-          value: 'VELTOR Vector Engine (£7k)',
-          featured: true,
-          roiBox:
-            'ROI Lever: Recovering just one high-value project, two private treatments, or one B2B mandate can cover the build.',
-          features: [
-            { ok: true, strong: true, text: 'Everything in the £5,000 Core build' },
-            { ok: true, strong: true, text: '3-step lead qualifier with structured pre-screening' },
-            { ok: true, strong: true, text: 'Real-time routing: structured email brief & instant SMS' },
-            { ok: true, strong: true, text: 'Booking confirmation & reminder automation' },
-            { ok: true, strong: true, text: 'AI-assisted lead triage for clearer prioritisation' },
-            { ok: true, strong: true, text: 'Handover & launch calibration' },
-          ],
-        },
-        {
-          badge: 'Enterprise',
-          name: 'VELTOR Command',
-          desc: 'For multi-site operators, clinics, or B2B organisations needing custom integrations and tailored workflows.',
-          price: '£10,000',
-          cta: 'Evaluate Command',
-          value: 'VELTOR Command (£10k)',
-          featured: false,
-          features: [
-            { ok: true, strong: true, text: 'Everything in the £7,000 Vector Engine build' },
-            { ok: true, strong: false, text: 'Multi-funnel: main site + 2 targeted landing pages' },
-            { ok: true, strong: false, text: 'Custom CRM, booking, or API integrations' },
-            { ok: true, strong: false, text: 'Expanded AI triage & notification routing' },
-            { ok: true, strong: false, text: 'Post-launch funnel tuning' },
-          ],
-        },
-      ],
-    },
-    funnel: {
-      eyebrow: '3-Minute Readiness Check',
-      heading: 'Map your VELTOR web & automation setup.',
-      selectedPlanPrefix: 'Selected tier:',
-      changePlan: 'change',
-      step1Tab: '1. Sector',
-      step2Tab: '2. Deal Size',
-      step3Tab: '3. Contact',
-      step1Title: 'Which sector best describes your organisation?',
-      industries: [
-        'Trades / Retrofit / Energy',
-        'Private Clinic / Specialist / Surgery',
-        'Property / Development / Agency',
-        'B2B Services / Consultancy / Industry',
-      ],
-      step2Title: 'What is your typical gross profit or value per new client?',
-      ticketSizes: ['Under £3,000', '£3,000 – £8,000', '£8,000 – £25,000', 'Over £25,000'],
-      backBtn: 'Back',
-      toStep3Btn: 'Continue to Step 3',
-      step3Title: 'Where should we send your system review?',
-      nameLabel: 'Your full name *',
-      namePlaceholder: 'e.g. James Patel',
-      companyLabel: 'Company / Clinic *',
-      companyPlaceholder: 'Company or practice name',
-      phoneLabel: 'Business phone (for urgent lead alerts) *',
-      phonePlaceholder: '+44 20 7946 0123',
-      emailLabel: 'Work email address *',
-      emailPlaceholder: 'name@company.co.uk',
-      privacyConsent:
-        'I agree that VELTOR may process my submitted details in accordance with the Privacy Notice (UK GDPR) to respond to my enquiry. You may withdraw consent at any time.',
-      newsletterConsent:
-        'Optional: Send me occasional practical notes and updates from VELTOR (unsubscribe anytime).',
-      privacyError: 'Please confirm that you accept the privacy notice.',
-      networkError: 'Network error while submitting. Please check your connection or contact VELTOR directly.',
-      submittingBtn: 'Submitting enquiry...',
-      submitBtn: 'Request Free System Review',
-      successTitle: 'Enquiry received by VELTOR.',
-      successBody:
-        'Your details have been routed to VELTOR. We will review your setup and follow up by phone or email shortly.',
-    },
-    cookie: {
-      ariaLabel: 'Cookie preferences (UK · PECR & UK GDPR)',
-      title: 'VELTOR Cookies & Privacy (UK)',
-      body: 'Under PECR and UK GDPR, we do not load non-essential analytics or marketing scripts without your prior consent. Essential technical mechanisms required for form security remain active.',
-      rejectAll: 'Reject All',
-      acceptAll: 'Accept All',
-    },
-    footer: {
-      brandDesc:
-        'High-speed web infrastructure & AI automation for high-value businesses in England & Wales and international markets.',
-      complianceBadge: 'UK GDPR · PECR · WCAG 2.2 AA',
-      colTitle: 'Legal Notice (UK)',
-      imprintLink: 'Legal Notice & Company Info',
-      privacyLink: 'Privacy & Cookies Policy',
-      accessibilityLink: 'Accessibility Statement (WCAG 2.2 AA)',
-      revokeCookiesLink: 'Manage / Withdraw Cookie Consent',
-      locationTitle: 'Operations & Contact',
-      addressLine1: 'VELTOR (Cross-border operations from Vienna)',
-      addressLine2: 'Neulerchenfelderstraße 68 Top 1',
-      addressLine3: '1160 Vienna, Austria · contact@veltor.at',
-      copyright: 'VELTOR. All rights reserved.',
-      tagline: 'High-speed web infrastructure & AI automation.',
-      closeAria: 'Close',
-      closeBtn: 'Close',
-      modals: {
-        impressum: {
-          title: 'Legal Notice & Company Information (United Kingdom — England & Wales)',
-          blocks: [
-            {
-              heading: 'Operator & Cross-Border Provision',
-              text: 'VELTOR (operated by Ante Katic, Neulerchenfelderstraße 68 Top 1, 1160 Vienna, Austria; contact: contact@veltor.at) provides digital infrastructure and automation services to clients in England & Wales.',
-            },
-            {
-              heading: 'Companies Act 2006 & Contract Terms',
-              text: 'Where services are delivered via a UK-registered entity, registered company name, Companies House number, and registered office address are specified in the order schedule. B2B engagements are governed by the agreed contract terms and governing law/jurisdiction clause; consumer rights under the Consumer Rights Act 2015 and Consumer Contracts Regulations apply where applicable to consumers.',
-            },
-          ],
-        },
-        datenschutz: {
-          title: 'Privacy & Cookies Notice (UK GDPR, Data Protection Act 2018 & PECR)',
-          blocks: [
-            {
-              heading: '1. Controller & ICO',
-              text: 'Personal data submitted through this website is handled in accordance with the UK GDPR and the Data Protection Act 2018. If you have unresolved concerns regarding personal data, you have the right to complain to the Information Commissioner’s Office (ICO).',
-            },
-            {
-              heading: '2. Cookies & Marketing (PECR)',
-              text: 'Non-essential cookies or analytics scripts require prior opt-in consent under PECR (Regulation 6). Marketing emails are sent only with prior consent (or where permitted under soft opt-in rules for existing customers with clear opt-out).',
-            },
-            {
-              heading: '3. Data Rights & AI Transparency',
-              text: 'You have rights of access, rectification, erasure, restriction, objection, and data portability under UK GDPR. Any AI-assisted lead triage supports workflow organisation without replacing human decision-making.',
-            },
-          ],
-        },
-        accessibility: {
-          title: 'Accessibility Statement (WCAG 2.2 Level AA / EN 301 549)',
-          blocks: [
-            {
-              heading: 'Conformance Target',
-              text: 'This site is designed toward WCAG 2.2 Level AA and EN 301 549, including keyboard focus visibility, contrast ratios of at least 4.5:1, semantic landmarks, and accessible modal controls.',
-            },
-            {
-              heading: 'Contact for Adjustments',
-              text: 'To report an accessibility issue or request information in an alternative format, contact contact@veltor.at.',
-            },
-          ],
-        },
-      },
-    },
-  },
-
-  ie: {
-    metaTitle: 'VELTOR | High-speed web infrastructure & AI automation',
-    metaDescription:
-      'VELTOR delivers high-speed web infrastructure & AI automation for high-value businesses in Ireland and international markets.',
-    header: {
-      skipToContent: 'Skip to main content',
-      cta: 'Request Pipeline Audit',
-      topAria: 'VELTOR — Scroll to top',
-    },
-    hero: {
-      badge: 'VELTOR — High-speed web infrastructure & AI automation | Load Time < 1.5s | PageSpeed 95+',
-      h1Prefix: 'Controlled Velocity. Clear Direction.',
-      h1Highlight: 'High-Speed Web Infrastructure & AI Automation',
-      h1Suffix: 'with zero wasted leads.',
-      subheadline:
-        'VELTOR delivers rapid execution and instant lead response paired with targeted automation. Built for trades, clinics, property operators, and B2B consultancies turning high-intent enquiries into revenue.',
-      primaryCta: 'Book VELTOR System Check',
-      secondaryCta: 'Calculate Revenue Leakage',
-      metrics: [
-        { value: '< 1.5 sec', label: 'Guaranteed Load Time', accent: 'text-white' },
-        { value: '3 sec', label: 'Lead Routing & Alert', accent: 'text-emerald-400' },
-        { value: '0 %', label: 'Bloated Page-Builder Code', accent: 'text-white' },
-        { value: '100 %', label: 'EU GDPR & ePrivacy Ready', accent: 'text-blue-400' },
-      ],
-    },
-    niches: {
-      eyebrow: 'Focused Commercial Sectors',
-      heading: 'We do not build for everyone. We build for high-ticket operators.',
-      lead: 'When a single customer or patient is worth €3,000 to €30,000+, losing even 10% of enquiries to slow follow-up or friction directly erodes margin.',
-      painLabel: 'Today’s Bottleneck:',
-      solutionLabel: 'The VELTOR System:',
-      items: [
-        {
-          title: 'Trades & Energy Retrofit',
-          subtitle: 'Solar, Heat Pumps, Roofing & Refurbishment',
-          ticket: 'Projects €10,000 – €50,000+',
-          pain: 'Minor repair enquiries crowd out high-value retrofit leads that go cold after waiting 24–48 hours for a callback.',
-          solution: 'Targeted pre-qualification captures project scope, budget, and property readiness upfront with instant SMS/email routing.',
-        },
-        {
-          title: 'Private & Specialist Clinics',
-          subtitle: 'Cosmetic, Dental, Laser & Specialist Care',
-          ticket: 'Treatments €3,000 – €8,000+',
-          pain: 'Reception teams handle high call volumes while private self-pay patients leave without booking.',
-          solution: 'Structured online pre-screening paired with automated confirmations and reminders to reduce no-shows.',
-        },
-        {
-          title: 'Property & Development',
-          subtitle: 'Developers, Agents & Commercial Portfolios',
-          ticket: 'High-Value Transactions',
-          pain: 'Low-intent brochure requests absorb sales hours while qualified buyers and sellers wait too long.',
-          solution: 'Automated qualification filters intent upfront and escalates priority leads immediately.',
-        },
-        {
-          title: 'B2B & Industrial Advisory',
-          subtitle: 'Consultancies, Agencies & Solution Providers',
-          ticket: 'Retainers / Projects €5,000 – €30,000+',
-          pain: 'Inbound leads sit in shared inboxes while decision-makers move on to faster providers.',
-          solution: 'Guided qualification routes high-fit leads directly to your calendar with structured context.',
-        },
-      ],
-    },
-    leak: {
-      eyebrow: 'Monthly Revenue Leakage',
-      heading: 'Every month, slow follow-up hands high-value deals to faster competitors.',
-      bodyBeforeStrong: 'Prospects rarely complain that your site was slow or your response was delayed.',
-      bodyStrong: 'They simply buy from the first credible provider that responds.',
-      fact1Title: 'Fact 1: Speed to Lead Wins High-Ticket Deals',
-      fact1Body:
-        'Qualifying and responding to an enquiry within 5 minutes is far more effective than waiting 30 minutes or several hours.',
-      fact2Title: 'Fact 2: No-Shows & Unqualified Calls',
-      fact2Body:
-        'Without automated confirmations and timely reminders, 20% to 30% of booked appointments or calls can slip—costing real revenue every month.',
-      calcTitle: 'Estimate Your Annual Leakage:',
-      calcBadge: 'Live Model',
-      step1Label: '1. Select your sector:',
-      step2Label: '2. Average gross profit / deal value:',
-      sliderAria: 'Average deal value',
-      adjustHint: 'Adjust slider',
-      step3Label: '3. Missed high-value enquiries / no-shows per month:',
-      dealSingular: 'deal',
-      dealPlural: 'deals',
-      dealShortSingular: 'deal',
-      dealShortPlural: 'deals',
-      perMonthSuffix: '/ mo.',
-      annualLossLabel: 'Estimated annual margin lost:',
-      monthlyLossLabel: 'Per month:',
-      counterNote:
-        'The VELTOR Maths: With our €7,000 core system, recovering just one missed high-value client across the year covers the build—turning subsequent wins into net upside.',
-      niches: [
-        { id: 'handwerk', label: 'Trades & Retrofit', defaultTicket: 12000, min: 4000, max: 40000, step: 1000, lostDealsMonth: 1 },
-        { id: 'arzt', label: 'Private Clinic / Self-Pay', defaultTicket: 4000, min: 1500, max: 12000, step: 500, lostDealsMonth: 2 },
-        { id: 'immo', label: 'Property & Development', defaultTicket: 18000, min: 5000, max: 50000, step: 1000, lostDealsMonth: 1 },
-        { id: 'b2b', label: 'B2B & Advisory', defaultTicket: 7500, min: 2500, max: 30000, step: 500, lostDealsMonth: 1 },
-      ],
-    },
-    pillars: {
-      eyebrow: 'The VELTOR Architecture',
-      heading: 'Three pillars built around speed, direction, and automation.',
-      lead: 'High-speed web infrastructure & AI automation: sub-second frontend delivery paired with structured qualification and rapid routing.',
-      items: [
-        {
-          step: '01',
-          name: 'Ultra-Fast Frontend',
-          tech: 'Next.js / React / Tailwind CSS',
-          benefit: 'Target load time under 1.5s. Zero plugin bloat.',
-          desc: 'Lean, engineered frontend architecture designed for rapid mobile loading, clear authority, and smooth conversion.',
-        },
-        {
-          step: '02',
-          name: 'Direct-Response Funnels',
-          tech: 'Qualification Architecture',
-          benefit: 'Structured pre-qualification instead of passive contact forms.',
-          desc: 'Prospects complete focused qualification steps covering scope, budget, and timing so high-value enquiries are prioritised.',
-        },
-        {
-          step: '03',
-          name: 'AI & Workflow Backend',
-          tech: 'Automation & API Routing',
-          benefit: 'Rapid lead dispatch via email, SMS & CRM.',
-          desc: 'Qualified leads are structured and routed in seconds to the right team member or decision-maker.',
-        },
-      ],
-    },
-    pricing: {
-      eyebrow: 'Investment & ROI',
-      heading: 'Infrastructure engineered to pay back from your first closed deal.',
-      lead: 'Transparent fixed-fee build packages. Ongoing maintenance is offered separately under dedicated terms if needed.',
-      vatNote: 'one-off build (excl. applicable VAT)',
-      tiers: [
-        {
-          badge: 'Foundation',
-          name: 'VELTOR Core',
-          desc: 'Fast web infrastructure and direct lead capture for businesses establishing speed and authority.',
-          price: '€5,000',
-          cta: 'Select Core Setup',
-          value: 'VELTOR Core (€5k)',
-          featured: false,
-          features: [
-            { ok: true, strong: false, text: 'High-speed brand website (modern frontend stack)' },
-            { ok: true, strong: false, text: 'Target load time < 1.5s (PageSpeed 95+)' },
-            { ok: true, strong: false, text: '1x direct-response landing page' },
-            { ok: true, strong: false, text: 'Automated email lead routing' },
-            { ok: false, strong: false, text: 'No AI lead qualification workflow' },
-            { ok: false, strong: false, text: 'No instant SMS alerts or reminder sequence' },
-          ],
-        },
-        {
-          badge: 'Complete System',
-          pill: 'Most Popular',
-          name: 'VELTOR Vector Engine',
-          desc: 'High-speed web infrastructure & AI automation for rapid lead response and streamlined intake.',
-          price: '€7,000',
-          cta: 'Request Vector Engine',
-          value: 'VELTOR Vector Engine (€7k)',
-          featured: true,
-          roiBox:
-            'ROI Lever: Recovering just one high-value project, two private treatments, or one B2B deal can cover the build.',
-          features: [
-            { ok: true, strong: true, text: 'Everything in the €5,000 Core build' },
-            { ok: true, strong: true, text: '3-step lead qualifier with structured pre-screening' },
-            { ok: true, strong: true, text: 'Real-time routing: structured email brief & instant SMS' },
-            { ok: true, strong: true, text: 'Booking confirmation & reminder automation' },
-            { ok: true, strong: true, text: 'AI-assisted lead triage for clearer prioritisation' },
-            { ok: true, strong: true, text: 'Handover & launch calibration' },
-          ],
-        },
-        {
-          badge: 'Enterprise',
-          name: 'VELTOR Command',
-          desc: 'For multi-site operators, clinics, or B2B organisations needing custom integrations and tailored workflows.',
-          price: '€10,000',
-          cta: 'Evaluate Command',
-          value: 'VELTOR Command (€10k)',
-          featured: false,
-          features: [
-            { ok: true, strong: true, text: 'Everything in the €7,000 Vector Engine build' },
-            { ok: true, strong: false, text: 'Multi-funnel: main site + 2 targeted landing pages' },
-            { ok: true, strong: false, text: 'Custom CRM, booking, or API integrations' },
-            { ok: true, strong: false, text: 'Expanded AI triage & notification routing' },
-            { ok: true, strong: false, text: 'Post-launch funnel tuning' },
-          ],
-        },
-      ],
-    },
-    funnel: {
-      eyebrow: '3-Minute Readiness Check',
-      heading: 'Map your VELTOR web & automation setup.',
-      selectedPlanPrefix: 'Selected tier:',
-      changePlan: 'change',
-      step1Tab: '1. Sector',
-      step2Tab: '2. Deal Size',
-      step3Tab: '3. Contact',
-      step1Title: 'Which sector best describes your organisation?',
-      industries: [
-        'Trades / Retrofit / Energy',
-        'Private Clinic / Specialist / Surgery',
-        'Property / Development / Agency',
-        'B2B Services / Consultancy / Industry',
-      ],
-      step2Title: 'What is your typical gross profit or value per new client?',
-      ticketSizes: ['Under €3,000', '€3,000 – €8,000', '€8,000 – €25,000', 'Over €25,000'],
-      backBtn: 'Back',
-      toStep3Btn: 'Continue to Step 3',
-      step3Title: 'Where should we send your system review?',
-      nameLabel: 'Your full name *',
-      namePlaceholder: 'e.g. Aoife Byrne',
-      companyLabel: 'Company / Clinic *',
-      companyPlaceholder: 'Company or practice name',
-      phoneLabel: 'Business phone (for urgent lead alerts) *',
-      phonePlaceholder: '+353 1 555 0199',
-      emailLabel: 'Work email address *',
-      emailPlaceholder: 'name@company.ie',
-      privacyConsent:
-        'I agree that VELTOR may process my submitted details in accordance with the Privacy Notice (EU GDPR & Irish Data Protection Act 2018) to handle my enquiry. Consent may be withdrawn at any time.',
-      newsletterConsent:
-        'Optional: Send me occasional practical notes and updates from VELTOR (unsubscribe anytime).',
-      privacyError: 'Please confirm that you accept the privacy notice.',
-      networkError: 'Network error while submitting. Please check your connection or contact VELTOR directly.',
-      submittingBtn: 'Submitting enquiry...',
-      submitBtn: 'Request Free System Review',
-      successTitle: 'Enquiry received by VELTOR.',
-      successBody:
-        'Your details have been routed to VELTOR. We will review your setup and follow up by phone or email shortly.',
-    },
-    cookie: {
-      ariaLabel: 'Cookie preferences (Ireland · S.I. No. 336/2011 & EU GDPR)',
-      title: 'VELTOR Cookies & Privacy (Ireland)',
-      body: 'Under the Irish ePrivacy Regulations (S.I. No. 336 of 2011) and EU GDPR, non-essential analytics or marketing scripts are only loaded after your prior opt-in consent. Strictly necessary technical functions remain active.',
-      rejectAll: 'Reject All',
-      acceptAll: 'Accept All',
-    },
-    footer: {
-      brandDesc:
-        'High-speed web infrastructure & AI automation for high-value businesses in Ireland and international markets.',
-      complianceBadge: 'EU GDPR · S.I. 336/2011 · WCAG 2.2 AA',
-      colTitle: 'Legal Notice (Ireland)',
-      imprintLink: 'Legal Notice & Company Info',
-      privacyLink: 'Privacy & Cookies Policy',
-      accessibilityLink: 'Accessibility Statement (WCAG 2.2 AA)',
-      revokeCookiesLink: 'Manage / Withdraw Cookie Consent',
-      locationTitle: 'Operations & Contact',
-      addressLine1: 'VELTOR (Cross-border operations from Vienna)',
-      addressLine2: 'Neulerchenfelderstraße 68 Top 1',
-      addressLine3: '1160 Vienna, Austria · contact@veltor.at',
-      copyright: 'VELTOR. All rights reserved.',
-      tagline: 'High-speed web infrastructure & AI automation.',
-      closeAria: 'Close',
-      closeBtn: 'Close',
-      modals: {
-        impressum: {
-          title: 'Legal Notice & Company Information (Ireland — Companies Act 2014 & E-Commerce Regs 2003)',
-          blocks: [
-            {
-              heading: 'Operator & Cross-Border Provision',
-              text: 'VELTOR (operated by Ante Katic, Neulerchenfelderstraße 68 Top 1, 1160 Vienna, Austria; contact: contact@veltor.at) provides web infrastructure and automation services across Ireland and international markets.',
-            },
-            {
-              heading: 'Irish Corporate, VAT & Consumer / Commercial Terms',
-              text: 'Where an Irish-registered entity or Irish VAT registration applies to a specific engagement, its registered company name, CRO number, registered office address, and VAT number are stated in the contract schedule. Consumer engagements are subject to the Consumer Rights Act 2022 and applicable EU/Irish distance/off-premises rules where relevant; B2B engagements follow agreed commercial terms.',
-            },
-          ],
-        },
-        datenschutz: {
-          title: 'Privacy & Cookies Notice (EU GDPR, Irish Data Protection Act 2018 & S.I. No. 336/2011)',
-          blocks: [
-            {
-              heading: '1. Data Controller & Data Protection Commission (DPC)',
-              text: 'Personal data submitted via this site is processed under the EU General Data Protection Regulation (EU GDPR) and the Irish Data Protection Act 2018. You have the right to lodge a complaint with the Data Protection Commission (DPC) in Ireland.',
-            },
-            {
-              heading: '2. Cookies & Electronic Marketing (S.I. No. 336 of 2011)',
-              text: 'Prior opt-in consent is obtained before setting non-essential cookies or analytics scripts under the European Communities (Electronic Communications Networks and Services) (Privacy and Electronic Communications) Regulations 2011 (S.I. No. 336 of 2011). Direct marketing requires prior consent or an applicable existing-customer soft opt-in with immediate opt-out.',
-            },
-            {
-              heading: '3. Data Subject Rights & AI Transparency',
-              text: 'You have rights of access, rectification, erasure, restriction, data portability, and objection under EU GDPR. Any AI-assisted lead triage supports workflow organisation without replacing human oversight.',
-            },
-          ],
-        },
-        accessibility: {
-          title: 'Accessibility Statement (WCAG 2.2 Level AA / EN 301 549 / S.I. No. 636/2023)',
-          blocks: [
-            {
-              heading: 'Conformance Target',
-              text: 'This website aligns with WCAG 2.2 Level AA and EN 301 549 requirements, including keyboard focus visibility, >= 4.5:1 contrast, semantic landmarks, and accessible modal dialogs.',
-            },
-            {
-              heading: 'Feedback & Assistance',
-              text: 'If you experience any accessibility barrier or need information in another format, please contact contact@veltor.at.',
-            },
-          ],
-        },
-      },
-    },
-  },
-};
-</file>
 
 <file path="src/App.css">
 .counter {
@@ -1308,6 +357,43 @@ If you are developing a production application, we recommend using TypeScript wi
     }
   ]
 }
+</file>
+
+<file path="public/favicon.svg">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <defs>
+    <linearGradient id="emerald-top" x1="212" y1="210" x2="351" y2="142" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B88A" />
+      <stop offset="100%" stop-color="#04AD82" />
+    </linearGradient>
+    <linearGradient id="emerald-right" x1="304" y1="302" x2="365" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#05967A" />
+      <stop offset="100%" stop-color="#06C193" />
+    </linearGradient>
+    <linearGradient id="body-light" x1="130" y1="380" x2="376" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#22A8F2" />
+    </linearGradient>
+    <linearGradient id="body-dark" x1="130" y1="380" x2="376" y2="136" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1D9BF0" />
+      <stop offset="100%" stop-color="#1484D4" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" fill="#0D111A" />
+
+  <polygon points="212.5,209.5 245.5,179.5 350.5,142 267.5,189.5 269,196.5 261,216" fill="url(#emerald-top)" />
+  <polygon points="364.5,165.5 304,254.5 306.5,301.5 333.5,268" fill="url(#emerald-right)" />
+
+  <polygon points="238.5,229 184,236.5 151.5,336 202.5,268" fill="#1790DF" />
+  <polygon points="238.5,229 184,236.5 198,255 215,253" fill="#31B1FA" />
+
+  <polygon points="287.5,271 247,306.5 168.5,362 277,327" fill="#178BD8" />
+  <polygon points="287.5,271 258,297 277,327" fill="#31B1FA" />
+
+  <polygon points="130.5,379.5 207,272.5 261,216 269,196.5 375.5,136.5" fill="url(#body-light)" />
+  <polygon points="130.5,379.5 242.5,302 297.5,252 375.5,136.5" fill="url(#body-dark)" />
+</svg>
 </file>
 
 <file path="src/components/NicheMatrix.jsx">
@@ -2074,173 +1160,6 @@ export default defineConfig({
 })
 </file>
 
-<file path="src/components/LegalFooter.jsx">
-import React, { useState, useEffect } from 'react';
-
-export default function LegalFooter({ content, jurisdiction }) {
-  const [modalKey, setModalKey] = useState(null); // 'impressum' | 'datenschutz' | 'accessibility' | null
-
-  useEffect(() => {
-    const handleKeyDown = (e) => {
-      if (e.key === 'Escape') {
-        setModalKey(null);
-      }
-    };
-
-    if (modalKey) {
-      window.addEventListener('keydown', handleKeyDown);
-      document.body.style.overflow = 'hidden';
-    }
-
-    return () => {
-      window.removeEventListener('keydown', handleKeyDown);
-      document.body.style.overflow = 'unset';
-    };
-  }, [modalKey]);
-
-  const activeModal = modalKey ? content.modals[modalKey] : null;
-  const storageKey = `veltor_cookie_consent_${jurisdiction}`;
-
-  return (
-    <footer className="bg-[#0B0F17] border-t border-slate-800 text-slate-400 text-sm py-16">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 mb-14 text-left">
-
-          <div className="md:col-span-6 space-y-4">
-            <div className="text-xl font-black tracking-[0.18em] text-white">VELTOR</div>
-            <p className="text-slate-400 text-sm max-w-sm leading-relaxed">
-              {content.brandDesc}
-            </p>
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1E293B] border border-slate-800 text-xs text-emerald-400">
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
-              <span>{content.complianceBadge}</span>
-            </div>
-          </div>
-
-          <div className="md:col-span-3 text-left">
-            <h4 className="font-semibold text-xs uppercase tracking-widest mb-4 text-slate-300">
-              {content.colTitle}
-            </h4>
-            <ul className="space-y-2.5 text-sm">
-              <li>
-                <button
-                  type="button"
-                  onClick={() => setModalKey('impressum')}
-                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
-                >
-                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
-                  <span>{content.imprintLink}</span>
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  onClick={() => setModalKey('datenschutz')}
-                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
-                >
-                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
-                  <span>{content.privacyLink}</span>
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  onClick={() => setModalKey('accessibility')}
-                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
-                >
-                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
-                  <span>{content.accessibilityLink}</span>
-                </button>
-              </li>
-              <li>
-                <button
-                  type="button"
-                  onClick={() => {
-                    localStorage.removeItem(storageKey);
-                    window.dispatchEvent(new Event('show-cookie-banner'));
-                  }}
-                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
-                >
-                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
-                  <span>{content.revokeCookiesLink}</span>
-                </button>
-              </li>
-            </ul>
-          </div>
-
-          <div className="md:col-span-3 text-left">
-            <h4 className="font-semibold text-xs uppercase tracking-widest mb-4 text-slate-300">
-              {content.locationTitle}
-            </h4>
-            <address className="not-italic text-slate-400 text-sm leading-relaxed space-y-1">
-              <div className="font-medium text-slate-300">{content.addressLine1}</div>
-              <div>{content.addressLine2}</div>
-              <div>{content.addressLine3}</div>
-            </address>
-          </div>
-
-        </div>
-
-        <div className="pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
-          <div>© {new Date().getFullYear()} {content.copyright}</div>
-          <div>{content.tagline}</div>
-        </div>
-
-      </div>
-
-      {activeModal && (
-        <div
-          onClick={() => setModalKey(null)}
-          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4"
-        >
-          <div
-            role="dialog"
-            aria-modal="true"
-            aria-labelledby="veltor-legal-modal-title"
-            onClick={(e) => e.stopPropagation()}
-            className="bg-[#1E293B] text-slate-200 border border-slate-700 max-w-2xl w-full max-h-[85vh] overflow-y-auto rounded-xl p-6 sm:p-8 shadow-2xl text-left"
-          >
-            <div className="flex justify-between items-center pb-4 border-b border-slate-700 mb-6">
-              <h3 id="veltor-legal-modal-title" className="text-lg font-bold text-white">
-                {activeModal.title}
-              </h3>
-              <button
-                type="button"
-                onClick={() => setModalKey(null)}
-                className="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white flex items-center justify-center transition-colors cursor-pointer"
-                aria-label={content.closeAria}
-              >
-                ✕
-              </button>
-            </div>
-
-            <div className="space-y-4 text-xs leading-relaxed">
-              {activeModal.blocks.map((block, idx) => (
-                <div key={idx}>
-                  <strong className="text-white block mb-1">{block.heading}</strong>
-                  <div className="whitespace-pre-line text-slate-300">{block.text}</div>
-                </div>
-              ))}
-            </div>
-
-            <div className="mt-8 pt-4 border-t border-slate-700 flex justify-end">
-              <button
-                type="button"
-                onClick={() => setModalKey(null)}
-                className="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg text-xs font-semibold transition-colors cursor-pointer"
-              >
-                {content.closeBtn}
-              </button>
-            </div>
-          </div>
-        </div>
-      )}
-    </footer>
-  );
-}
-</file>
-
 <file path="src/components/PricingMatrix.jsx">
 import React from 'react';
 
@@ -2407,6 +1326,1090 @@ export default function SolutionPillars({ content }) {
 }
 </file>
 
+<file path="src/i18n/veltorContent.js">
+export const JURISDICTIONS = [
+  { id: 'dach', lang: 'de', locale: 'de-AT', label: 'DE · DACH', shortName: 'DACH' },
+  { id: 'uk', lang: 'en', locale: 'en-GB', label: 'EN · UK', shortName: 'UK (England & Wales)' },
+  { id: 'ie', lang: 'en', locale: 'en-IE', label: 'EN · IE', shortName: 'Ireland' },
+];
+
+export const CONTENT = {
+  dach: {
+    metaTitle: 'VELTOR | High-speed web infrastructure & AI automation',
+    metaDescription:
+      'VELTOR liefert High-speed web infrastructure & AI automation für Betriebe mit hohem Kundenwert: Höchstgeschwindigkeit in Umsetzung, Lead-Reaktion und Automatisierung.',
+    header: {
+      skipToContent: 'Direkt zum Inhalt springen',
+      cta: 'Pipeline-Audit anfordern',
+      topAria: 'VELTOR — Nach oben scrollen',
+    },
+    hero: {
+      badge: 'VELTOR — High-speed web infrastructure & AI automation | Ladezeit < 1,5s | PageSpeed 95+',
+      h1Prefix: 'Kontrolliertes Tempo. Klare Richtung.',
+      h1Highlight: 'High-Speed Web-Infrastruktur & KI-Automatisierung',
+      h1Suffix: 'ohne ungenutzte Leads.',
+      subheadline:
+        'VELTOR steht für Höchstgeschwindigkeit in Umsetzung und Lead-Reaktion, gepaart mit zielgerichteter Automatisierung. Für Handwerksmeister, Fachärzte, Immobilienunternehmen und B2B-Berater, die wertvolle Anfragen sofort erfassen, vorqualifizieren und in Abschlüsse lenken.',
+      primaryCta: 'VELTOR System-Check buchen',
+      secondaryCta: 'Umsatz-Verlust kalkulieren',
+      metrics: [
+        { value: '< 1,5 Sek.', label: 'Garantierte Ladezeit', accent: 'text-white' },
+        { value: '3 Sek.', label: 'Lead-Reaktion & Routing', accent: 'text-emerald-400' },
+        { value: '0 %', label: 'Baukasten- & Plugin-Ballast', accent: 'text-white' },
+        { value: '100 %', label: 'DSGVO-Konformität', accent: 'text-blue-400' },
+      ],
+    },
+    niches: {
+      eyebrow: 'Fokussierte Marktsegmente',
+      heading: 'Wir bauen nicht für jeden. Wir bauen für Branchen mit hohem Kundenwert.',
+      lead: 'Wenn ein einziger Kunde bei Ihnen 3.000 € bis 30.000 € wert ist, können Sie es sich betriebswirtschaftlich nicht leisten, auch nur 10 % Ihrer Leads durch Reibung oder Verzögerung zu verlieren.',
+      painLabel: 'Das Problem heute:',
+      solutionLabel: 'Die VELTOR Lösung:',
+      items: [
+        {
+          title: 'Handwerk & Energetik',
+          subtitle: 'PV, Wärmepumpen, Dach- & Sanierungsbau',
+          ticket: 'Deals ab 10.000 € – 50.000 €+',
+          pain: 'Unqualifizierte Kleinreparatur-Anfragen verstopfen das Büro, während Interessenten für 25k€-Sanierungen nach 2 Tagen Wartezeit abspringen.',
+          solution: 'Gezielte Vorqualifizierung filtert Sanierungsvolumen, Budget und Eigentumsstatus vorab. Sofortiger Alert via SMS direkt an die Projektleitung.',
+        },
+        {
+          title: 'Privat- & Fachärzte',
+          subtitle: 'KFO, Plastische Chirurgie, Augenlaser & Implantate',
+          ticket: 'Behandlungen ab 3.000 € – 8.000 €',
+          pain: 'Empfangspersonal erstickt in Kassen-Telefonaten; Selbstzahler-Patienten finden keine adäquate digitale Buchung und springen ab.',
+          solution: 'Diskrete, digitale Indikations-Vorprüfung online. Bestätigte Termine automatisiert synchronisiert mit SMS-Vorab-Infomaterial.',
+        },
+        {
+          title: 'Immobilienwirtschaft',
+          subtitle: 'Bauträger, Makler & Projektentwickler',
+          ticket: 'Objektvolumen 5- bis 7-stellig',
+          pain: 'Exposé-Jäger binden wertvolle Vertriebskapazitäten. Echte Kapitalanleger und solvente Verkäufer werden nicht sofort priorisiert.',
+          solution: 'Automatisierte Bonitäts- und Absichtsqualifizierung. Sofortige Exposé-Freigabe und Lead-Eskalation per SMS an den Vertrieb.',
+        },
+        {
+          title: 'B2B & Industriezulieferer',
+          subtitle: 'Spezialberater, Agenturen & Lösungsanbieter',
+          ticket: 'Retainer / Projekte ab 5.000 € – 30.000 €+',
+          pain: 'Kontaktformulare landen in Sammelpostfächern. Entscheider warten 48 Stunden und haben bereits beim Wettbewerber angefragt.',
+          solution: 'Strukturierte Bedarfsabfrage mit sofortigem Routing in Ihren Kalender. Automatisierte Lead-Aufbereitung für die Geschäftsführung.',
+        },
+      ],
+    },
+    leak: {
+      eyebrow: 'Der monatliche Umsatz-Leak',
+      heading: 'Jeden Monat verliert Ihr Betrieb 1 bis 2 lukrative Aufträge an schnellere Mitbewerber.',
+      bodyBeforeStrong: 'Niemand ruft an und beschwert sich, dass Ihre Seite zu langsam lädt oder die Anfrage zu spät bearbeitet wurde.',
+      bodyStrong: 'Die Interessenten kaufen einfach stillschweigend woanders.',
+      fact1Title: 'Fakt 1: 5 Minuten entscheiden über den Deal',
+      fact1Body:
+        'Wer eine High-Ticket-Anfrage innerhalb von 5 Minuten vorqualifiziert kontaktiert, hat eine 21-mal höhere Abschlussquote als nach 30 Minuten. Bei Standard-Websites vergehen oft 4 bis 24 Stunden.',
+      fact2Title: 'Fakt 2: No-Shows & unqualifizierte Termine',
+      fact2Body:
+        'Ohne automatisierte Vorab-Nachrichten und SMS-Erinnerungen platzen im Schnitt 20 % bis 30 % aller gebuchten Termine. Das ist bares Geld, das jeden Monat verpufft.',
+      calcTitle: 'Rechnen Sie den Ausfall vor:',
+      calcBadge: 'Live-Kalkulation',
+      step1Label: '1. Ihre Branche wählen:',
+      step2Label: '2. Ihr Deckungsbeitrag / Auftragswert:',
+      sliderAria: 'Durchschnittlicher Auftragswert',
+      adjustHint: 'Regler anpassen',
+      step3Label: '3. Verpasste Anfragen / No-Shows im Monat:',
+      dealSingular: 'Auftrag',
+      dealPlural: 'Aufträge',
+      dealShortSingular: 'Deal',
+      dealShortPlural: 'Deals',
+      perMonthSuffix: '/ Mo.',
+      annualLossLabel: 'Ihr jährlicher Gewinnausfall:',
+      monthlyLossLabel: 'Jeden Monat:',
+      counterNote:
+        'Die VELTOR Gegenrechnung: Mit unserem 7.000 € Komplettsystem reicht es, im ganzen Jahr einen einzigen Auftrag zu retten, den Sie sonst verloren hätten. Danach arbeitet die Infrastruktur als direkter Ertragshebel für Ihren Betrieb.',
+      niches: [
+        { id: 'handwerk', label: 'Handwerk & Sanierung', defaultTicket: 12000, min: 4000, max: 40000, step: 1000, lostDealsMonth: 1 },
+        { id: 'arzt', label: 'Privatarzt / Selbstzahler', defaultTicket: 4000, min: 1500, max: 12000, step: 500, lostDealsMonth: 2 },
+        { id: 'immo', label: 'Immobilien & Bauträger', defaultTicket: 18000, min: 5000, max: 50000, step: 1000, lostDealsMonth: 1 },
+        { id: 'b2b', label: 'B2B & Dienstleister', defaultTicket: 7500, min: 2500, max: 30000, step: 500, lostDealsMonth: 1 },
+      ],
+    },
+    pillars: {
+      eyebrow: 'Die VELTOR Architektur',
+      heading: 'Drei Säulen aus Tempo, Richtung und Automatisierung.',
+      lead: 'High-speed web infrastructure & AI automation: Wir verbinden kompromisslose Ladezeiten mit automatisierter Vorqualifizierung und sofortiger Reaktion.',
+      items: [
+        {
+          step: '01',
+          name: 'Ultra-Fast Frontend',
+          tech: 'Next.js / React / Tailwind CSS',
+          benefit: 'Garantierte Ladezeit unter 1,5s. Keine Plugins. Kein Baukasten-Ballast.',
+          desc: 'Wir bauen schlanke, hochperformante Web-Infrastruktur mit präziser Nutzerführung. Ihre Seite lädt mobil in unter einer Sekunde – für maximale Conversion ohne Reibungsverluste.',
+        },
+        {
+          step: '02',
+          name: 'Direct-Response Funnels',
+          tech: 'Qualifizierungs-Architektur',
+          benefit: 'Zielgerichtete Vorqualifizierung statt passiver Kontaktformulare.',
+          desc: 'Interessenten durchlaufen einen strukturierten Qualifizierungsprozess. Bedarf, Budget und Zeitrahmen werden sauber erfasst, damit kein wertvoller Kundenkontakt ungenutzt bleibt.',
+        },
+        {
+          step: '03',
+          name: 'AI & Workflow Backend',
+          tech: 'Automatisierung & API-Routing',
+          benefit: 'Lead-Reaktion in Sekunden via E-Mail, SMS & CRM.',
+          desc: 'Sobald ein qualifizierter Lead eintrifft, wird er automatisch triagiert, aufbereitet und in Echtzeit an das zuständige Team oder die Geschäftsführung eskaliert.',
+        },
+      ],
+    },
+    pricing: {
+      eyebrow: 'Investition & ROI',
+      heading: 'Infrastruktur, die sich ab dem ersten Abschluss amortisiert.',
+      lead: 'Klare Festpreise für den einmaligen Aufbau Ihres Web- und Automatisierungssystems. Laufende Wartung bieten wir auf Wunsch in einem separaten Paket an.',
+      vatNote: 'einmalig zzgl. USt.',
+      tiers: [
+        {
+          badge: 'Einstieg',
+          name: 'VELTOR Core',
+          desc: 'Das schnelle Fundament für Betriebe, die maximale Geschwindigkeit und klare Positionierung suchen.',
+          price: '5.000 €',
+          cta: 'Core-Setup wählen',
+          value: 'VELTOR Core (5k)',
+          featured: false,
+          features: [
+            { ok: true, strong: false, text: 'High-Speed Brand Website (moderne Frontend-Architektur)' },
+            { ok: true, strong: false, text: 'Garantierte Ladezeit < 1,5s (PageSpeed 95+)' },
+            { ok: true, strong: false, text: '1x Direct-Response Landingpage' },
+            { ok: true, strong: false, text: 'Automatisierte Lead-Weiterleitung per E-Mail' },
+            { ok: false, strong: false, text: 'Keine KI-Lead-Qualifizierung' },
+            { ok: false, strong: false, text: 'Keine SMS-Eil-Alerts & No-Show-Sequenz' },
+          ],
+        },
+        {
+          badge: 'Komplettsystem',
+          pill: 'Bestseller & Empfehlung',
+          name: 'VELTOR Vector Engine',
+          desc: 'High-speed web infrastructure & AI automation für schnelle Lead-Reaktion und entlastete Abläufe.',
+          price: '7.000 €',
+          cta: 'Bestseller anfordern',
+          value: 'VELTOR Vector Engine (7k)',
+          featured: true,
+          roiBox:
+            'ROI-Hebel: Ein einziger geretteter Sanierungsauftrag, 2 Privatbehandlungen oder 1 B2B-Mandat amortisieren das System sofort.',
+          features: [
+            { ok: true, strong: true, text: 'Alles aus dem 5.000 € Core-Paket enthalten' },
+            { ok: true, strong: true, text: '3-Stufen Lead-Qualifier mit strukturierter Vorprüfung' },
+            { ok: true, strong: true, text: 'Automatisches Echtzeit-Routing: E-Mail-Dossier & Sofort-SMS' },
+            { ok: true, strong: true, text: 'Termin- & Follow-up-Automation: Weniger No-Shows' },
+            { ok: true, strong: true, text: 'KI-gestützte Lead-Triage für klare Priorisierung' },
+            { ok: true, strong: true, text: 'Übergabe- & Startbegleitung: Sauberer Livegang' },
+          ],
+        },
+        {
+          badge: 'Enterprise',
+          name: 'VELTOR Command',
+          desc: 'Für Mehrbetrieb-Strukturen, Standorte oder Praxen mit individuellen Schnittstellen und KI-Workflows.',
+          price: '10.000 €',
+          cta: 'Command prüfen',
+          value: 'VELTOR Command (10k)',
+          featured: false,
+          features: [
+            { ok: true, strong: true, text: 'Alles aus dem 7.000 € Hero-Paket enthalten' },
+            { ok: true, strong: false, text: 'Multi-Funnel: Hauptseite + 1 zielgruppenspezifische Landingpage' },
+            { ok: true, strong: false, text: 'Individuelle API- & CRM- / Praxis-Anbindung' },
+            { ok: true, strong: false, text: 'Erweiterte KI-Qualifizierung & Benachrichtigungskanäle' },
+            { ok: true, strong: false, text: 'Conversion- & Funnel-Feinabstimmung zum Launch' },
+          ],
+        },
+      ],
+    },
+    funnel: {
+      eyebrow: '3-Minuten Potenzial-Check',
+      heading: 'Lassen Sie uns Ihre VELTOR Infrastruktur berechnen.',
+      selectedPlanPrefix: 'Ausgewähltes Paket:',
+      changePlan: 'ändern',
+      step1Tab: '1. Branche',
+      step2Tab: '2. Deal-Größe',
+      step3Tab: '3. Kontakt',
+      step1Title: 'In welchem Bereich ist Ihr Betrieb tätig?',
+      industries: [
+        'Handwerk / Sanierung / Energetik',
+        'Privat- oder Facharzt / Chirurgie',
+        'Immobilien / Bauträger / Makler',
+        'B2B-Dienstleistung / Beratung / Industrie',
+      ],
+      step2Title: 'Wie hoch ist der durchschnittliche Deckungsbeitrag / Wert pro Neukunde?',
+      ticketSizes: ['Unter 3.000 €', '3.000 € – 8.000 €', '8.000 € – 25.000 €', 'Über 25.000 €'],
+      backBtn: 'Zurück',
+      toStep3Btn: 'Weiter zu Schritt 3',
+      step3Title: 'Wohin dürfen wir den Prüfbericht senden?',
+      nameLabel: 'Ihr vollständiger Name *',
+      namePlaceholder: 'z. B. Dr. Michael Weber',
+      companyLabel: 'Firma / Praxis *',
+      companyPlaceholder: 'Firma / Kanzlei / Praxis',
+      phoneLabel: 'Geschäftliche Telefonnummer (für SMS-Alert) *',
+      phonePlaceholder: '+43 660 0000000',
+      emailLabel: 'Geschäftliche E-Mail-Adresse *',
+      emailPlaceholder: 'name@unternehmen.at',
+      privacyConsent:
+        'Ich stimme zu, dass meine Daten von VELTOR zur Kontaktaufnahme und Bearbeitung meiner Anfrage gemäß der Datenschutzerklärung (Art. 6 Abs. 1 lit. b / lit. a DSGVO) verarbeitet werden. Diese Einwilligung kann ich jederzeit widerrufen.',
+      newsletterConsent:
+        'Optional (Double-Opt-in): Ich möchte gelegentliche Updates & Praxis-Impulse von VELTOR per E-Mail erhalten (jederzeit abbestellbar).',
+      privacyError: 'Bitte stimmen Sie den Datenschutzbestimmungen zu.',
+      networkError: 'Verbindungsfehler beim Absenden. Bitte prüfen Sie Ihre Verbindung oder kontaktieren Sie VELTOR direkt.',
+      submittingBtn: 'Übermittle Anfrage...',
+      submitBtn: 'Kostenfreie Analyse anfordern',
+      successTitle: 'Anfrage bei VELTOR eingegangen.',
+      successBody:
+        'Ihre Angaben wurden erfasst und an VELTOR übermittelt. Wir prüfen Ihr Setup und melden uns zeitnah per Telefon oder E-Mail bei Ihnen.',
+    },
+    cookie: {
+      ariaLabel: 'Cookie-Einstellungen (DACH)',
+      title: 'VELTOR Privatsphäre & Datensparsamkeit',
+      body: 'Wir laden nicht-essenzielle Analyse- oder Marketing-Skripte erst nach Ihrer ausdrücklichen Einwilligung (§ 25 TDDDG / § 165 Abs. 3 TKG 2021 / DSGVO). Technisch notwendige Funktionen für die Anfragesicherheit bleiben aktiv.',
+      rejectAll: 'Alle ablehnen',
+      acceptAll: 'Alle akzeptieren',
+    },
+    footer: {
+      brandDesc:
+        'High-speed web infrastructure & AI automation für Betriebe mit hohem Kundenwert.',
+      complianceBadge: 'DSGVO · TDDDG / TKG · WCAG 2.2 AA',
+      colTitle: 'Rechtliches (DACH)',
+      imprintLink: 'Impressum & Offenlegung',
+      privacyLink: 'Datenschutzerklärung',
+      accessibilityLink: 'Barrierefreiheit (WCAG 2.2 AA)',
+      revokeCookiesLink: 'Cookie-Einstellungen widerrufen',
+      locationTitle: 'Standort Wien',
+      addressLine1: 'VELTOR',
+      addressLine2: 'Speisinger Straße 18/1/9',
+      addressLine3: '1130 Wien, Österreich',
+      copyright: 'VELTOR. Alle Rechte vorbehalten.',
+      tagline: 'High-speed web infrastructure & AI automation.',
+      closeAria: 'Schließen',
+      closeBtn: 'Schließen',
+      modals: {
+        impressum: {
+          title: 'Impressum & Anbieterkennzeichnung (DACH)',
+          blocks: [
+            {
+              heading: 'Anbieter & Betreiber (Österreich: § 5 ECG, § 14 UGB, § 63 GewO)',
+              text: 'VELTOR\nInhaber: Ante Katic\nSpeisinger Straße 18/1/9, 1130 Wien, Österreich\nKontakt:  ante.katic@veltorweb.com\nGewerbebehörde / Kammer: Magistratisches Bezirksamt des 16. Bezirkes · Wirtschaftskammer Wien (WKO, Fachgruppe UBIT)\nUSt-IdNr. (UID): In Beantragung / Kleinunternehmerregelung gem. § 6 Abs. 1 Z 27 UStG (sofern zutreffend)',
+            },
+            {
+              heading: 'Ergänzende Hinweise für DE (§ 5 DDG) & CH (Art. 3 Abs. 1 lit. s UWG)',
+              text: 'Für grenzüberschreitende Angebote in den DACH-Raum gelten im jeweiligen Sitzland zusätzlich die dortigen Pflichtangaben (z. B. vertretungsberechtigte Personen, Registergericht/-nummer oder UID CHE-xxx.xxx.xxx). Eine Offenlegung nach § 25 MedienG greift bei redaktionellen/periodischen Angeboten.',
+            },
+            {
+              heading: 'Preis- & Bewertungsangaben',
+              text: 'Angegebene Projektpreise richten sich an Unternehmer (B2B) und verstehen sich zzgl. gesetzlicher Umsatzsteuer. Bei Endkunden-Angeboten (B2C) werden Endpreise inkl. gesetzlicher MwSt. ausgewiesen. Veröffentlichte Bewertungen werden auf Echtheit geprüft; es werden keine manipulierten Aggregate-Ratings ausgespielt.',
+            },
+          ],
+        },
+        datenschutz: {
+          title: 'Datenschutzerklärung (DSGVO Art. 6, 7, 13, 17, 28 & CH-DSG)',
+          blocks: [
+            {
+              heading: '1. Verantwortlicher & Kontakt',
+              text: 'Verantwortlicher im Sinne der DSGVO: Ante Katic (VELTOR), Speisinger Straße 18/1/9, 1130 Wien, Österreich · E-Mail: ante.katic@veltorweb.com.',
+            },
+            {
+              heading: '2. Zwecke, Rechtsgrundlagen & Speicherdauer',
+              text: 'Wir verarbeiten Formulardaten (Name, Unternehmen, E-Mail, Telefonnummer, Branche, Projektangaben) zur Bearbeitung Ihrer Anfrage und Anbahnung/Erfüllung eines Vertrags (Art. 6 Abs. 1 lit. b DSGVO) sowie auf Basis Ihrer Einwilligung (Art. 6 Abs. 1 lit. a DSGVO, jederzeit widerruflich gem. Art. 7 Abs. 3 DSGVO). Anfragedaten werden nach Abschluss des Vorgangs bzw. Ablauf gesetzlicher Aufbewahrungspflichten gelöscht.',
+            },
+            {
+              heading: '3. Auftragsverarbeiter (Art. 28 DSGVO), Drittlandtransfers & EU AI Act',
+              text: 'Technische Dienstleister (Hosting, E-Mail-/SMS-Routing, Datenbank) handeln auf Grundlage von Auftragsverarbeitungsverträgen (AVV). Bei etwaigen Übermittlungen in Drittländer werden geeignete Garantien (z. B. EU-US Data Privacy Framework oder Standardvertragsklauseln / SCCs) eingesetzt. Soweit KI-gestützte Funktionen zur Lead-Triage eingesetzt werden, dienen diese unterstützend zur Strukturierung; es erfolgt keine vollautomatisierte Entscheidung mit rechtlicher Wirkung ohne menschliche Prüfung.',
+            },
+            {
+              heading: '4. Ihre Rechte (Auskunft, Berichtigung, Löschung, Einschränkung, Widerspruch, Datenübertragbarkeit)',
+              text: 'Sie haben jederzeit das Recht auf Auskunft (Art. 15), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung (Art. 18), Datenübertragbarkeit (Art. 20) sowie Widerspruch (Art. 21 DSGVO) und das Recht auf Beschwerde bei einer Datenschutz-Aufsichtsbehörde (in Österreich: Österreichische Datenschutzbehörde).',
+            },
+          ],
+        },
+        accessibility: {
+          title: 'Erklärung zur Barrierefreiheit (WCAG 2.2 Level AA / EN 301 549)',
+          blocks: [
+            {
+              heading: 'Konformitätsstatus',
+              text: 'Diese Website orientiert sich an WCAG 2.2 Level AA und EN 301 549 (u. a. semantische Struktur, Tastaturfokus, Kontraste >= 4,5:1, Dialog-Semantik und ESC-Steuerung).',
+            },
+            {
+              heading: 'Feedback & Kontakt',
+              text: 'Falls Ihnen Barrieren auffallen oder Sie Informationen in barrierefreier Form benötigen, wenden Sie sich bitte an ante.katic@veltorweb.com.',
+            },
+          ],
+        },
+      },
+    },
+  },
+
+  uk: {
+    metaTitle: 'VELTOR | High-speed web infrastructure & AI automation',
+    metaDescription:
+      'VELTOR delivers high-speed web infrastructure & AI automation for high-ticket businesses across England & Wales and international markets.',
+    header: {
+      skipToContent: 'Skip to main content',
+      cta: 'Request Pipeline Audit',
+      topAria: 'VELTOR — Scroll to top',
+    },
+    hero: {
+      badge: 'VELTOR — High-speed web infrastructure & AI automation | Load Time < 1.5s | PageSpeed 95+',
+      h1Prefix: 'Controlled Velocity. Clear Direction.',
+      h1Highlight: 'High-Speed Web Infrastructure & AI Automation',
+      h1Suffix: 'with zero wasted leads.',
+      subheadline:
+        'VELTOR combines rapid execution and instant lead response with targeted automation. Built for skilled trades, private clinics, property firms, and B2B consultancies capturing high-value enquiries in seconds.',
+      primaryCta: 'Book VELTOR System Check',
+      secondaryCta: 'Calculate Revenue Leakage',
+      metrics: [
+        { value: '< 1.5 sec', label: 'Guaranteed Load Time', accent: 'text-white' },
+        { value: '3 sec', label: 'Lead Routing & Alert', accent: 'text-emerald-400' },
+        { value: '0 %', label: 'Bloated Page-Builder Code', accent: 'text-white' },
+        { value: '100 %', label: 'UK GDPR & PECR Ready', accent: 'text-blue-400' },
+      ],
+    },
+    niches: {
+      eyebrow: 'Focused Commercial Sectors',
+      heading: 'We do not build for everyone. We build for high-ticket operators.',
+      lead: 'When a single client or patient is worth £3,000 to £30,000+, losing even 10% of enquiries to slow response times or friction is an avoidable profit drain.',
+      painLabel: 'Today’s Bottleneck:',
+      solutionLabel: 'The VELTOR System:',
+      items: [
+        {
+          title: 'Trades & Energy Retrofit',
+          subtitle: 'Solar, Heat Pumps, Roofing & Refurbishment',
+          ticket: 'Projects £10,000 – £50,000+',
+          pain: 'Low-value repair requests clog the inbox while high-value retrofit buyers move on after waiting 24–48 hours for a quote.',
+          solution: 'Structured pre-qualification filters project scope, budget, and property status upfront, triggering an instant SMS/email alert to estimating or operations.',
+        },
+        {
+          title: 'Private & Specialist Clinics',
+          subtitle: 'Cosmetic, Dental, Laser & Elective Care',
+          ticket: 'Treatments £3,000 – £8,000+',
+          pain: 'Front-desk teams are tied up on routine calls while private self-pay patients drop off before booking a consultation.',
+          solution: 'Discreet online pre-screening paired with automated confirmation and reminder messaging to cut no-shows.',
+        },
+        {
+          title: 'Property & Development',
+          subtitle: 'Developers, Agents & Commercial Portfolios',
+          ticket: 'High-Value Transactions',
+          pain: 'Casual brochure hunters consume sales time while serious investors or sellers wait too long for a response.',
+          solution: 'Automated intent and qualification routing prioritises serious buyers and sellers immediately.',
+        },
+        {
+          title: 'B2B & Industrial Advisory',
+          subtitle: 'Consultancies, Agencies & Solution Providers',
+          ticket: 'Retainers / Projects £5,000 – £30,000+',
+          pain: 'Web enquiries sit in shared mailboxes while decision-makers contact faster competitors.',
+          solution: 'Guided discovery intake routes qualified prospects straight into your calendar with a structured lead brief.',
+        },
+      ],
+    },
+    leak: {
+      eyebrow: 'Monthly Revenue Leakage',
+      heading: 'Every month, slow follow-up hands high-value deals to faster competitors.',
+      bodyBeforeStrong: 'Prospects rarely complain that your site felt slow or your reply was late.',
+      bodyStrong: 'They simply buy from the first credible operator who responds.',
+      fact1Title: 'Fact 1: Speed to Lead Wins High-Ticket Deals',
+      fact1Body:
+        'Qualifying and responding to an enquiry within 5 minutes dramatically outperforms waiting 30 minutes or several hours.',
+      fact2Title: 'Fact 2: No-Shows & Unqualified Calls',
+      fact2Body:
+        'Without automated confirmations and timely reminders, 20% to 30% of booked calls or appointments can slip—costing real margin every month.',
+      calcTitle: 'Estimate Your Annual Leakage:',
+      calcBadge: 'Live Model',
+      step1Label: '1. Select your sector:',
+      step2Label: '2. Average gross profit / deal value:',
+      sliderAria: 'Average deal value',
+      adjustHint: 'Adjust slider',
+      step3Label: '3. Missed high-value enquiries / no-shows per month:',
+      dealSingular: 'deal',
+      dealPlural: 'deals',
+      dealShortSingular: 'deal',
+      dealShortPlural: 'deals',
+      perMonthSuffix: '/ mo.',
+      annualLossLabel: 'Estimated annual margin lost:',
+      monthlyLossLabel: 'Per month:',
+      counterNote:
+        'The VELTOR Maths: With our £7,000 / €7,000 core system, recovering even one missed high-value client across the year covers the build—turning subsequent wins into net upside.',
+      niches: [
+        { id: 'handwerk', label: 'Trades & Retrofit', defaultTicket: 12000, min: 4000, max: 40000, step: 1000, lostDealsMonth: 1 },
+        { id: 'arzt', label: 'Private Clinic / Self-Pay', defaultTicket: 4000, min: 1500, max: 12000, step: 500, lostDealsMonth: 2 },
+        { id: 'immo', label: 'Property & Development', defaultTicket: 18000, min: 5000, max: 50000, step: 1000, lostDealsMonth: 1 },
+        { id: 'b2b', label: 'B2B & Advisory', defaultTicket: 7500, min: 2500, max: 30000, step: 500, lostDealsMonth: 1 },
+      ],
+    },
+    pillars: {
+      eyebrow: 'The VELTOR Architecture',
+      heading: 'Three pillars built around speed, direction, and automation.',
+      lead: 'High-speed web infrastructure & AI automation: sub-second frontend performance paired with structured qualification and rapid routing.',
+      items: [
+        {
+          step: '01',
+          name: 'Ultra-Fast Frontend',
+          tech: 'Next.js / React / Tailwind CSS',
+          benefit: 'Sub-1.5s target load time. Zero plugin bloat.',
+          desc: 'Lean, engineered web architecture built for fast mobile rendering, clear positioning, and high conversion efficiency.',
+        },
+        {
+          step: '02',
+          name: 'Direct-Response Funnels',
+          tech: 'Qualification Architecture',
+          benefit: 'Structured pre-qualification instead of passive contact forms.',
+          desc: 'Prospects answer focused qualification steps covering scope, budget, and timing so high-intent leads are prioritised cleanly.',
+        },
+        {
+          step: '03',
+          name: 'AI & Workflow Backend',
+          tech: 'Automation & API Routing',
+          benefit: 'Rapid lead dispatch via email, SMS & CRM.',
+          desc: 'Qualified enquiries are organised and routed in seconds to the right team member or leadership contact.',
+        },
+      ],
+    },
+    pricing: {
+      eyebrow: 'Investment & ROI',
+      heading: 'Infrastructure engineered to pay back from your first closed deal.',
+      lead: 'Transparent fixed-fee build packages. Ongoing maintenance and support are offered separately under dedicated terms if required.',
+      vatNote: 'one-off build (excl. applicable tax)',
+      tiers: [
+        {
+          badge: 'Foundation',
+          name: 'VELTOR Core',
+          desc: 'Fast web infrastructure and direct lead capture for businesses establishing speed and authority.',
+          price: '£5,000',
+          cta: 'Select Core Setup',
+          value: 'VELTOR Core (£5k)',
+          featured: false,
+          features: [
+            { ok: true, strong: false, text: 'High-speed brand website (modern frontend stack)' },
+            { ok: true, strong: false, text: 'Target load time < 1.5s (PageSpeed 95+)' },
+            { ok: true, strong: false, text: '1x direct-response landing page' },
+            { ok: true, strong: false, text: 'Automated email lead routing' },
+            { ok: false, strong: false, text: 'No AI lead qualification workflow' },
+            { ok: false, strong: false, text: 'No instant SMS alerts or reminder sequence' },
+          ],
+        },
+        {
+          badge: 'Complete System',
+          pill: 'Most Popular',
+          name: 'VELTOR Vector Engine',
+          desc: 'High-speed web infrastructure & AI automation for rapid lead response and streamlined intake.',
+          price: '£7,000',
+          cta: 'Request Vector Engine',
+          value: 'VELTOR Vector Engine (£7k)',
+          featured: true,
+          roiBox:
+            'ROI Lever: Recovering just one high-value project, two private treatments, or one B2B mandate can cover the build.',
+          features: [
+            { ok: true, strong: true, text: 'Everything in the £5,000 Core build' },
+            { ok: true, strong: true, text: '3-step lead qualifier with structured pre-screening' },
+            { ok: true, strong: true, text: 'Real-time routing: structured email brief & instant SMS' },
+            { ok: true, strong: true, text: 'Booking confirmation & reminder automation' },
+            { ok: true, strong: true, text: 'AI-assisted lead triage for clearer prioritisation' },
+            { ok: true, strong: true, text: 'Handover & launch calibration' },
+          ],
+        },
+        {
+          badge: 'Enterprise',
+          name: 'VELTOR Command',
+          desc: 'For multi-site operators, clinics, or B2B organisations needing custom integrations and tailored workflows.',
+          price: '£10,000',
+          cta: 'Evaluate Command',
+          value: 'VELTOR Command (£10k)',
+          featured: false,
+          features: [
+            { ok: true, strong: true, text: 'Everything in the £7,000 Vector Engine build' },
+            { ok: true, strong: false, text: 'Multi-funnel: main site + 2 targeted landing pages' },
+            { ok: true, strong: false, text: 'Custom CRM, booking, or API integrations' },
+            { ok: true, strong: false, text: 'Expanded AI triage & notification routing' },
+            { ok: true, strong: false, text: 'Post-launch funnel tuning' },
+          ],
+        },
+      ],
+    },
+    funnel: {
+      eyebrow: '3-Minute Readiness Check',
+      heading: 'Map your VELTOR web & automation setup.',
+      selectedPlanPrefix: 'Selected tier:',
+      changePlan: 'change',
+      step1Tab: '1. Sector',
+      step2Tab: '2. Deal Size',
+      step3Tab: '3. Contact',
+      step1Title: 'Which sector best describes your organisation?',
+      industries: [
+        'Trades / Retrofit / Energy',
+        'Private Clinic / Specialist / Surgery',
+        'Property / Development / Agency',
+        'B2B Services / Consultancy / Industry',
+      ],
+      step2Title: 'What is your typical gross profit or value per new client?',
+      ticketSizes: ['Under £3,000', '£3,000 – £8,000', '£8,000 – £25,000', 'Over £25,000'],
+      backBtn: 'Back',
+      toStep3Btn: 'Continue to Step 3',
+      step3Title: 'Where should we send your system review?',
+      nameLabel: 'Your full name *',
+      namePlaceholder: 'e.g. James Patel',
+      companyLabel: 'Company / Clinic *',
+      companyPlaceholder: 'Company or practice name',
+      phoneLabel: 'Business phone (for urgent lead alerts) *',
+      phonePlaceholder: '+44 20 7946 0123',
+      emailLabel: 'Work email address *',
+      emailPlaceholder: 'name@company.co.uk',
+      privacyConsent:
+        'I agree that VELTOR may process my submitted details in accordance with the Privacy Notice (UK GDPR) to respond to my enquiry. You may withdraw consent at any time.',
+      newsletterConsent:
+        'Optional: Send me occasional practical notes and updates from VELTOR (unsubscribe anytime).',
+      privacyError: 'Please confirm that you accept the privacy notice.',
+      networkError: 'Network error while submitting. Please check your connection or contact VELTOR directly.',
+      submittingBtn: 'Submitting enquiry...',
+      submitBtn: 'Request Free System Review',
+      successTitle: 'Enquiry received by VELTOR.',
+      successBody:
+        'Your details have been routed to VELTOR. We will review your setup and follow up by phone or email shortly.',
+    },
+    cookie: {
+      ariaLabel: 'Cookie preferences (UK · PECR & UK GDPR)',
+      title: 'VELTOR Cookies & Privacy (UK)',
+      body: 'Under PECR and UK GDPR, we do not load non-essential analytics or marketing scripts without your prior consent. Essential technical mechanisms required for form security remain active.',
+      rejectAll: 'Reject All',
+      acceptAll: 'Accept All',
+    },
+    footer: {
+      brandDesc:
+        'High-speed web infrastructure & AI automation for high-value businesses in England & Wales and international markets.',
+      complianceBadge: 'UK GDPR · PECR · WCAG 2.2 AA',
+      colTitle: 'Legal Notice (UK)',
+      imprintLink: 'Legal Notice & Company Info',
+      privacyLink: 'Privacy & Cookies Policy',
+      accessibilityLink: 'Accessibility Statement (WCAG 2.2 AA)',
+      revokeCookiesLink: 'Manage / Withdraw Cookie Consent',
+      locationTitle: 'Operations & Contact',
+      addressLine1: 'VELTOR (Cross-border operations from Vienna)',
+      addressLine2: 'Speisinger Straße 18/1/9',
+      addressLine3: '1130 Vienna, Austria · ante.katic@veltorweb.com',
+      copyright: 'VELTOR. All rights reserved.',
+      tagline: 'High-speed web infrastructure & AI automation.',
+      closeAria: 'Close',
+      closeBtn: 'Close',
+      modals: {
+        impressum: {
+          title: 'Legal Notice & Company Information (United Kingdom — England & Wales)',
+          blocks: [
+            {
+              heading: 'Operator & Cross-Border Provision',
+              text: 'VELTOR (operated by Ante Katic, Speisinger Straße 18/1/9, 1130 Vienna, Austria; contact: ante.katic@veltorweb.com) provides digital infrastructure and automation services to clients in England & Wales.',
+            },
+            {
+              heading: 'Companies Act 2006 & Contract Terms',
+              text: 'Where services are delivered via a UK-registered entity, registered company name, Companies House number, and registered office address are specified in the order schedule. B2B engagements are governed by the agreed contract terms and governing law/jurisdiction clause; consumer rights under the Consumer Rights Act 2015 and Consumer Contracts Regulations apply where applicable to consumers.',
+            },
+          ],
+        },
+        datenschutz: {
+          title: 'Privacy & Cookies Notice (UK GDPR, Data Protection Act 2018 & PECR)',
+          blocks: [
+            {
+              heading: '1. Controller & ICO',
+              text: 'Personal data submitted through this website is handled in accordance with the UK GDPR and the Data Protection Act 2018. If you have unresolved concerns regarding personal data, you have the right to complain to the Information Commissioner’s Office (ICO).',
+            },
+            {
+              heading: '2. Cookies & Marketing (PECR)',
+              text: 'Non-essential cookies or analytics scripts require prior opt-in consent under PECR (Regulation 6). Marketing emails are sent only with prior consent (or where permitted under soft opt-in rules for existing customers with clear opt-out).',
+            },
+            {
+              heading: '3. Data Rights & AI Transparency',
+              text: 'You have rights of access, rectification, erasure, restriction, objection, and data portability under UK GDPR. Any AI-assisted lead triage supports workflow organisation without replacing human decision-making.',
+            },
+          ],
+        },
+        accessibility: {
+          title: 'Accessibility Statement (WCAG 2.2 Level AA / EN 301 549)',
+          blocks: [
+            {
+              heading: 'Conformance Target',
+              text: 'This site is designed toward WCAG 2.2 Level AA and EN 301 549, including keyboard focus visibility, contrast ratios of at least 4.5:1, semantic landmarks, and accessible modal controls.',
+            },
+            {
+              heading: 'Contact for Adjustments',
+              text: 'To report an accessibility issue or request information in an alternative format, contact ante.katic@veltorweb.com.',
+            },
+          ],
+        },
+      },
+    },
+  },
+
+  ie: {
+    metaTitle: 'VELTOR | High-speed web infrastructure & AI automation',
+    metaDescription:
+      'VELTOR delivers high-speed web infrastructure & AI automation for high-value businesses in Ireland and international markets.',
+    header: {
+      skipToContent: 'Skip to main content',
+      cta: 'Request Pipeline Audit',
+      topAria: 'VELTOR — Scroll to top',
+    },
+    hero: {
+      badge: 'VELTOR — High-speed web infrastructure & AI automation | Load Time < 1.5s | PageSpeed 95+',
+      h1Prefix: 'Controlled Velocity. Clear Direction.',
+      h1Highlight: 'High-Speed Web Infrastructure & AI Automation',
+      h1Suffix: 'with zero wasted leads.',
+      subheadline:
+        'VELTOR delivers rapid execution and instant lead response paired with targeted automation. Built for trades, clinics, property operators, and B2B consultancies turning high-intent enquiries into revenue.',
+      primaryCta: 'Book VELTOR System Check',
+      secondaryCta: 'Calculate Revenue Leakage',
+      metrics: [
+        { value: '< 1.5 sec', label: 'Guaranteed Load Time', accent: 'text-white' },
+        { value: '3 sec', label: 'Lead Routing & Alert', accent: 'text-emerald-400' },
+        { value: '0 %', label: 'Bloated Page-Builder Code', accent: 'text-white' },
+        { value: '100 %', label: 'EU GDPR & ePrivacy Ready', accent: 'text-blue-400' },
+      ],
+    },
+    niches: {
+      eyebrow: 'Focused Commercial Sectors',
+      heading: 'We do not build for everyone. We build for high-ticket operators.',
+      lead: 'When a single customer or patient is worth €3,000 to €30,000+, losing even 10% of enquiries to slow follow-up or friction directly erodes margin.',
+      painLabel: 'Today’s Bottleneck:',
+      solutionLabel: 'The VELTOR System:',
+      items: [
+        {
+          title: 'Trades & Energy Retrofit',
+          subtitle: 'Solar, Heat Pumps, Roofing & Refurbishment',
+          ticket: 'Projects €10,000 – €50,000+',
+          pain: 'Minor repair enquiries crowd out high-value retrofit leads that go cold after waiting 24–48 hours for a callback.',
+          solution: 'Targeted pre-qualification captures project scope, budget, and property readiness upfront with instant SMS/email routing.',
+        },
+        {
+          title: 'Private & Specialist Clinics',
+          subtitle: 'Cosmetic, Dental, Laser & Specialist Care',
+          ticket: 'Treatments €3,000 – €8,000+',
+          pain: 'Reception teams handle high call volumes while private self-pay patients leave without booking.',
+          solution: 'Structured online pre-screening paired with automated confirmations and reminders to reduce no-shows.',
+        },
+        {
+          title: 'Property & Development',
+          subtitle: 'Developers, Agents & Commercial Portfolios',
+          ticket: 'High-Value Transactions',
+          pain: 'Low-intent brochure requests absorb sales hours while qualified buyers and sellers wait too long.',
+          solution: 'Automated qualification filters intent upfront and escalates priority leads immediately.',
+        },
+        {
+          title: 'B2B & Industrial Advisory',
+          subtitle: 'Consultancies, Agencies & Solution Providers',
+          ticket: 'Retainers / Projects €5,000 – €30,000+',
+          pain: 'Inbound leads sit in shared inboxes while decision-makers move on to faster providers.',
+          solution: 'Guided qualification routes high-fit leads directly to your calendar with structured context.',
+        },
+      ],
+    },
+    leak: {
+      eyebrow: 'Monthly Revenue Leakage',
+      heading: 'Every month, slow follow-up hands high-value deals to faster competitors.',
+      bodyBeforeStrong: 'Prospects rarely complain that your site was slow or your response was delayed.',
+      bodyStrong: 'They simply buy from the first credible provider that responds.',
+      fact1Title: 'Fact 1: Speed to Lead Wins High-Ticket Deals',
+      fact1Body:
+        'Qualifying and responding to an enquiry within 5 minutes is far more effective than waiting 30 minutes or several hours.',
+      fact2Title: 'Fact 2: No-Shows & Unqualified Calls',
+      fact2Body:
+        'Without automated confirmations and timely reminders, 20% to 30% of booked appointments or calls can slip—costing real revenue every month.',
+      calcTitle: 'Estimate Your Annual Leakage:',
+      calcBadge: 'Live Model',
+      step1Label: '1. Select your sector:',
+      step2Label: '2. Average gross profit / deal value:',
+      sliderAria: 'Average deal value',
+      adjustHint: 'Adjust slider',
+      step3Label: '3. Missed high-value enquiries / no-shows per month:',
+      dealSingular: 'deal',
+      dealPlural: 'deals',
+      dealShortSingular: 'deal',
+      dealShortPlural: 'deals',
+      perMonthSuffix: '/ mo.',
+      annualLossLabel: 'Estimated annual margin lost:',
+      monthlyLossLabel: 'Per month:',
+      counterNote:
+        'The VELTOR Maths: With our €7,000 core system, recovering just one missed high-value client across the year covers the build—turning subsequent wins into net upside.',
+      niches: [
+        { id: 'handwerk', label: 'Trades & Retrofit', defaultTicket: 12000, min: 4000, max: 40000, step: 1000, lostDealsMonth: 1 },
+        { id: 'arzt', label: 'Private Clinic / Self-Pay', defaultTicket: 4000, min: 1500, max: 12000, step: 500, lostDealsMonth: 2 },
+        { id: 'immo', label: 'Property & Development', defaultTicket: 18000, min: 5000, max: 50000, step: 1000, lostDealsMonth: 1 },
+        { id: 'b2b', label: 'B2B & Advisory', defaultTicket: 7500, min: 2500, max: 30000, step: 500, lostDealsMonth: 1 },
+      ],
+    },
+    pillars: {
+      eyebrow: 'The VELTOR Architecture',
+      heading: 'Three pillars built around speed, direction, and automation.',
+      lead: 'High-speed web infrastructure & AI automation: sub-second frontend delivery paired with structured qualification and rapid routing.',
+      items: [
+        {
+          step: '01',
+          name: 'Ultra-Fast Frontend',
+          tech: 'Next.js / React / Tailwind CSS',
+          benefit: 'Target load time under 1.5s. Zero plugin bloat.',
+          desc: 'Lean, engineered frontend architecture designed for rapid mobile loading, clear authority, and smooth conversion.',
+        },
+        {
+          step: '02',
+          name: 'Direct-Response Funnels',
+          tech: 'Qualification Architecture',
+          benefit: 'Structured pre-qualification instead of passive contact forms.',
+          desc: 'Prospects complete focused qualification steps covering scope, budget, and timing so high-value enquiries are prioritised.',
+        },
+        {
+          step: '03',
+          name: 'AI & Workflow Backend',
+          tech: 'Automation & API Routing',
+          benefit: 'Rapid lead dispatch via email, SMS & CRM.',
+          desc: 'Qualified leads are structured and routed in seconds to the right team member or decision-maker.',
+        },
+      ],
+    },
+    pricing: {
+      eyebrow: 'Investment & ROI',
+      heading: 'Infrastructure engineered to pay back from your first closed deal.',
+      lead: 'Transparent fixed-fee build packages. Ongoing maintenance is offered separately under dedicated terms if needed.',
+      vatNote: 'one-off build (excl. applicable VAT)',
+      tiers: [
+        {
+          badge: 'Foundation',
+          name: 'VELTOR Core',
+          desc: 'Fast web infrastructure and direct lead capture for businesses establishing speed and authority.',
+          price: '€5,000',
+          cta: 'Select Core Setup',
+          value: 'VELTOR Core (€5k)',
+          featured: false,
+          features: [
+            { ok: true, strong: false, text: 'High-speed brand website (modern frontend stack)' },
+            { ok: true, strong: false, text: 'Target load time < 1.5s (PageSpeed 95+)' },
+            { ok: true, strong: false, text: '1x direct-response landing page' },
+            { ok: true, strong: false, text: 'Automated email lead routing' },
+            { ok: false, strong: false, text: 'No AI lead qualification workflow' },
+            { ok: false, strong: false, text: 'No instant SMS alerts or reminder sequence' },
+          ],
+        },
+        {
+          badge: 'Complete System',
+          pill: 'Most Popular',
+          name: 'VELTOR Vector Engine',
+          desc: 'High-speed web infrastructure & AI automation for rapid lead response and streamlined intake.',
+          price: '€7,000',
+          cta: 'Request Vector Engine',
+          value: 'VELTOR Vector Engine (€7k)',
+          featured: true,
+          roiBox:
+            'ROI Lever: Recovering just one high-value project, two private treatments, or one B2B deal can cover the build.',
+          features: [
+            { ok: true, strong: true, text: 'Everything in the €5,000 Core build' },
+            { ok: true, strong: true, text: '3-step lead qualifier with structured pre-screening' },
+            { ok: true, strong: true, text: 'Real-time routing: structured email brief & instant SMS' },
+            { ok: true, strong: true, text: 'Booking confirmation & reminder automation' },
+            { ok: true, strong: true, text: 'AI-assisted lead triage for clearer prioritisation' },
+            { ok: true, strong: true, text: 'Handover & launch calibration' },
+          ],
+        },
+        {
+          badge: 'Enterprise',
+          name: 'VELTOR Command',
+          desc: 'For multi-site operators, clinics, or B2B organisations needing custom integrations and tailored workflows.',
+          price: '€10,000',
+          cta: 'Evaluate Command',
+          value: 'VELTOR Command (€10k)',
+          featured: false,
+          features: [
+            { ok: true, strong: true, text: 'Everything in the €7,000 Vector Engine build' },
+            { ok: true, strong: false, text: 'Multi-funnel: main site + 2 targeted landing pages' },
+            { ok: true, strong: false, text: 'Custom CRM, booking, or API integrations' },
+            { ok: true, strong: false, text: 'Expanded AI triage & notification routing' },
+            { ok: true, strong: false, text: 'Post-launch funnel tuning' },
+          ],
+        },
+      ],
+    },
+    funnel: {
+      eyebrow: '3-Minute Readiness Check',
+      heading: 'Map your VELTOR web & automation setup.',
+      selectedPlanPrefix: 'Selected tier:',
+      changePlan: 'change',
+      step1Tab: '1. Sector',
+      step2Tab: '2. Deal Size',
+      step3Tab: '3. Contact',
+      step1Title: 'Which sector best describes your organisation?',
+      industries: [
+        'Trades / Retrofit / Energy',
+        'Private Clinic / Specialist / Surgery',
+        'Property / Development / Agency',
+        'B2B Services / Consultancy / Industry',
+      ],
+      step2Title: 'What is your typical gross profit or value per new client?',
+      ticketSizes: ['Under €3,000', '€3,000 – €8,000', '€8,000 – €25,000', 'Over €25,000'],
+      backBtn: 'Back',
+      toStep3Btn: 'Continue to Step 3',
+      step3Title: 'Where should we send your system review?',
+      nameLabel: 'Your full name *',
+      namePlaceholder: 'e.g. Aoife Byrne',
+      companyLabel: 'Company / Clinic *',
+      companyPlaceholder: 'Company or practice name',
+      phoneLabel: 'Business phone (for urgent lead alerts) *',
+      phonePlaceholder: '+353 1 555 0199',
+      emailLabel: 'Work email address *',
+      emailPlaceholder: 'name@company.ie',
+      privacyConsent:
+        'I agree that VELTOR may process my submitted details in accordance with the Privacy Notice (EU GDPR & Irish Data Protection Act 2018) to handle my enquiry. Consent may be withdrawn at any time.',
+      newsletterConsent:
+        'Optional: Send me occasional practical notes and updates from VELTOR (unsubscribe anytime).',
+      privacyError: 'Please confirm that you accept the privacy notice.',
+      networkError: 'Network error while submitting. Please check your connection or contact VELTOR directly.',
+      submittingBtn: 'Submitting enquiry...',
+      submitBtn: 'Request Free System Review',
+      successTitle: 'Enquiry received by VELTOR.',
+      successBody:
+        'Your details have been routed to VELTOR. We will review your setup and follow up by phone or email shortly.',
+    },
+    cookie: {
+      ariaLabel: 'Cookie preferences (Ireland · S.I. No. 336/2011 & EU GDPR)',
+      title: 'VELTOR Cookies & Privacy (Ireland)',
+      body: 'Under the Irish ePrivacy Regulations (S.I. No. 336 of 2011) and EU GDPR, non-essential analytics or marketing scripts are only loaded after your prior opt-in consent. Strictly necessary technical functions remain active.',
+      rejectAll: 'Reject All',
+      acceptAll: 'Accept All',
+    },
+    footer: {
+      brandDesc:
+        'High-speed web infrastructure & AI automation for high-value businesses in Ireland and international markets.',
+      complianceBadge: 'EU GDPR · S.I. 336/2011 · WCAG 2.2 AA',
+      colTitle: 'Legal Notice (Ireland)',
+      imprintLink: 'Legal Notice & Company Info',
+      privacyLink: 'Privacy & Cookies Policy',
+      accessibilityLink: 'Accessibility Statement (WCAG 2.2 AA)',
+      revokeCookiesLink: 'Manage / Withdraw Cookie Consent',
+      locationTitle: 'Operations & Contact',
+      addressLine1: 'VELTOR (Cross-border operations from Vienna)',
+      addressLine2: 'Speisinger Straße 18/1/9',
+      addressLine3: '1130 Vienna, Austria · ante.katic@veltorweb.com',
+      copyright: 'VELTOR. All rights reserved.',
+      tagline: 'High-speed web infrastructure & AI automation.',
+      closeAria: 'Close',
+      closeBtn: 'Close',
+      modals: {
+        impressum: {
+          title: 'Legal Notice & Company Information (Ireland — Companies Act 2014 & E-Commerce Regs 2003)',
+          blocks: [
+            {
+              heading: 'Operator & Cross-Border Provision',
+              text: 'VELTOR (operated by Ante Katic, Speisinger Straße 18/1/9, 1130 Vienna, Austria; contact: ante.katic@veltorweb.com) provides web infrastructure and automation services across Ireland and international markets.',
+            },
+            {
+              heading: 'Irish Corporate, VAT & Consumer / Commercial Terms',
+              text: 'Where an Irish-registered entity or Irish VAT registration applies to a specific engagement, its registered company name, CRO number, registered office address, and VAT number are stated in the contract schedule. Consumer engagements are subject to the Consumer Rights Act 2022 and applicable EU/Irish distance/off-premises rules where relevant; B2B engagements follow agreed commercial terms.',
+            },
+          ],
+        },
+        datenschutz: {
+          title: 'Privacy & Cookies Notice (EU GDPR, Irish Data Protection Act 2018 & S.I. No. 336/2011)',
+          blocks: [
+            {
+              heading: '1. Data Controller & Data Protection Commission (DPC)',
+              text: 'Personal data submitted via this site is processed under the EU General Data Protection Regulation (EU GDPR) and the Irish Data Protection Act 2018. You have the right to lodge a complaint with the Data Protection Commission (DPC) in Ireland.',
+            },
+            {
+              heading: '2. Cookies & Electronic Marketing (S.I. No. 336 of 2011)',
+              text: 'Prior opt-in consent is obtained before setting non-essential cookies or analytics scripts under the European Communities (Electronic Communications Networks and Services) (Privacy and Electronic Communications) Regulations 2011 (S.I. No. 336 of 2011). Direct marketing requires prior consent or an applicable existing-customer soft opt-in with immediate opt-out.',
+            },
+            {
+              heading: '3. Data Subject Rights & AI Transparency',
+              text: 'You have rights of access, rectification, erasure, restriction, data portability, and objection under EU GDPR. Any AI-assisted lead triage supports workflow organisation without replacing human oversight.',
+            },
+          ],
+        },
+        accessibility: {
+          title: 'Accessibility Statement (WCAG 2.2 Level AA / EN 301 549 / S.I. No. 636/2023)',
+          blocks: [
+            {
+              heading: 'Conformance Target',
+              text: 'This website aligns with WCAG 2.2 Level AA and EN 301 549 requirements, including keyboard focus visibility, >= 4.5:1 contrast, semantic landmarks, and accessible modal dialogs.',
+            },
+            {
+              heading: 'Feedback & Assistance',
+              text: 'If you experience any accessibility barrier or need information in another format, please contact ante.katic@veltorweb.com.',
+            },
+          ],
+        },
+      },
+    },
+  },
+};
+</file>
+
+<file path="src/components/LegalFooter.jsx">
+import React, { useState, useEffect } from 'react';
+
+export default function LegalFooter({ content, jurisdiction }) {
+  const [modalKey, setModalKey] = useState(null); // 'impressum' | 'datenschutz' | 'accessibility' | null
+
+  useEffect(() => {
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') {
+        setModalKey(null);
+      }
+    };
+
+    if (modalKey) {
+      window.addEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = 'hidden';
+    }
+
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+      document.body.style.overflow = 'unset';
+    };
+  }, [modalKey]);
+
+  const activeModal = modalKey ? content.modals[modalKey] : null;
+  const storageKey = `veltor_cookie_consent_${jurisdiction}`;
+
+  return (
+    <footer className="bg-[#0B0F17] border-t border-slate-800 text-slate-400 text-sm py-16">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 mb-14 text-left">
+
+          <div className="md:col-span-6 space-y-4">
+            <div className="inline-flex items-center gap-2.5 text-xl font-black tracking-[0.18em] text-white">
+              <img
+                src="/favicon.svg"
+                alt=""
+                aria-hidden="true"
+                className="w-7 h-7 object-contain"
+              />
+              <span>VELTOR</span>
+          </div>
+            <p className="text-slate-400 text-sm max-w-sm leading-relaxed">
+              {content.brandDesc}
+            </p>
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#1E293B] border border-slate-800 text-xs text-emerald-400">
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
+              <span>{content.complianceBadge}</span>
+            </div>
+          </div>
+
+          <div className="md:col-span-3 text-left">
+            <h4 className="font-semibold text-xs uppercase tracking-widest mb-4 text-slate-300">
+              {content.colTitle}
+            </h4>
+            <ul className="space-y-2.5 text-sm">
+              <li>
+                <button
+                  type="button"
+                  onClick={() => setModalKey('impressum')}
+                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
+                >
+                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
+                  <span>{content.imprintLink}</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => setModalKey('datenschutz')}
+                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
+                >
+                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
+                  <span>{content.privacyLink}</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => setModalKey('accessibility')}
+                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
+                >
+                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
+                  <span>{content.accessibilityLink}</span>
+                </button>
+              </li>
+              <li>
+                <button
+                  type="button"
+                  onClick={() => {
+                    localStorage.removeItem(storageKey);
+                    window.dispatchEvent(new Event('show-cookie-banner'));
+                  }}
+                  className="group flex items-center gap-2 text-slate-400 hover:text-white transition-colors cursor-pointer text-left"
+                >
+                  <span className="text-slate-500 group-hover:text-blue-400 transition-colors">›</span>
+                  <span>{content.revokeCookiesLink}</span>
+                </button>
+              </li>
+            </ul>
+          </div>
+
+          <div className="md:col-span-3 text-left">
+            <h4 className="font-semibold text-xs uppercase tracking-widest mb-4 text-slate-300">
+              {content.locationTitle}
+            </h4>
+            <address className="not-italic text-slate-400 text-sm leading-relaxed space-y-1">
+              <div className="font-medium text-slate-300">{content.addressLine1}</div>
+              <div>{content.addressLine2}</div>
+              <div>{content.addressLine3}</div>
+            </address>
+          </div>
+
+        </div>
+
+        <div className="pt-8 border-t border-slate-900 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
+          <div>© {new Date().getFullYear()} {content.copyright}</div>
+          <div>{content.tagline}</div>
+        </div>
+
+      </div>
+
+      {activeModal && (
+        <div
+          onClick={() => setModalKey(null)}
+          className="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4"
+        >
+          <div
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="veltor-legal-modal-title"
+            onClick={(e) => e.stopPropagation()}
+            className="bg-[#1E293B] text-slate-200 border border-slate-700 max-w-2xl w-full max-h-[85vh] overflow-y-auto rounded-xl p-6 sm:p-8 shadow-2xl text-left"
+          >
+            <div className="flex justify-between items-center pb-4 border-b border-slate-700 mb-6">
+              <h3 id="veltor-legal-modal-title" className="text-lg font-bold text-white">
+                {activeModal.title}
+              </h3>
+              <button
+                type="button"
+                onClick={() => setModalKey(null)}
+                className="w-8 h-8 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white flex items-center justify-center transition-colors cursor-pointer"
+                aria-label={content.closeAria}
+              >
+                ✕
+              </button>
+            </div>
+
+            <div className="space-y-4 text-xs leading-relaxed">
+              {activeModal.blocks.map((block, idx) => (
+                <div key={idx}>
+                  <strong className="text-white block mb-1">{block.heading}</strong>
+                  <div className="whitespace-pre-line text-slate-300">{block.text}</div>
+                </div>
+              ))}
+            </div>
+
+            <div className="mt-8 pt-4 border-t border-slate-700 flex justify-end">
+              <button
+                type="button"
+                onClick={() => setModalKey(null)}
+                className="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-white rounded-lg text-xs font-semibold transition-colors cursor-pointer"
+              >
+                {content.closeBtn}
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+    </footer>
+  );
+}
+</file>
+
 <file path="index.html">
 <!doctype html>
 <html lang="de">
@@ -2419,13 +2422,51 @@ export default function SolutionPillars({ content }) {
       content="VELTOR — High-speed web infrastructure &amp; AI automation for high-value businesses across DACH, Ireland, and the UK."
     />
     <meta name="theme-color" content="#0B0F17" />
+
+    <!-- Favicon & Icons -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="VELTOR | High-speed web infrastructure &amp; AI automation" />
+    <meta
+      property="og:description"
+      content="VELTOR — High-speed web infrastructure &amp; AI automation for high-value businesses across DACH, Ireland, and the UK."
+    />
+
+    <!-- Strukturierte Daten (JSON-LD) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "VELTOR",
+        "description": "High-speed web infrastructure & AI automation",
+        "email": "kontakt@veltor.at",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Speisinger Straße 18/1/9",
+          "addressLocality": "Wien",
+          "postalCode": "1130",
+          "addressCountry": "AT"
+        }
+      }
+    </script>
+
     <style>
-      html, body {
-        background-color: #0B0F17;
-        color: #F8FAFC;
+      html,
+      body {
+        background-color: #0b0f17;
+        color: #f8fafc;
         margin: 0;
         padding: 0;
-        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        font-family:
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          Roboto,
+          sans-serif;
       }
     </style>
   </head>
@@ -2517,10 +2558,16 @@ export default function App() {
           <button
             type="button"
             onClick={scrollToTop}
-            className="text-lg font-black tracking-[0.18em] text-white hover:text-blue-400 transition-colors cursor-pointer shrink-0"
+            className="inline-flex items-center gap-2.5 text-lg font-black tracking-[0.18em] text-white hover:text-blue-400 transition-colors cursor-pointer shrink-0"
             aria-label={t.header.topAria}
           >
-            VELTOR
+            <img
+              src="/favicon.svg"
+              alt=""
+              aria-hidden="true"
+              className="w-7 h-7 object-contain"
+            />
+            <span>VELTOR</span>
           </button>
 
           <div className="flex items-center gap-2 sm:gap-3">
