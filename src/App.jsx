@@ -41,16 +41,6 @@ export default function App() {
     return () => clearTimeout(timer);
   }, []);
 
-    const timer = setTimeout(triggerLoad, 2500);
-
-    return () => {
-      window.removeEventListener('scroll', triggerLoad);
-      window.removeEventListener('touchstart', triggerLoad);
-      window.removeEventListener('mousemove', triggerLoad);
-      clearTimeout(timer);
-    };
-  }, []);
-
   const scrollToTop = () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
