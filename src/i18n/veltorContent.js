@@ -248,8 +248,8 @@ export const CONTENT = {
       revokeCookiesLink: 'Cookie-Einstellungen widerrufen',
       locationTitle: 'Standort Wien',
       addressLine1: 'VELTOR',
-      addressLine2: 'Neulerchenfelderstraße 68 Top 1',
-      addressLine3: '1160 Wien, Österreich',
+      addressLine2: 'Speisinger Straße 18/1/9',
+      addressLine3: '1130 Wien, Österreich',
       copyright: 'VELTOR. Alle Rechte vorbehalten.',
       tagline: 'High-speed web infrastructure & AI automation.',
       closeAria: 'Schließen',
@@ -260,7 +260,7 @@ export const CONTENT = {
           blocks: [
             {
               heading: 'Anbieter & Betreiber (Österreich: § 5 ECG, § 14 UGB, § 63 GewO)',
-              text: 'VELTOR\nInhaber: Ante Katic\nNeulerchenfelderstraße 68 Top 1, 1160 Wien, Österreich\nKontakt: kontakt@veltor.at\nGewerbebehörde / Kammer: Magistratisches Bezirksamt des 16. Bezirkes · Wirtschaftskammer Wien (WKO, Fachgruppe UBIT)\nUSt-IdNr. (UID): In Beantragung / Kleinunternehmerregelung gem. § 6 Abs. 1 Z 27 UStG (sofern zutreffend)',
+              text: 'VELTOR\nInhaber: Ante Katic\nSpeisinger Straße 18/1/9, 1130 Wien, Österreich\nKontakt:  ante.katic@veltorweb.com\nGewerbebehörde / Kammer: Magistratisches Bezirksamt des 16. Bezirkes · Wirtschaftskammer Wien (WKO, Fachgruppe UBIT)\nUSt-IdNr. (UID): In Beantragung / Kleinunternehmerregelung gem. § 6 Abs. 1 Z 27 UStG (sofern zutreffend)',
             },
             {
               heading: 'Ergänzende Hinweise für DE (§ 5 DDG) & CH (Art. 3 Abs. 1 lit. s UWG)',
@@ -277,7 +277,7 @@ export const CONTENT = {
           blocks: [
             {
               heading: '1. Verantwortlicher & Kontakt',
-              text: 'Verantwortlicher im Sinne der DSGVO: Ante Katic (VELTOR), Neulerchenfelderstraße 68 Top 1, 1160 Wien, Österreich · E-Mail: kontakt@veltor.at.',
+              text: 'Verantwortlicher im Sinne der DSGVO: Ante Katic (VELTOR), Speisinger Straße 18/1/9, 1130 Wien, Österreich · E-Mail: ante.katic@veltorweb.com.',
             },
             {
               heading: '2. Zwecke, Rechtsgrundlagen & Speicherdauer',
@@ -302,7 +302,7 @@ export const CONTENT = {
             },
             {
               heading: 'Feedback & Kontakt',
-              text: 'Falls Ihnen Barrieren auffallen oder Sie Informationen in barrierefreier Form benötigen, wenden Sie sich bitte an kontakt@veltor.at.',
+              text: 'Falls Ihnen Barrieren auffallen oder Sie Informationen in barrierefreier Form benötigen, wenden Sie sich bitte an ante.katic@veltorweb.com.',
             },
           ],
         },
@@ -553,8 +553,8 @@ export const CONTENT = {
       revokeCookiesLink: 'Manage / Withdraw Cookie Consent',
       locationTitle: 'Operations & Contact',
       addressLine1: 'VELTOR (Cross-border operations from Vienna)',
-      addressLine2: 'Neulerchenfelderstraße 68 Top 1',
-      addressLine3: '1160 Vienna, Austria · contact@veltor.at',
+      addressLine2: 'Speisinger Straße 18/1/9',
+      addressLine3: '1130 Vienna, Austria · ante.katic@veltorweb.com',
       copyright: 'VELTOR. All rights reserved.',
       tagline: 'High-speed web infrastructure & AI automation.',
       closeAria: 'Close',
@@ -565,7 +565,7 @@ export const CONTENT = {
           blocks: [
             {
               heading: 'Operator & Cross-Border Provision',
-              text: 'VELTOR (operated by Ante Katic, Neulerchenfelderstraße 68 Top 1, 1160 Vienna, Austria; contact: contact@veltor.at) provides digital infrastructure and automation services to clients in England & Wales.',
+              text: 'VELTOR (operated by Ante Katic, Speisinger Straße 18/1/9, 1130 Vienna, Austria; contact: ante.katic@veltorweb.com) provides digital infrastructure and automation services to clients in England & Wales.',
             },
             {
               heading: 'Companies Act 2006 & Contract Terms',
@@ -599,7 +599,7 @@ export const CONTENT = {
             },
             {
               heading: 'Contact for Adjustments',
-              text: 'To report an accessibility issue or request information in an alternative format, contact contact@veltor.at.',
+              text: 'To report an accessibility issue or request information in an alternative format, contact ante.katic@veltorweb.com.',
             },
           ],
         },
@@ -850,8 +850,8 @@ export const CONTENT = {
       revokeCookiesLink: 'Manage / Withdraw Cookie Consent',
       locationTitle: 'Operations & Contact',
       addressLine1: 'VELTOR (Cross-border operations from Vienna)',
-      addressLine2: 'Neulerchenfelderstraße 68 Top 1',
-      addressLine3: '1160 Vienna, Austria · contact@veltor.at',
+      addressLine2: 'Speisinger Straße 18/1/9',
+      addressLine3: '1130 Vienna, Austria · ante.katic@veltorweb.com',
       copyright: 'VELTOR. All rights reserved.',
       tagline: 'High-speed web infrastructure & AI automation.',
       closeAria: 'Close',
@@ -862,7 +862,7 @@ export const CONTENT = {
           blocks: [
             {
               heading: 'Operator & Cross-Border Provision',
-              text: 'VELTOR (operated by Ante Katic, Neulerchenfelderstraße 68 Top 1, 1160 Vienna, Austria; contact: contact@veltor.at) provides web infrastructure and automation services across Ireland and international markets.',
+              text: 'VELTOR (operated by Ante Katic, Speisinger Straße 18/1/9, 1130 Vienna, Austria; contact: ante.katic@veltorweb.com) provides web infrastructure and automation services across Ireland and international markets.',
             },
             {
               heading: 'Irish Corporate, VAT & Consumer / Commercial Terms',
@@ -896,7 +896,7 @@ export const CONTENT = {
             },
             {
               heading: 'Feedback & Assistance',
-              text: 'If you experience any accessibility barrier or need information in another format, please contact contact@veltor.at.',
+              text: 'If you experience any accessibility barrier or need information in another format, please contact ante.katic@veltorweb.com.',
             },
           ],
         },
